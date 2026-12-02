@@ -135,9 +135,9 @@ You do not need to know how to code today—that is why you are in prework. What
 
 When technology changes this quickly, many courses keep teaching like it is five years ago: making students memorize isolated commands or copy toy exercises that have nothing to do with a real job. Choosing **4Geeks** means training with an academy committed to **high-quality education built around what companies actually ask for today**:
 
-- **You learn to lead AI tools, not blindly copy them:** Right from your first steps—as you will see in [Why 4Geeks starts with Cline](https://learn.4geeks.com/lesson/why-4geeks-starts-with-cline)—you learn to work with real AI coding agents while always understanding _what_ they do and _why_. Employers hire people who are in control of the tool, not the other way around.
-- **Hands-on projects come first:** There are no theoretical memory exams here. As explained in [What to prioritize in your program](https://learn.4geeks.com/lesson/how-to-work-your-4geeks-program), you advance by building real projects step by step, supported by mentors and tools whenever you get stuck.
-- **You practice inside a realistic company scenario:** Later in the course, instead of doing disconnected homework, you will build inside a simulated company project ([Company projects and the monorepo](https://learn.4geeks.com/lesson/company-projects-and-monorepo)) with real business context, departments, and goals—training the exact skills used by **AI Engineers**, **Forward Deployed Engineers**, and **Product Engineers**.
+- **You learn to lead AI tools, not blindly copy them:** Right from your first steps, you learn to work with real AI coding agents while always understanding _what_ they do and _why_. Employers hire people who are in control of the tool, not the other way around.
+- **Hands-on projects come first:** There are no theoretical memory exams here. You advance by building real projects step by step, supported by mentors and tools whenever you get stuck.
+- **You practice inside a realistic company scenario:** Later in the course, instead of doing disconnected homework, you will build inside a simulated company project with real business context, departments, and goals—training the exact skills used by **AI Engineers**, **Forward Deployed Engineers**, and **Product Engineers**.
 
 Every week you invest here moves you out of overcrowded, outdated job profiles and into the space where 2026–2027 hiring is growing fastest.
 
