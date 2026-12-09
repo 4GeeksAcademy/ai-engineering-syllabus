@@ -23,7 +23,7 @@ You need:
 
 - **A computer with Windows, macOS or Linux.** Cline Desktop is available for all three. On Linux, download the `.deb` or `.rpm` installer from the same download page.
 - **About 520 MB of free disk space.**
-- **Your 4Geeks LLM API key and its Host** (`https://llm.4geeks.ai`). If you do not have them yet, follow [How to get an LLM API key in 4Geeks](https://learn.4geeks.com/lesson/how-to-get-llm-api-key-4geeks) first.
+- **Your 4Geeks LLM API key and its Host** (`https://llm.4geeks.ai`). If you do not have them yet, don´t worry, you will learn how to do it in the next lesson.
 
 Cline Desktop is a young app and changes often. If a button has a slightly different name in your version, look for the closest equivalent: the order of the steps stays the same.
 
