@@ -1,6 +1,6 @@
 ---
 title: "Instala Cline Desktop y conéctalo a los modelos de 4Geeks"
-description: "Instala la app de escritorio de Cline en Windows o macOS, sáltate la cuenta de Cline, añade 4Geeks como proveedor personalizado con tu API key de LLM y lanza una primera sesión supervisada."
+description: "Instala la app de escritorio de Cline en Windows, macOS o Linux, sáltate la cuenta de Cline, añade 4Geeks como proveedor personalizado con tu API key de LLM y lanza una primera sesión supervisada."
 author: "@ehiber"
 tags: ["Cline", "AI Coding Agents", "4Geeks", "Setup"]
 ---
@@ -21,7 +21,7 @@ Esta lección toma el camino corto. Instalas Cline Desktop, te saltas la configu
 
 Necesitas:
 
-- **Una computadora con Windows o macOS.** Cline Desktop está disponible para los dos. No hay versión de escritorio para Linux: en Linux, usa la extensión de Cline para VS Code o la CLI de Cline y conéctalas con los mismos valores que verás aquí.
+- **Una computadora con Windows, macOS o Linux.** Cline Desktop está disponible para los tres. En Linux, descarga el instalador `.deb` o `.rpm` desde la misma página de descarga.
 - **Unos 520 MB libres en disco.**
 - **Tu API key de LLM de 4Geeks y su Host** (`https://llm.4geeks.ai`). Si todavía no los tienes, sigue primero [Cómo obtener una API key de LLM en 4Geeks](https://learn.4geeks.com/es/lesson/how-to-get-llm-api-key-4geeks-es).
 
@@ -42,7 +42,7 @@ Descárgalo solo desde esa página. Si tu navegador o tu sistema operativo te av
 4. Espera mientras se extraen los archivos. Tarda alrededor de un minuto.
 5. En la última pantalla, deja marcadas **Run Cline** y **Create desktop shortcut** y haz clic en **Finish**.
 
-![Última pantalla del instalador de Cline en Windows con las dos opciones y el botón Finish resaltados](assets/installer-finish-es.png)
+![Última pantalla del instalador de Cline en Windows con las dos opciones y el botón Finish resaltados](https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/lessons/install-cline-desktop-4geeks-models/assets/installer-finish-es.png)
 
 ## Instala en macOS
 
@@ -52,6 +52,13 @@ Descárgalo solo desde esa página. Si tu navegador o tu sistema operativo te av
 
 La app de macOS busca actualizaciones por su cuenta. Cuando hay una versión nueva lista, te pide reiniciar.
 
+## Instala en Linux
+
+1. Descarga el archivo `.deb` o `.rpm` para Linux desde [cline.bot/desktop](https://cline.bot/desktop).
+2. Abre el `.deb` o `.rpm` y sigue el instalador de tu sistema, o instálalo desde la terminal con `sudo dpkg -i cline_*.deb` (sustituye el nombre del archivo por el que descargaste).
+3. Si el instalador reporta dependencias faltantes, ejecuta `sudo apt-get install -f` e inténtalo de nuevo.
+4. Abre Cline desde el menú de aplicaciones.
+
 ## Sáltate la configuración inicial
 
 La primera vez que abres Cline, aparece un breve flujo de bienvenida.
@@ -59,13 +66,13 @@ La primera vez que abres Cline, aparece un breve flujo de bienvenida.
 1. En la pantalla de bienvenida, haz clic en **Get started**.
 2. En **Set up Cline**, haz clic en **Skip**, abajo del todo.
 
-![Pantalla Set up Cline con el botón Skip resaltado](assets/setup-skip-es.png)
+![Pantalla Set up Cline con el botón Skip resaltado](https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/lessons/install-cline-desktop-4geeks-models/assets/setup-skip-es.png)
 
 Esa pantalla ofrece otros dos caminos: **Sign in with Cline**, que crea una cuenta de Cline con sus propios modelos gratuitos y planes de pago, y **Use your own API key**, para proveedores de una lista. Puedes crear una cuenta de Cline más adelante si quieres probarlos. En este curso usas los modelos de 4Geeks, y la forma más limpia de añadirlos es desde **Settings**, donde puedes crear un proveedor con tu propio nombre.
 
 3. Si Cline encuentra sesiones de otros agentes en tu computadora (por ejemplo, de Claude Code), te ofrece importarlas. Haz clic en **Skip for now**. Puedes importarlas más tarde desde **Settings > Import**.
 
-![Pantalla para importar sesiones anteriores con el botón Skip for now resaltado](assets/import-skip-es.png)
+![Pantalla para importar sesiones anteriores con el botón Skip for now resaltado](https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/lessons/install-cline-desktop-4geeks-models/assets/import-skip-es.png)
 
 ## Conecta los modelos de 4Geeks
 
@@ -75,7 +82,7 @@ Esa pantalla ofrece otros dos caminos: **Sign in with Cline**, que crea una cuen
 2. En el menú de ajustes, abre **Provider > BYOK** (Bring Your Own Key, "trae tu propia key").
 3. Haz clic en **Add provider**.
 
-![Ajustes de proveedores con Settings, Provider > BYOK y el botón Add provider resaltados](assets/byok-add-provider-es.png)
+![Ajustes de proveedores con Settings, Provider > BYOK y el botón Add provider resaltados](https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/lessons/install-cline-desktop-4geeks-models/assets/byok-add-provider-es.png)
 
 No uses para esto los proveedores de la lista **Popular**: apuntan a otros servicios. Necesitas un proveedor personalizado que apunte al gateway de 4Geeks.
 
@@ -83,16 +90,16 @@ No uses para esto los proveedores de la lista **Popular**: apuntan a otros servi
 
 El formulario **Add Provider** crea un proveedor compatible con OpenAI. Rellénalo con estos valores:
 
-| Campo | Valor | Por qué |
-| --- | --- | --- |
-| Provider ID | `4geeks` | Identificador interno. Tiene que ir en minúsculas |
-| Provider Name | `4Geeks` | El nombre que verás en el selector de modelos |
-| Base URL | `https://llm.4geeks.ai` | El Host de tu key. Sin `/v1` al final |
+| Campo            | Valor                             | Por qué                                                               |
+| ---------------- | --------------------------------- | --------------------------------------------------------------------- |
+| Provider ID      | `4geeks`                          | Identificador interno. Tiene que ir en minúsculas                     |
+| Provider Name    | `4Geeks`                          | El nombre que verás en el selector de modelos                         |
+| Base URL         | `https://llm.4geeks.ai`           | El Host de tu key. Sin `/v1` al final                                 |
 | Model Source URL | `https://llm.4geeks.ai/v1/models` | El endpoint donde Cline lee la lista de modelos que puede usar tu key |
-| Models | Déjalo vacío | Cline carga los modelos desde la Model Source URL |
-| API Key | Tu key de 4Geeks (`sk-...`) | Autentica tus peticiones y las descuenta de tu presupuesto |
+| Models           | Déjalo vacío                      | Cline carga los modelos desde la Model Source URL                     |
+| API Key          | Tu key de 4Geeks (`sk-...`)       | Autentica tus peticiones y las descuenta de tu presupuesto            |
 
-![Formulario Add Provider relleno con los valores de 4Geeks en cada campo](assets/add-provider-form-es.png)
+![Formulario Add Provider relleno con los valores de 4Geeks en cada campo](https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/lessons/install-cline-desktop-4geeks-models/assets/add-provider-form-es.png)
 
 Dos detalles causan la mayoría de los errores:
 
@@ -103,15 +110,15 @@ Dos detalles causan la mayoría de los errores:
 
 Al final del formulario, la sección **Capabilities** le dice a Cline qué pueden hacer los modelos del proveedor:
 
-| Capacidad | Qué hacer | Por qué |
-| --- | --- | --- |
-| streaming | Déjala seleccionada | Cline muestra la respuesta mientras el modelo la escribe |
-| tools | Déjala seleccionada | Cline necesita llamar a herramientas para leer archivos, editarlos y ejecutar comandos. Sin ella, el agente no puede actuar |
-| reasoning, vision, prompt cache | Déjalas sin seleccionar | No todos los modelos del gateway las admiten. Activarlas para un modelo que no las tiene puede provocar errores |
+| Capacidad                       | Qué hacer               | Por qué                                                                                                                     |
+| ------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| streaming                       | Déjala seleccionada     | Cline muestra la respuesta mientras el modelo la escribe                                                                    |
+| tools                           | Déjala seleccionada     | Cline necesita llamar a herramientas para leer archivos, editarlos y ejecutar comandos. Sin ella, el agente no puede actuar |
+| reasoning, vision, prompt cache | Déjalas sin seleccionar | No todos los modelos del gateway las admiten. Activarlas para un modelo que no las tiene puede provocar errores             |
 
 Deja **Advanced Settings** como está y haz clic en **Add Provider**. Si el botón sigue desactivado, falta un campo obligatorio: revisa Provider ID, Provider Name, Base URL y la Model Source URL.
 
-![Sección Capabilities con streaming y tools seleccionadas y el botón Add Provider resaltado](assets/add-provider-capabilities-es.png)
+![Sección Capabilities con streaming y tools seleccionadas y el botón Add Provider resaltado](https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/lessons/install-cline-desktop-4geeks-models/assets/add-provider-capabilities-es.png)
 
 **4Geeks** aparece ahora en tu lista de proveedores.
 
@@ -132,7 +139,7 @@ Antes de empezar, crea una carpeta vacía, por ejemplo `cline-test`. Así Cline 
 3. Debajo del cuadro de texto, elige **4Geeks** en el selector de proveedor.
 4. A su lado, elige uno de sus modelos en el selector de modelos.
 
-![Nueva sesión de Cline Desktop con Session, el botón de la carpeta, el proveedor 4Geeks y el selector de modelos numerados del 1 al 4](assets/first-session.png)
+![Nueva sesión de Cline Desktop con Session, el botón de la carpeta, el proveedor 4Geeks y el selector de modelos numerados del 1 al 4](https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/lessons/install-cline-desktop-4geeks-models/assets/first-session.png)
 
 5. Escribe un saludo y envíalo:
 
@@ -149,18 +156,18 @@ Un saludo como este apenas consume presupuesto, así que es normal que no veas c
 
 ## Problemas frecuentes
 
-| Síntoma | Causa probable | Qué hacer |
-| --- | --- | --- |
-| La lista de modelos de 4Geeks está vacía | Model Source URL o key incorrectas | Comprueba que la Model Source URL termina en `/v1/models` y vuelve a pegar la key. Como alternativa, escribe en **Models** un identificador de modelo de **View details** y pulsa Enter |
-| Error `401` o "unauthorized" | Key incompleta, borrada o equivocada | Copia la key de nuevo. Si la perdiste, bórrala en 4Geeks y genera otra |
-| Error `404` o "not found" | Base URL con una ruta de más | Deja la Base URL exactamente como `https://llm.4geeks.ai` |
-| Peticiones que funcionaban empiezan a fallar | Presupuesto agotado | Revisa **Total usage** y la fecha de renovación en **My Profile > Resources** |
-| Usaste el session token | No es una API key de LLM | Genera una API key de LLM y sustituye el valor |
-| Cline responde pero nunca lee ni edita archivos | La capacidad **tools** está desactivada | Edita el proveedor 4Geeks y selecciona **tools** |
+| Síntoma                                         | Causa probable                          | Qué hacer                                                                                                                                                                               |
+| ----------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| La lista de modelos de 4Geeks está vacía        | Model Source URL o key incorrectas      | Comprueba que la Model Source URL termina en `/v1/models` y vuelve a pegar la key. Como alternativa, escribe en **Models** un identificador de modelo de **View details** y pulsa Enter |
+| Error `401` o "unauthorized"                    | Key incompleta, borrada o equivocada    | Copia la key de nuevo. Si la perdiste, bórrala en 4Geeks y genera otra                                                                                                                  |
+| Error `404` o "not found"                       | Base URL con una ruta de más            | Deja la Base URL exactamente como `https://llm.4geeks.ai`                                                                                                                               |
+| Peticiones que funcionaban empiezan a fallar    | Presupuesto agotado                     | Revisa **Total usage** y la fecha de renovación en **My Profile > Resources**                                                                                                           |
+| Usaste el session token                         | No es una API key de LLM                | Genera una API key de LLM y sustituye el valor                                                                                                                                          |
+| Cline responde pero nunca lee ni edita archivos | La capacidad **tools** está desactivada | Edita el proveedor 4Geeks y selecciona **tools**                                                                                                                                        |
 
 ## Checklist de configuración de Cline Desktop
 
-- [ ] Cline Desktop se abre desde el acceso directo o desde **Aplicaciones**.
+- [ ] Cline Desktop se abre desde el acceso directo, desde **Aplicaciones** o desde el menú de aplicaciones de Linux.
 - [ ] Te saltaste la configuración de la cuenta y no tuviste que comprar créditos ni una suscripción.
 - [ ] **4Geeks** aparece en **Settings > Provider > BYOK** con la Base URL `https://llm.4geeks.ai`.
 - [ ] El proveedor 4Geeks tiene seleccionadas las capacidades **streaming** y **tools**.
