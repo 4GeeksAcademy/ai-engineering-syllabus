@@ -1,0 +1,17 @@
+valid_categories:
+  - TECHNICAL
+  - BILLING
+  - ACCESS
+  - HR_QUERY
+  - COMPLAINT
+valid_statuses:
+  - OPEN
+  - CLOSED
+  - DISCARDED
+min_description_length: 5
+score_range:
+  min: 1
+  max: 5
+alerts:
+  min_average_score: 4.0
+  max_open_tickets: 25
