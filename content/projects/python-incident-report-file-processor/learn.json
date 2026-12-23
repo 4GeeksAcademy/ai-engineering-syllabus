@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Incident Report File Processor in Python",
+    "es": "Procesador de reportes de incidentes en Python"
+  },
+  "description": {
+    "en": "Build a small data pipeline in Python: read a CSV file with support incidents, validate it with rules from a YAML file, clean and convert the data, and write a JSON summary with counts, average score and alerts, without exposing customer emails.",
+    "es": "Construye en Python un pequeño pipeline de datos: lee un archivo CSV con incidentes de soporte, valídalo con reglas de un archivo YAML, limpia y convierte los datos y escribe un resumen JSON con conteos, puntuación media y alertas, sin exponer los emails de los clientes."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "python-incident-report-file-processor",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "python",
+    "csv",
+    "json",
+    "yaml"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/python-incident-report-file-processor/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-report-file-processor/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Incident Report File Processor in Python with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-report-file-processor #AIEngineering #LearnPack #4GeeksAcademy #python #csv #json",
+      "es": "Acabo de completar Procesador de reportes de incidentes en Python con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-report-file-processor #AIEngineering #LearnPack #4GeeksAcademy #python #csv #json"
+    },
+    {
+      "en": "Built and shipped: Incident Report File Processor in Python. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-report-file-processor #AIEngineering #LearnPack #4GeeksAcademy #python #csv #json",
+      "es": "Construido y publicado: Procesador de reportes de incidentes en Python. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-report-file-processor #AIEngineering #LearnPack #4GeeksAcademy #python #csv #json"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
