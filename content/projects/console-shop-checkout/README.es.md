@@ -260,14 +260,63 @@ Trabaja por etapas. Cada una te deja un programa que funciona, así que pruébal
 - [ ] Lee los precios de los artículos uno a uno hasta que se escriba `done`
 - [ ] Muestra la cantidad de artículos y el subtotal, con 2 decimales
 
+**Resultado esperado.** Con dos artículos, deberías ver:
+
+```text
+=== Console Shop Checkout ===
+Item 1 price (or done): 12.50
+Item 2 price (or done): 7.25
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $19.75
+Discount: $0.00
+Total: $19.75
+```
+
 ### Etapa 2: Precios incorrectos
 
 - [ ] Rechaza cualquier precio de cero o menos, muestra el mensaje y vuelve a pedir el mismo artículo
+
+**Resultado esperado.** Con un precio cero y otro negativo, deberías ver:
+
+```text
+=== Console Shop Checkout ===
+Item 1 price (or done): 12.50
+Item 2 price (or done): 0
+Price must be greater than zero. Try again.
+Item 2 price (or done): -3
+Price must be greater than zero. Try again.
+Item 2 price (or done): 7.25
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $19.75
+Discount: $0.00
+Total: $19.75
+```
 
 ### Etapa 3: El descuento
 
 - [ ] Aplica el descuento del 10 % solo cuando el subtotal supera los $100
 - [ ] Muestra el descuento y el total en todos los recibos, con 2 decimales
+
+**Resultado esperado.** Con una compra de más de $100, deberías ver:
+
+```text
+=== Console Shop Checkout ===
+Item 1 price (or done): 60
+Item 2 price (or done): 40.20
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $100.20
+Discount: $10.02
+Total: $90.18
+```
 
 ### Etapa 4: El turno completo
 
@@ -275,12 +324,80 @@ Trabaja por etapas. Cada una te deja un programa que funciona, así que pruébal
 - [ ] Atiende 5 veces como máximo y después cierra sin volver a preguntar
 - [ ] Asegúrate de que cada recibo incluya solo los artículos de ese cliente
 
+**Resultado esperado.** Con dos clientes, deberías ver un recibo para cada uno. El segundo empieza desde cero:
+
+```text
+=== Console Shop Checkout ===
+
+Customer 1 of 5 (Enter to start, quit to close):
+Item 1 price (or done): 60
+Item 2 price (or done): 40.20
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $100.20
+Discount: $10.02
+Total: $90.18
+
+Customer 2 of 5 (Enter to start, quit to close):
+Item 1 price (or done): 8.50
+Item 2 price (or done): done
+
+--- Receipt: customer 2 ---
+Items: 1
+Subtotal: $8.50
+Discount: $0.00
+Total: $8.50
+
+Customer 3 of 5 (Enter to start, quit to close): quit
+```
+
 ### Etapa 5: Resumen y casos especiales
 
 - [ ] Muestra los clientes atendidos, los artículos vendidos, el total general y el promedio por cliente, con 2 decimales en las cantidades de dinero
 - [ ] Calcula el total general y el promedio después de los descuentos
 - [ ] No muestres recibo cuando el cliente no lleva artículos
 - [ ] Muestra el mensaje "not available" en lugar del promedio cuando no se atendió a nadie
+
+**Resultado esperado.** Con un cliente que no compra nada, deberías ver el programa completo:
+
+```text
+=== Console Shop Checkout ===
+
+Customer 1 of 5 (Enter to start, quit to close):
+Item 1 price (or done): 60
+Item 2 price (or done): 40.20
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $100.20
+Discount: $10.02
+Total: $90.18
+
+Customer 2 of 5 (Enter to start, quit to close):
+Item 1 price (or done): done
+No items. No receipt for this customer.
+
+Customer 3 of 5 (Enter to start, quit to close):
+Item 1 price (or done): 8.50
+Item 2 price (or done): done
+
+--- Receipt: customer 3 ---
+Items: 1
+Subtotal: $8.50
+Discount: $0.00
+Total: $8.50
+
+Customer 4 of 5 (Enter to start, quit to close): quit
+
+=== Day summary ===
+Customers served: 2
+Items sold: 3
+Grand total: $98.68
+Average per customer: $49.34
+```
 
 ### Comprueba tu trabajo
 

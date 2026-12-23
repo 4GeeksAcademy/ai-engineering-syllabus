@@ -260,14 +260,63 @@ Work in stages. Each one leaves you with a program that runs, so test it before 
 - [ ] Read item prices one by one until the cashier types `done`
 - [ ] Show the number of items and the subtotal, with 2 decimals
 
+**Expected output.** With two items, you should see:
+
+```text
+=== Console Shop Checkout ===
+Item 1 price (or done): 12.50
+Item 2 price (or done): 7.25
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $19.75
+Discount: $0.00
+Total: $19.75
+```
+
 ### Stage 2: Wrong prices
 
 - [ ] Reject any price of zero or less, show the message, and ask for the same item again
+
+**Expected output.** With a zero and a negative price, you should see:
+
+```text
+=== Console Shop Checkout ===
+Item 1 price (or done): 12.50
+Item 2 price (or done): 0
+Price must be greater than zero. Try again.
+Item 2 price (or done): -3
+Price must be greater than zero. Try again.
+Item 2 price (or done): 7.25
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $19.75
+Discount: $0.00
+Total: $19.75
+```
 
 ### Stage 3: The discount
 
 - [ ] Apply the 10% discount only when the subtotal is over $100
 - [ ] Show the discount and the total on every receipt, with 2 decimals
+
+**Expected output.** With a purchase over $100, you should see:
+
+```text
+=== Console Shop Checkout ===
+Item 1 price (or done): 60
+Item 2 price (or done): 40.20
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $100.20
+Discount: $10.02
+Total: $90.18
+```
 
 ### Stage 4: The whole shift
 
@@ -275,12 +324,80 @@ Work in stages. Each one leaves you with a program that runs, so test it before 
 - [ ] Serve 5 turns at most, then close without asking again
 - [ ] Make sure each receipt includes only the items of that customer
 
+**Expected output.** With two customers, you should see one receipt for each. The second one starts from zero:
+
+```text
+=== Console Shop Checkout ===
+
+Customer 1 of 5 (Enter to start, quit to close):
+Item 1 price (or done): 60
+Item 2 price (or done): 40.20
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $100.20
+Discount: $10.02
+Total: $90.18
+
+Customer 2 of 5 (Enter to start, quit to close):
+Item 1 price (or done): 8.50
+Item 2 price (or done): done
+
+--- Receipt: customer 2 ---
+Items: 1
+Subtotal: $8.50
+Discount: $0.00
+Total: $8.50
+
+Customer 3 of 5 (Enter to start, quit to close): quit
+```
+
 ### Stage 5: Summary and special cases
 
 - [ ] Show customers served, items sold, grand total and average per customer, with 2 decimals in the amounts
 - [ ] Calculate the grand total and the average after discounts
 - [ ] Skip the receipt when the customer has no items
 - [ ] Show the "not available" message instead of the average when nobody was served
+
+**Expected output.** With a customer who buys nothing, you should see the complete program:
+
+```text
+=== Console Shop Checkout ===
+
+Customer 1 of 5 (Enter to start, quit to close):
+Item 1 price (or done): 60
+Item 2 price (or done): 40.20
+Item 3 price (or done): done
+
+--- Receipt: customer 1 ---
+Items: 2
+Subtotal: $100.20
+Discount: $10.02
+Total: $90.18
+
+Customer 2 of 5 (Enter to start, quit to close):
+Item 1 price (or done): done
+No items. No receipt for this customer.
+
+Customer 3 of 5 (Enter to start, quit to close):
+Item 1 price (or done): 8.50
+Item 2 price (or done): done
+
+--- Receipt: customer 3 ---
+Items: 1
+Subtotal: $8.50
+Discount: $0.00
+Total: $8.50
+
+Customer 4 of 5 (Enter to start, quit to close): quit
+
+=== Day summary ===
+Customers served: 2
+Items sold: 3
+Grand total: $98.68
+Average per customer: $49.34
+```
 
 ### Check your work
 
