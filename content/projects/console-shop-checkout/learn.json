@@ -1,0 +1,35 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Console Shop Checkout",
+    "es": "Caja de tienda por consola"
+  },
+  "description": {
+    "en": "Build a console checkout for a small shop in Python: serve up to 5 customers, read item prices until \"done\", reject invalid prices, apply a 10% discount over $100, and print receipts and a day summary using nested loops, conditionals and accumulators.",
+    "es": "Construye en Python una caja por consola para una pequeña tienda: atiende hasta 5 clientes, lee precios hasta \"done\", rechaza precios no válidos, aplica un 10 % de descuento si la compra supera los $100 e imprime recibos y un resumen del día con bucles anidados, condicionales y acumuladores."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "console-shop-checkout",
+  "difficulty": "beginner",
+  "duration": 4,
+  "technologies": ["python", "loops", "conditionals", "cli"],
+  "translations": ["es", "en"],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/console-shop-checkout/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/console-shop-checkout/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Console Shop Checkout with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/console-shop-checkout #AIEngineering #LearnPack #4GeeksAcademy #python #loops #conditionals",
+      "es": "Acabo de completar Caja de tienda por consola con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/console-shop-checkout #AIEngineering #LearnPack #4GeeksAcademy #python #loops #conditionals"
+    },
+    {
+      "en": "Built and shipped: Console Shop Checkout. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/console-shop-checkout #AIEngineering #LearnPack #4GeeksAcademy #python #loops #conditionals",
+      "es": "Construido y publicado: Caja de tienda por consola. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/console-shop-checkout #AIEngineering #LearnPack #4GeeksAcademy #python #loops #conditionals"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
