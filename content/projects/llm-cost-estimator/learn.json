@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "LLM Cost Estimator",
+    "es": "Calculadora de costes de un LLM"
+  },
+  "description": {
+    "en": "Build a Python tool that estimates what an AI feature will cost before you build it: type the tokens, the calls per day and the prices of two models, and compare the cost per call, day and month in a table. Practice functions, modules and a dependency managed with uv.",
+    "es": "Construye en Python una herramienta que calcula cuánto costará una función con IA antes de crearla: escribe los tokens, las llamadas al día y los precios de dos modelos, y compara en una tabla el coste por llamada, día y mes. Practica funciones, módulos y una dependencia gestionada con uv."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "llm-cost-estimator",
+  "difficulty": "easy",
+  "duration": 4,
+  "technologies": [
+    "python",
+    "functions",
+    "modules",
+    "uv"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/llm-cost-estimator/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/llm-cost-estimator/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed LLM Cost Estimator with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/llm-cost-estimator #AIEngineering #LearnPack #4GeeksAcademy #python #functions #modules",
+      "es": "Acabo de completar Calculadora de costes de un LLM con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/llm-cost-estimator #AIEngineering #LearnPack #4GeeksAcademy #python #functions #modules"
+    },
+    {
+      "en": "Built and shipped: LLM Cost Estimator. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/llm-cost-estimator #AIEngineering #LearnPack #4GeeksAcademy #python #functions #modules",
+      "es": "Construido y publicado: Calculadora de costes de un LLM. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/llm-cost-estimator #AIEngineering #LearnPack #4GeeksAcademy #python #functions #modules"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
