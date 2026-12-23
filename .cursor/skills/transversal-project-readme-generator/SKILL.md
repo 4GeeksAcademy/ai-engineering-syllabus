@@ -144,6 +144,10 @@ Follow this structure exactly, in this order:
 9. --- separator + Footer
 ```
 
+### Start and submission (mandatory)
+
+Follow `.cursor/rules/project-start-and-submission.mdc`. Company monorepo projects use **Start 2: Branch** and **Submit B: Pull Request**. List the evidence the reviewer needs in the Pull Request description, and keep the last step (paper plane button on 4Geeks.com) unchanged.
+
 ### Milestone Title (length — mandatory)
 
 - H1 title in **both** languages must be **≤ 80 characters** (count every character, including spaces, em dash, and any `(Part X of Y)` / `(Parte X de Y)` suffix).
