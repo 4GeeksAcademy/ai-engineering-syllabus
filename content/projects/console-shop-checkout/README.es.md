@@ -213,7 +213,31 @@ Marta abre otra vez mañana por la mañana. Dale una caja en la que pueda confia
      git clone <your-repository-url>
      ```
 
-3. Escribe tu programa en `main.py`. Sustituye la línea que ya tiene.
+3. Abre `main.py` y sustituye su contenido por este código inicial. Ya funciona: muestra el recibo de un cliente que todavía no ha comprado nada.
+
+   ```python
+   MAX_CUSTOMERS = 5
+   DISCOUNT_THRESHOLD = 100.00
+   DISCOUNT_RATE = 0.10
+
+   print("=== Console Shop Checkout ===")
+
+   # This customer starts with nothing
+   item_count = 0
+   subtotal = 0.0
+   discount = 0.0
+
+   # Stage 1: read the prices here
+
+   total = subtotal - discount
+
+   print()
+   print("--- Receipt: customer 1 ---")
+   print(f"Items: {item_count}")
+   print(f"Subtotal: ${subtotal:.2f}")
+   print(f"Discount: ${discount:.2f}")
+   print(f"Total: ${total:.2f}")
+   ```
 
 4. Ejecútalo desde la terminal, en la carpeta del proyecto:
 
@@ -229,23 +253,33 @@ Marta abre otra vez mañana por la mañana. Dale una caja en la que pueda confia
 
 ## 💻 Qué debes hacer
 
-### Atender a los clientes
+Trabaja por etapas. Cada una te deja un programa que funciona, así que pruébalo antes de seguir. Puedes mover y cambiar el código inicial a medida que tu programa crece.
 
-- [ ] Antes de cada cliente, pregunta si se empieza o se cierra: Enter empieza, `quit` cierra la caja
-- [ ] Atiende 5 veces como máximo y después pasa al resumen sin volver a preguntar
+### Etapa 1: Un cliente
+
 - [ ] Lee los precios de los artículos uno a uno hasta que se escriba `done`
+- [ ] Muestra la cantidad de artículos y el subtotal, con 2 decimales
+
+### Etapa 2: Precios incorrectos
+
 - [ ] Rechaza cualquier precio de cero o menos, muestra el mensaje y vuelve a pedir el mismo artículo
 
-### Recibo
+### Etapa 3: El descuento
 
-- [ ] Muestra la cantidad de artículos, el subtotal, el descuento y el total, con 2 decimales
 - [ ] Aplica el descuento del 10 % solo cuando el subtotal supera los $100
-- [ ] No muestres recibo cuando el cliente no lleva artículos
+- [ ] Muestra el descuento y el total en todos los recibos, con 2 decimales
 
-### Resumen del día
+### Etapa 4: El turno completo
+
+- [ ] Antes de cada cliente, pregunta si se empieza o se cierra: Enter empieza, `quit` cierra la caja
+- [ ] Atiende 5 veces como máximo y después cierra sin volver a preguntar
+- [ ] Asegúrate de que cada recibo incluya solo los artículos de ese cliente
+
+### Etapa 5: Resumen y casos especiales
 
 - [ ] Muestra los clientes atendidos, los artículos vendidos, el total general y el promedio por cliente, con 2 decimales en las cantidades de dinero
 - [ ] Calcula el total general y el promedio después de los descuentos
+- [ ] No muestres recibo cuando el cliente no lleva artículos
 - [ ] Muestra el mensaje "not available" en lugar del promedio cuando no se atendió a nadie
 
 ### Comprueba tu trabajo

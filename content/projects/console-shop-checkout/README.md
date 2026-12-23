@@ -213,7 +213,31 @@ Marta opens again tomorrow morning. Give her a register she can trust.
      git clone <your-repository-url>
      ```
 
-3. Write your program in `main.py`. Replace the line that is already there.
+3. Open `main.py` and replace its content with this starter code. It already runs: it prints the receipt of a customer who has not bought anything yet.
+
+   ```python
+   MAX_CUSTOMERS = 5
+   DISCOUNT_THRESHOLD = 100.00
+   DISCOUNT_RATE = 0.10
+
+   print("=== Console Shop Checkout ===")
+
+   # This customer starts with nothing
+   item_count = 0
+   subtotal = 0.0
+   discount = 0.0
+
+   # Stage 1: read the prices here
+
+   total = subtotal - discount
+
+   print()
+   print("--- Receipt: customer 1 ---")
+   print(f"Items: {item_count}")
+   print(f"Subtotal: ${subtotal:.2f}")
+   print(f"Discount: ${discount:.2f}")
+   print(f"Total: ${total:.2f}")
+   ```
 
 4. Run it from the terminal, in the project folder:
 
@@ -229,23 +253,33 @@ Marta opens again tomorrow morning. Give her a register she can trust.
 
 ## 💻 What You Need to Do
 
-### Serving customers
+Work in stages. Each one leaves you with a program that runs, so test it before you go on. You can move and change the starter code as your program grows.
 
-- [ ] Before each customer, ask whether to start or close: Enter starts, `quit` closes the register
-- [ ] Serve 5 turns at most, then go to the summary without asking again
+### Stage 1: One customer
+
 - [ ] Read item prices one by one until the cashier types `done`
+- [ ] Show the number of items and the subtotal, with 2 decimals
+
+### Stage 2: Wrong prices
+
 - [ ] Reject any price of zero or less, show the message, and ask for the same item again
 
-### Receipt
+### Stage 3: The discount
 
-- [ ] Show the number of items, subtotal, discount and total, with 2 decimals
 - [ ] Apply the 10% discount only when the subtotal is over $100
-- [ ] Skip the receipt when the customer has no items
+- [ ] Show the discount and the total on every receipt, with 2 decimals
 
-### Day summary
+### Stage 4: The whole shift
+
+- [ ] Before each customer, ask whether to start or close: Enter starts, `quit` closes the register
+- [ ] Serve 5 turns at most, then close without asking again
+- [ ] Make sure each receipt includes only the items of that customer
+
+### Stage 5: Summary and special cases
 
 - [ ] Show customers served, items sold, grand total and average per customer, with 2 decimals in the amounts
 - [ ] Calculate the grand total and the average after discounts
+- [ ] Skip the receipt when the customer has no items
 - [ ] Show the "not available" message instead of the average when nobody was served
 
 ### Check your work

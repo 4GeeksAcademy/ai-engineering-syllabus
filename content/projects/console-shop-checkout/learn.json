@@ -11,7 +11,7 @@
   "status": "draft",
   "template_url": "https://github.com/4GeeksAcademy/python-hello",
   "slug": "console-shop-checkout",
-  "difficulty": "beginner",
+  "difficulty": "easy",
   "duration": 4,
   "technologies": ["python", "loops", "conditionals", "cli"],
   "translations": ["es", "en"],
