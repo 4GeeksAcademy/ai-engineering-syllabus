@@ -1,0 +1,16 @@
+{
+  "user": { "id": "USR-01", "name": "Ana Torres", "country": "ES" },
+  "accounts": [
+    { "id": "ACC-EUR-1", "currency": "EUR", "balance_cents": 50000 },
+    { "id": "ACC-EUR-2", "currency": "EUR", "balance_cents": 12050 },
+    { "id": "ACC-USD-1", "currency": "USD", "balance_cents": 20000 }
+  ],
+  "operations": [
+    { "type": "deposit", "date": "2026-03-02", "to": "ACC-EUR-1", "amount_cents": 15025 },
+    { "type": "withdrawal", "date": "2026-03-03", "from": "ACC-USD-1", "amount_cents": 4500 },
+    { "type": "transfer", "date": "2026-03-04", "from": "ACC-EUR-1", "to": "ACC-EUR-2", "amount_cents": 20000 },
+    { "type": "withdrawal", "date": "2026-03-05", "from": "ACC-USD-1", "amount_cents": 99900 },
+    { "type": "transfer", "date": "2026-03-06", "from": "ACC-EUR-2", "to": "ACC-USD-1", "amount_cents": 1000 },
+    { "type": "deposit", "date": "2026-03-07", "to": "ACC-EUR-1", "amount_cents": 0 }
+  ]
+}
