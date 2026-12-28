@@ -1,0 +1,186 @@
+---
+description: Standard formats for the "How to start" and "How to submit" sections of project READMEs
+globs: content/projects/**/README*.md
+alwaysApply: false
+---
+
+# Start and Submission Formats
+
+Students see the same few formats in every project. Copy the matching block and change only what is between `<angle brackets>`. This file is the single source for both sections; other rules and skills point here.
+
+**Exception:** `content/interviews/` keeps its own one-line submission.
+
+## Choose the format
+
+| Project type                                            | Start                 | Submit                   |
+| ------------------------------------------------------- | --------------------- | ------------------------ |
+| Student has their own repository for this project       | Start 1: Template     | Submit A: Repository     |
+| Work inside an existing repository, such as the company monorepo | Start 2: Branch | Submit B: Pull Request |
+| The result is not code in GitHub (image, ZIP, video)    | As the project needs  | Submit C: File or link   |
+
+- One project uses **one** submission format. Do not offer alternatives.
+- Asking for a branch always means Submit B. Do not ask for the URL of a branch.
+- Parts of a series (`Part 1 of 2`) use Submit B, with one Pull Request per part.
+
+## Fixed rules
+
+- Headings: `## 🌱 How to Start the Project` / `## 🌱 Cómo iniciar el proyecto` and `## 📦 How to Submit` / `## 📦 Cómo entregar`.
+- The submission section starts with the line **What you submit** / **Qué entregas**, followed by numbered steps.
+- The last step is always the paper plane step, with the same words in every project.
+- Do not write "share the link following your instructor's instructions" or similar. The submission happens on 4Geeks.com.
+- Extra requirements (required files, screenshots, Pull Request description) go where the block marks them. Do not add new evaluation criteria here.
+- `.env` files are never submitted. If the project uses one, add it to the check step.
+
+## 🌱 Start 1: Template
+
+The template must be marked as a **template repository** on GitHub. If it is not, the link below does not work.
+
+**English:**
+
+````markdown
+1. Create your own copy of the project: open the [<template-name> template](https://github.com/new?template_name=<template-name>&template_owner=4GeeksAcademy), choose a name, select **Public**, and create the repository.
+
+2. Open **your** repository in one of these two ways:
+   - **GitHub Codespaces (recommended):** click _Code → Codespaces → Create codespace on main_.
+   - **On your computer:** clone it and open the folder in your editor.
+
+     ```bash
+     git clone <your-repository-url>
+     ```
+````
+
+**Spanish:**
+
+````markdown
+1. Crea tu propia copia del proyecto: abre la [plantilla <template-name>](https://github.com/new?template_name=<template-name>&template_owner=4GeeksAcademy), elige un nombre, selecciona **Public** y crea el repositorio.
+
+2. Abre **tu** repositorio de una de estas dos formas:
+   - **GitHub Codespaces (recomendado):** pulsa _Code → Codespaces → Create codespace on main_.
+   - **En tu ordenador:** clónalo y abre la carpeta en tu editor.
+
+     ```bash
+     git clone <your-repository-url>
+     ```
+````
+
+Then add the project's own steps: file to edit, command to run, installation.
+
+## 🌱 Start 2: Branch
+
+**English:**
+
+````markdown
+1. Open **your** copy of the <repository-name> repository, in Codespaces or on your computer.
+
+2. Update `main` and create the branch for this project:
+
+   ```bash
+   git switch main
+   git pull
+   git switch -c <type>/<kebab-capability>
+   ```
+````
+
+**Spanish:**
+
+````markdown
+1. Abre **tu** copia del repositorio <repository-name>, en Codespaces o en tu ordenador.
+
+2. Actualiza `main` y crea la rama de este proyecto:
+
+   ```bash
+   git switch main
+   git pull
+   git switch -c <type>/<kebab-capability>
+   ```
+````
+
+Branch names follow the Git branching standard in `module-project-readme-generator`.
+
+## 📦 Submit A: Repository
+
+**English:**
+
+```markdown
+**What you submit:** the URL of your GitHub repository.
+
+1. **Update your repository.** Push your latest changes and check on GitHub that <required files> are there.
+2. **Check that it is public.** Open the URL in a private browser window. If you can see your code, your reviewer can too.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+```
+
+**Spanish:**
+
+```markdown
+**Qué entregas:** la URL de tu repositorio de GitHub.
+
+1. **Actualiza tu repositorio.** Sube tus últimos cambios y comprueba en GitHub que están <required files>.
+2. **Comprueba que es público.** Abre la URL en una ventana privada del navegador. Si ves tu código, quien lo revise también podrá verlo.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+```
+
+In early modules, show the push commands inside step 1:
+
+```bash
+git add .
+git commit -m "<what you did>"
+git push
+```
+
+## 📦 Submit B: Pull Request
+
+**English:**
+
+```markdown
+**What you submit:** the URL of your Pull Request.
+
+1. **Push your branch** `<type>/<kebab-capability>` and open a Pull Request to `main` in **your** repository. In the description, include:
+   - <required evidence>
+2. **Check that it is public.** Open the Pull Request URL in a private browser window. If you can see your changes, your reviewer can too.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+```
+
+**Spanish:**
+
+```markdown
+**Qué entregas:** la URL de tu Pull Request.
+
+1. **Sube tu rama** `<type>/<kebab-capability>` y abre un Pull Request hacia `main` en **tu** repositorio. En la descripción, incluye:
+   - <required evidence>
+2. **Comprueba que es público.** Abre la URL del Pull Request en una ventana privada del navegador. Si ves tus cambios, quien lo revise también podrá verlos.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+```
+
+If the student works in a fork, remind them to choose their own repository as the base of the Pull Request, not the 4Geeks one.
+
+## 📦 Submit C: File or link
+
+Use it only when the result does not belong in a GitHub repository. Choose **file** or **link** for the project and keep only that option.
+
+**English:**
+
+```markdown
+**What you submit:** <the file `name.ext` | the link to your video>.
+
+1. **Prepare it.** <Export the file with the exact name | Upload the video and copy its link>.
+2. **Check that it opens.** <Open the file once more | Open the link in a private browser window>.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, <attach the file | paste the link>, check the confirmation box, and click **Update assignment**.
+```
+
+**Spanish:**
+
+```markdown
+**Qué entregas:** <el archivo `name.ext` | el enlace a tu vídeo>.
+
+1. **Prepáralo.** <Exporta el archivo con el nombre exacto | Sube el vídeo y copia su enlace>.
+2. **Comprueba que se abre.** <Abre el archivo una vez más | Abre el enlace en una ventana privada del navegador>.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, <adjunta el archivo | pega el enlace>, marca la casilla de confirmación y pulsa **Update assignment**.
+```
+
+## Checklist
+
+- [ ] Only one submission format, starting with **What you submit** / **Qué entregas**
+- [ ] Last step is the paper plane step, unchanged
+- [ ] Start format matches the submission format in the table
+- [ ] English and Spanish have the same steps
+- [ ] For Start 1, the template repository is marked as a template on GitHub

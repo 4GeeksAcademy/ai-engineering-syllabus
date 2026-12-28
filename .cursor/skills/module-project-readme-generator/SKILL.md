@@ -142,9 +142,9 @@ By [@firstusername](https://github.com/firstusername) and [@secondusername](http
 
 ### 🌱 How to Start Section
 
-- Include the template repo link (default or confirmed)
-- Reference both Codespaces and local clone
-- Remind the student to create their own GitHub repo and update the remote URL
+- Use a start format from `.cursor/rules/project-start-and-submission.mdc`: **Template** (own repository) or **Branch** (existing repository)
+- Confirm that `template_repo` is marked as a template repository on GitHub; if it is not, tell the author
+- After the standard steps, add the project's own ones: file to edit, command to run, installation
 - Link to: [how to start a coding project](https://4geeks.com/lesson/how-to-start-a-project)
 - If a working branch is named, follow the **Git branching standard** below
 
@@ -189,9 +189,10 @@ When suggesting a branch, PR title, or label:
 
 ### 📦 How to Submit Section
 
-- Keep brief and consistent
-- Standard: push repo to GitHub and share according to the instructor's instructions
-- Add track-specific details when relevant (deployed URL, notebook export, specific branch name)
+- Copy **one** submission format from `.cursor/rules/project-start-and-submission.mdc`: **A. Repository**, **B. Pull Request** or **C. File or link**
+- Fill in only the marked parts: required files, branch name, Pull Request evidence
+- Keep the last step unchanged: submit with the paper plane button on 4Geeks.com
+- Never write "share it following your instructor's instructions"
 
 ---
 
@@ -251,6 +252,7 @@ Each file must include a link to its counterpart, **written in the target langua
 - [ ] All checklists use `- [ ]` format
 - [ ] Nested blockquotes used only for client-sourced or attributed requirements
 - [ ] Hidden metadata block present and correctly formatted
+- [ ] Start and submission sections use one format each from `project-start-and-submission.mdc`
 - [ ] Footer present in both languages with correct links
 - [ ] Both README.md and README.es.md generated and consistent
 - [ ] Alternate language link included in both files

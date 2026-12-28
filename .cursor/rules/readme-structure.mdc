@@ -92,6 +92,7 @@ By [@user](https://github.com/user) and [other contributors](https://github.com/
 
 - **Required placement:** always after the challenge (and its subsections) and **before** "What you need to do".
 - Instructions on how to begin the project (template, Codespaces, clone, etc.).
+- Use one of the start formats in `.cursor/rules/project-start-and-submission.mdc`.
 
 ## 6. "What you need to do" Section
 
@@ -114,10 +115,10 @@ By [@user](https://github.com/user) and [other contributors](https://github.com/
 ## 8. Submission Section
 
 ```markdown
-## 📦 How to submit this project / Cómo entregar este proyecto
+## 📦 How to Submit / Cómo entregar
 ```
 
-- Clear instructions on what to submit
+- Use exactly one of the three submission formats (Repository, Pull Request, File or link) in `.cursor/rules/project-start-and-submission.mdc`. Do not write a custom one.
 
 ## 9. Footer
 
@@ -195,9 +196,9 @@ Este y muchos otros proyectos son construidos por estudiantes como parte de los 
 
 ---
 
-## 📦 How to submit this project
+## 📦 How to Submit
 
-[Instructions]
+[Submission format A, B or C]
 
 ---
 
