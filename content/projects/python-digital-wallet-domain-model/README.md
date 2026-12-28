@@ -171,6 +171,8 @@ Work in stages. Each one leaves you with something you can check before you cont
 - [ ] Draw a class diagram with the four classes, their data with types, their main methods and the relationships between them
 - [ ] Write it in the `README.md` of your repository with Mermaid. GitHub draws it for you
 
+You decide the classes, their data and their relationships. For the Mermaid code you can get help from AI, because learning its syntax isn't part of this project. Then check that the diagram says what you decided.
+
 This is how you write a diagram with two classes, for a different problem:
 
 ````markdown
@@ -259,9 +261,9 @@ ACC-USD-1    200.00 USD
 - [ ] Withdraw the exact balance of an account. It works, and the balance is 0
 - [ ] Compare your diagram with your code. If something changed on the way, update the diagram
 
-⚠️ **IMPORTANT:** Use only what you have learned so far: the topics of Days 2 to 6, classes, type hints and dataclasses. The dates are text and they come in the data.
+⚠️ **IMPORTANT:** Use only what you have learned so far: functions, modules, collections, files, classes, type hints and dataclasses. The dates are text and they come in the data.
 
-⚠️ **IMPORTANT:** Write the code yourself, without AI. This is practice for your own reasoning.
+⚠️ **IMPORTANT:** Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. This is practice for your own reasoning. The Mermaid diagram is the exception: AI can write it for you.
 
 > Note: Every function and method needs types in its parameters and in its return value. If it returns nothing, write `-> None`.
 >

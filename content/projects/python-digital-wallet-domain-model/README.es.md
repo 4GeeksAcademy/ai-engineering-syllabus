@@ -171,6 +171,8 @@ Trabaja por etapas. Cada una te deja algo que puedes comprobar antes de seguir.
 - [ ] Dibuja un diagrama con las cuatro clases, sus datos con tipos, sus métodos principales y las relaciones entre ellas
 - [ ] Escríbelo en el `README.md` de tu repositorio con Mermaid. GitHub lo dibuja por ti
 
+Tú decides las clases, sus datos y sus relaciones. Para el código de Mermaid puedes apoyarte en la IA, porque aprender su sintaxis no es parte de este proyecto. Después comprueba que el diagrama dice lo que decidiste.
+
 Así se escribe un diagrama con dos clases, para otro problema:
 
 ````markdown
@@ -259,9 +261,9 @@ ACC-USD-1    200.00 USD
 - [ ] Retira el saldo exacto de una cuenta. Funciona, y el saldo queda en 0
 - [ ] Compara tu diagrama con tu código. Si algo cambió por el camino, actualiza el diagrama
 
-⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: los temas de los Días 2 a 6, clases, type hints y dataclasses. Las fechas son texto y llegan en los datos.
+⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: funciones, módulos, colecciones, archivos, clases, type hints y dataclasses. Las fechas son texto y llegan en los datos.
 
-⚠️ **IMPORTANTE:** Escribe tú el código, sin IA. Esto es práctica para tu propio razonamiento.
+⚠️ **IMPORTANTE:** Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Esto es práctica para tu propio razonamiento. El diagrama de Mermaid es la excepción: la IA puede escribirlo por ti.
 
 > Nota: Todas las funciones y métodos necesitan tipos en sus parámetros y en su valor de retorno. Si no retorna nada, escribe `-> None`.
 >

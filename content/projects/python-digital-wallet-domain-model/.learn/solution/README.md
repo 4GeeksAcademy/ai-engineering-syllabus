@@ -1,6 +1,6 @@
 # Digital Wallet Domain Model in Python - Reference Solution
 
-Four modules and one data file that cover every requirement in the project README, using only topics from Days 2 to 7:
+Four modules and one data file that cover every requirement in the project README, using only functions, modules, collections, files, classes, type hints and dataclasses:
 
 - [`models.py`](./models.py): the four classes and the operations
 - [`loader.py`](./loader.py): from JSON to objects
@@ -11,6 +11,8 @@ Four modules and one data file that cover every requirement in the project READM
 Copy the files to a project created from `python-hello` and run `uv run main.py`.
 
 ## Class diagram
+
+Students can use AI to write the Mermaid code. Evaluate the model it shows, not who wrote the syntax.
 
 ```mermaid
 classDiagram
@@ -57,7 +59,7 @@ A transaction can be in one history or in two, because a completed transfer appe
 - **`Wallet` runs the operations.** A transfer involves two accounts, so it doesn't belong to only one of them. The wallet also gives each transaction its number.
 - **`can_pay` checks the amount and the balance together.** Withdrawing and transferring share this rule.
 - **The checks come before any change.** A failed operation can't leave one account changed and the other one not.
-- **Failed operations return a transaction**, like the rest. There are no errors to handle until Day 10.
+- **Failed operations return a transaction**, like the rest. `try/except` is outside the scope of this project.
 - **Cents are `int`.** They are divided by 100 only when they are shown.
 - **`field(default_factory=list)`** gives each account its own history.
 
