@@ -428,9 +428,9 @@ Goodbye!
 
 Añade una opción que encuentre los dos primeros asientos libres que estén juntos en la misma fila.
 
-⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: los temas de los Días 2 y 3, listas, tuplas, sets y diccionarios. No necesitas archivos ni clases: las reservas se pierden al cerrar el programa.
+⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: variables, condicionales, bucles, funciones, módulos, listas, tuplas, sets y diccionarios. Los archivos y las clases están fuera del alcance de este proyecto: las reservas se pierden al cerrar el programa.
 
-⚠️ **IMPORTANTE:** Escribe tú el código, sin IA. Esto es práctica para tu propio razonamiento.
+⚠️ **IMPORTANTE:** Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Esto es práctica para tu propio razonamiento.
 
 > Nota: Para convertir `B7` en posiciones, recuerda que un texto funciona como una lista: `"B7"[0]` es `"B"` y `"B7"[1:]` es `"7"`. `"ABCDEFGH".index("B")` te da `1`.
 >

@@ -428,9 +428,9 @@ Goodbye!
 
 Add an option that finds the first two free seats next to each other in the same row.
 
-⚠️ **IMPORTANT:** Use only what you have learned so far: the topics of Days 2 and 3, lists, tuples, sets and dictionaries. You don't need files or classes: the bookings are lost when you close the program.
+⚠️ **IMPORTANT:** Use only what you have learned so far: variables, conditionals, loops, functions, modules, lists, tuples, sets and dictionaries. Files and classes are outside the scope of this project: the bookings are lost when you close the program.
 
-⚠️ **IMPORTANT:** Write the code yourself, without AI. This is practice for your own reasoning.
+⚠️ **IMPORTANT:** Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. This is practice for your own reasoning.
 
 > Note: To turn `B7` into positions, remember that a text works like a list: `"B7"[0]` is `"B"` and `"B7"[1:]` is `"7"`. `"ABCDEFGH".index("B")` gives you `1`.
 >

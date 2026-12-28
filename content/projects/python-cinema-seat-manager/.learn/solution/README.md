@@ -1,6 +1,6 @@
 # Cinema Seat Manager in Python - Reference Solution
 
-Four modules that cover every requirement in the project README, using only topics from Days 2 to 4:
+Four modules that cover every requirement in the project README, using only variables, conditionals, loops, functions, modules and collections:
 
 - [`room.py`](./room.py): create the room, check seats, count free seats
 - [`bookings.py`](./bookings.py): book and cancel
