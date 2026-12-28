@@ -4,7 +4,7 @@ from make_ids import make_ids
 from search import binary_search, build_index, dict_search, linear_search
 
 SIZES = [1_000, 100_000]
-MISSING_IDS = [f"NXV-{number}" for number in range(900_000, 900_050)]
+MISSING_IDS = [f"KLV-{number}" for number in range(900_000, 900_050)]
 
 
 def to_milliseconds(start):

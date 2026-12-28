@@ -19,7 +19,7 @@ _These instructions are [available in English](./README.md)._
 
 ## 🎯 Tu reto
 
-En Nexova, el equipo de soporte recibe llamadas como esta: "Llamo por el ticket NXV-000042". Quien responde recorre la lista hasta que lo encuentra. Con 96 tickets es lento. La empresa espera llegar a los **100 000**.
+En Kelvia, el equipo de soporte recibe llamadas como esta: "Llamo por el ticket KLV-000042". Quien responde recorre la lista hasta que lo encuentra. Con 96 tickets es lento. La empresa espera llegar a los **100 000**.
 
 Raquel, que dirige el equipo, te pide dos cosas:
 
@@ -35,12 +35,12 @@ Vas a escribir las tres estrategias, medirlas con 1000 y 100 000 IDs y defender 
 === Ticket Lookup ===
 Records loaded: 96
 
-Ticket ID (or exit): nxv-000042
-NXV-000042 | 2024-01-21 | Retail Iberia SL | COMPLAINT | CLOSED
-Escalation ignored for three business days
+Ticket ID (or exit): klv-000042
+KLV-000042 | 2026-10-22 | Mar Books | COMPLAINT | CLOSED
+Customer unhappy with the tone of the reply
 
-Ticket ID (or exit): NXV-000043
-NXV-000043 not found.
+Ticket ID (or exit): KLV-000043
+KLV-000043 not found.
 
 Ticket ID (or exit): exit
 
@@ -89,7 +89,7 @@ Raquel decide mañana. Llévale una tabla, no una opinión.
 
    def make_ids(amount):
        """Return a list of ticket IDs in random order. The seed makes it repeatable."""
-       ids = [f"NXV-{number:06d}" for number in range(1, amount + 1)]
+       ids = [f"KLV-{number:06d}" for number in range(1, amount + 1)]
        random.seed(6)
        random.shuffle(ids)
        return ids
@@ -152,7 +152,7 @@ Trabaja por etapas. Cada una te deja un programa que funciona, así que pruébal
 
 - [ ] Ordena los registros por `ticket_id` al cargarlos y crea una lista solo con los IDs, en el mismo orden
 - [ ] En `search.py`, escribe a mano una **búsqueda binaria**. Retorna la posición del ID, o `-1` si no está
-- [ ] Pide IDs hasta que se escriba `exit`. Las minúsculas también valen: `"nxv-000042".upper()` te da `"NXV-000042"`
+- [ ] Pide IDs hasta que se escriba `exit`. Las minúsculas también valen: `"klv-000042".upper()` te da `"KLV-000042"`
 
 Los IDs son texto, pero se pueden ordenar sin convertirlos. Todos tienen 6 dígitos, con ceros a la izquierda, así que el orden alfabético es el mismo que el numérico.
 
@@ -162,12 +162,12 @@ Los IDs son texto, pero se pueden ordenar sin convertirlos. Todos tienen 6 dígi
 === Ticket Lookup ===
 Records loaded: 96
 
-Ticket ID (or exit): nxv-000042
-NXV-000042 | 2024-01-21 | Retail Iberia SL | COMPLAINT | CLOSED
-Escalation ignored for three business days
+Ticket ID (or exit): klv-000042
+KLV-000042 | 2026-10-22 | Mar Books | COMPLAINT | CLOSED
+Customer unhappy with the tone of the reply
 
-Ticket ID (or exit): NXV-000043
-NXV-000043 not found.
+Ticket ID (or exit): KLV-000043
+KLV-000043 not found.
 
 Ticket ID (or exit): exit
 ```
@@ -178,18 +178,18 @@ Ticket ID (or exit): exit
 - [ ] Escribe una función que cree un diccionario a partir de la lista, con el ID como clave y su posición como valor, y otra que **busque en el diccionario**
 - [ ] Las tres búsquedas retornan lo mismo: la posición, o `-1`
 
-**Resultado esperado** al probarlas con la lista `["NXV-000001", "NXV-000005", "NXV-000009"]`:
+**Resultado esperado** al probarlas con la lista `["KLV-000001", "KLV-000005", "KLV-000009"]`:
 
 | ID | Lineal | Binaria | Diccionario |
 | -- | -----: | ------: | ----------: |
-| `NXV-000001` | 0 | 0 | 0 |
-| `NXV-000009` | 2 | 2 | 2 |
-| `NXV-000004` | -1 | -1 | -1 |
+| `KLV-000001` | 0 | 0 | 0 |
+| `KLV-000009` | 2 | 2 | 2 |
+| `KLV-000004` | -1 | -1 | -1 |
 
 ### Etapa 3: Medir
 
 - [ ] En `benchmark.py`, genera 1000 y 100 000 IDs con `make_ids`
-- [ ] Prepara los 100 IDs que vas a buscar: los 50 primeros de la lista y 50 que no existen, de `NXV-900000` a `NXV-900049`
+- [ ] Prepara los 100 IDs que vas a buscar: los 50 primeros de la lista y 50 que no existen, de `KLV-900000` a `KLV-900049`
 - [ ] Mide por separado, con `time.perf_counter`, cuánto se tarda en ordenar la lista y en crear el diccionario
 - [ ] Mide las mismas 100 búsquedas con cada estrategia y cuenta cuántos IDs encuentra
 - [ ] Muestra la tabla
@@ -211,7 +211,7 @@ Estas preguntas pueden ayudarte:
 ### Comprueba tu trabajo
 
 - [ ] Busca el primer ID, el último, uno que no existe y un texto vacío
-- [ ] Busca `NXV-000043`. No está en el archivo, porque su registro no era válido
+- [ ] Busca `KLV-000043`. No está en el archivo, porque su registro no era válido
 
 ⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: funciones, módulos, colecciones, archivos, ordenar, búsqueda lineal y binaria, y `time.perf_counter`. Las clases están fuera del alcance de este proyecto.
 

@@ -7,7 +7,7 @@ from writer import write_json
 
 BASE = Path(__file__).parent
 
-rows = load_rows(BASE / "data" / "incidents-nexova.csv")
+rows = load_rows(BASE / "data" / "incidents-kelvia.csv")
 rules = load_rules(BASE / "config" / "rules.yaml")
 valid, invalid = split_rows(rows, rules)
 summary = build_summary(valid, invalid, rules)

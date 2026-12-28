@@ -19,7 +19,7 @@ _Estas instrucciones están [disponibles en español](./README.es.md)._
 
 ## 🎯 Your challenge
 
-At Nexova, the support team receives calls like this one: "I'm calling about ticket NXV-000042". The person who answers scrolls through the list until they find it. With 96 tickets it's slow. The company expects to reach **100,000**.
+At Kelvia, the support team receives calls like this one: "I'm calling about ticket KLV-000042". The person who answers scrolls through the list until they find it. With 96 tickets it's slow. The company expects to reach **100,000**.
 
 Raquel, who leads the team, asks you for two things:
 
@@ -35,12 +35,12 @@ You will write the three strategies, measure them with 1,000 and 100,000 IDs, an
 === Ticket Lookup ===
 Records loaded: 96
 
-Ticket ID (or exit): nxv-000042
-NXV-000042 | 2024-01-21 | Retail Iberia SL | COMPLAINT | CLOSED
-Escalation ignored for three business days
+Ticket ID (or exit): klv-000042
+KLV-000042 | 2026-10-22 | Mar Books | COMPLAINT | CLOSED
+Customer unhappy with the tone of the reply
 
-Ticket ID (or exit): NXV-000043
-NXV-000043 not found.
+Ticket ID (or exit): KLV-000043
+KLV-000043 not found.
 
 Ticket ID (or exit): exit
 
@@ -89,7 +89,7 @@ Raquel decides tomorrow. Bring her a table, not an opinion.
 
    def make_ids(amount):
        """Return a list of ticket IDs in random order. The seed makes it repeatable."""
-       ids = [f"NXV-{number:06d}" for number in range(1, amount + 1)]
+       ids = [f"KLV-{number:06d}" for number in range(1, amount + 1)]
        random.seed(6)
        random.shuffle(ids)
        return ids
@@ -152,7 +152,7 @@ Work in stages. Each one leaves you with a program that works, so test it before
 
 - [ ] Sort the records by `ticket_id` when you load them, and create a list with only the IDs in the same order
 - [ ] In `search.py`, write a **binary search** by hand. It returns the position of the ID, or `-1` if it isn't there
-- [ ] Ask for IDs until the user types `exit`. Lowercase letters work too: `"nxv-000042".upper()` gives you `"NXV-000042"`
+- [ ] Ask for IDs until the user types `exit`. Lowercase letters work too: `"klv-000042".upper()` gives you `"KLV-000042"`
 
 The IDs are text, but they can be sorted without converting them. They all have 6 digits, with zeros on the left, so the alphabetical order is the same as the numerical order.
 
@@ -162,12 +162,12 @@ The IDs are text, but they can be sorted without converting them. They all have 
 === Ticket Lookup ===
 Records loaded: 96
 
-Ticket ID (or exit): nxv-000042
-NXV-000042 | 2024-01-21 | Retail Iberia SL | COMPLAINT | CLOSED
-Escalation ignored for three business days
+Ticket ID (or exit): klv-000042
+KLV-000042 | 2026-10-22 | Mar Books | COMPLAINT | CLOSED
+Customer unhappy with the tone of the reply
 
-Ticket ID (or exit): NXV-000043
-NXV-000043 not found.
+Ticket ID (or exit): KLV-000043
+KLV-000043 not found.
 
 Ticket ID (or exit): exit
 ```
@@ -178,18 +178,18 @@ Ticket ID (or exit): exit
 - [ ] Write a function that creates a dictionary from the list, with the ID as key and its position as value, and another one that **searches in the dictionary**
 - [ ] The three searches return the same: the position, or `-1`
 
-**Expected output** when you try them with the list `["NXV-000001", "NXV-000005", "NXV-000009"]`:
+**Expected output** when you try them with the list `["KLV-000001", "KLV-000005", "KLV-000009"]`:
 
 | ID | Linear | Binary | Dictionary |
 | -- | -----: | -----: | ---------: |
-| `NXV-000001` | 0 | 0 | 0 |
-| `NXV-000009` | 2 | 2 | 2 |
-| `NXV-000004` | -1 | -1 | -1 |
+| `KLV-000001` | 0 | 0 | 0 |
+| `KLV-000009` | 2 | 2 | 2 |
+| `KLV-000004` | -1 | -1 | -1 |
 
 ### Stage 3: Measure
 
 - [ ] In `benchmark.py`, create 1,000 and 100,000 IDs with `make_ids`
-- [ ] Prepare the 100 IDs to search: the first 50 of the list, and 50 that don't exist, from `NXV-900000` to `NXV-900049`
+- [ ] Prepare the 100 IDs to search: the first 50 of the list, and 50 that don't exist, from `KLV-900000` to `KLV-900049`
 - [ ] Measure separately, with `time.perf_counter`, how long it takes to sort the list and to build the dictionary
 - [ ] Measure the same 100 searches with each strategy and count how many IDs it finds
 - [ ] Show the table
@@ -211,7 +211,7 @@ These questions can help you:
 ### Check your work
 
 - [ ] Search for the first ID, the last one, one that doesn't exist and an empty text
-- [ ] Search for `NXV-000043`. It isn't in the file, because its record was not valid
+- [ ] Search for `KLV-000043`. It isn't in the file, because its record was not valid
 
 ⚠️ **IMPORTANT:** Use only what you have learned so far: functions, modules, collections, files, sorting, linear and binary search, and `time.perf_counter`. Classes are outside the scope of this project.
 
