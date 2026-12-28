@@ -1,0 +1,34 @@
+[
+  {
+    "id": "KLV-B01",
+    "text": "I opened the parcel and it's someone else's order. Mine was a pair of glasses, and I can't work without them."
+  },
+  {
+    "id": "KLV-B02",
+    "text": "How many days do I have to send back a jacket? I haven't opened it yet."
+  },
+  {
+    "id": "KLV-B03",
+    "text": "I need an invoice for last month's order with the tax number of my company. There's no hurry."
+  },
+  {
+    "id": "KLV-B04",
+    "text": "Since I changed my password I can't log in, and the email to reset it never arrives. I have to cancel an order before tonight."
+  },
+  {
+    "id": "KLV-B05",
+    "text": "I wrote the wrong street in the address. The parcel leaves next week. Can you change it?"
+  },
+  {
+    "id": "KLV-B06",
+    "text": "The mug arrived without a scratch, but it's not my style. I'd prefer to exchange it for the blue one."
+  },
+  {
+    "id": "KLV-B07",
+    "text": "The photos of the products take a long time to load on my phone. Everything else is fine."
+  },
+  {
+    "id": "KLV-B08",
+    "text": "This is the third time that I explain the same thing to a different person. Nobody reads the previous messages."
+  }
+]

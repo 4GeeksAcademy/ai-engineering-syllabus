@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Structured Ticket Triage with Pydantic",
+    "es": "Triaje estructurado de tickets con Pydantic"
+  },
+  "description": {
+    "en": "Turn the free text of a language model into validated data: a Pydantic model, prompts in versioned files, retries that send the error back, a log of each call and a concurrent batch of tickets.",
+    "es": "Convierte el texto libre de un modelo de lenguaje en datos validados: un modelo de Pydantic, prompts en archivos con versión, reintentos que devuelven el error, un log de cada llamada y un lote concurrente de tickets."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "support-ticket-triage-structured",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "llm",
+    "python",
+    "pydantic",
+    "asyncio"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/support-ticket-triage-structured/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-structured/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Structured Ticket Triage with Pydantic with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured #AIEngineering #LearnPack #4GeeksAcademy #llm #python #pydantic",
+      "es": "Acabo de completar Triaje estructurado de tickets con Pydantic con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured #AIEngineering #LearnPack #4GeeksAcademy #llm #python #pydantic"
+    },
+    {
+      "en": "Built and shipped: Structured Ticket Triage with Pydantic. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured #AIEngineering #LearnPack #4GeeksAcademy #llm #python #pydantic",
+      "es": "Construido y publicado: Triaje estructurado de tickets con Pydantic. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured #AIEngineering #LearnPack #4GeeksAcademy #llm #python #pydantic"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
