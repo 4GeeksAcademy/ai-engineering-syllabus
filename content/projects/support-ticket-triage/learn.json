@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Support Ticket Triage with an LLM",
+    "es": "Triaje de tickets de soporte con un LLM"
+  },
+  "description": {
+    "en": "Build your first program that calls a language model: classify support tickets by category and priority, handle a wrong key, a timeout and the usage limits with clear messages, and show what each call costs.",
+    "es": "Crea tu primer programa que llama a un modelo de lenguaje: clasifica tickets de soporte por categoría y prioridad, maneja una clave equivocada, un timeout y los límites de uso con mensajes claros, y muestra cuánto cuesta cada llamada."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "support-ticket-triage",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "llm",
+    "python",
+    "openai-sdk",
+    "prompt-engineering"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/support-ticket-triage/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Support Ticket Triage with an LLM with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage #AIEngineering #LearnPack #4GeeksAcademy #llm #python #openaisdk",
+      "es": "Acabo de completar Triaje de tickets de soporte con un LLM con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage #AIEngineering #LearnPack #4GeeksAcademy #llm #python #openaisdk"
+    },
+    {
+      "en": "Built and shipped: Support Ticket Triage with an LLM. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage #AIEngineering #LearnPack #4GeeksAcademy #llm #python #openaisdk",
+      "es": "Construido y publicado: Triaje de tickets de soporte con un LLM. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage #AIEngineering #LearnPack #4GeeksAcademy #llm #python #openaisdk"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
