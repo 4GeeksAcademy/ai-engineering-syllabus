@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Harden the Incident Processor in Python",
+    "es": "Refuerza el procesador de incidentes en Python"
+  },
+  "description": {
+    "en": "Make a Python data pipeline survive broken files: skip and log the damaged rows, explain what is missing, handle a service that doesn't answer, and write structured logs without exposing any customer email.",
+    "es": "Haz que un pipeline de datos en Python resista archivos rotos: salta y registra las filas dañadas, explica qué falta, maneja un servicio que no responde y escribe logs estructurados sin exponer ningún email de clientes."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "python-incident-processor-hardening",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "python",
+    "error-handling",
+    "logging",
+    "csv"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/python-incident-processor-hardening/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-processor-hardening/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Harden the Incident Processor in Python with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening #AIEngineering #LearnPack #4GeeksAcademy #python #errorhandling #logging",
+      "es": "Acabo de completar Refuerza el procesador de incidentes en Python con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening #AIEngineering #LearnPack #4GeeksAcademy #python #errorhandling #logging"
+    },
+    {
+      "en": "Built and shipped: Harden the Incident Processor in Python. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening #AIEngineering #LearnPack #4GeeksAcademy #python #errorhandling #logging",
+      "es": "Construido y publicado: Refuerza el procesador de incidentes en Python. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening #AIEngineering #LearnPack #4GeeksAcademy #python #errorhandling #logging"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
