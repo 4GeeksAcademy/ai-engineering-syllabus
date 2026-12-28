@@ -1,0 +1,962 @@
+[
+  {
+    "ticket_id": "NXV-000001",
+    "date": "2024-01-18",
+    "client_company": "FinServ Group",
+    "category": "ACCESS",
+    "description": "Role permissions not updated after department change",
+    "agent_id": "AGT-08",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000002",
+    "date": "2024-01-20",
+    "client_company": "CloudBase Ltd",
+    "category": "BILLING",
+    "description": "Missing credit note from previous billing cycle",
+    "agent_id": "AGT-03",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000003",
+    "date": "2024-01-14",
+    "client_company": "Retail Iberia SL",
+    "category": "ACCESS",
+    "description": "User locked out after three failed login attempts",
+    "agent_id": "AGT-14",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000004",
+    "date": "2024-01-27",
+    "client_company": "FinServ Group",
+    "category": "ACCESS",
+    "description": "SSO authentication failing for Microsoft 365 accounts",
+    "agent_id": "AGT-15",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000005",
+    "date": "2024-01-27",
+    "client_company": "RetailMax Corp",
+    "category": "HR_QUERY",
+    "description": "Request to update bank account for payroll",
+    "agent_id": "AGT-04",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000006",
+    "date": "2024-01-07",
+    "client_company": "UrbanMobility SA",
+    "category": "ACCESS",
+    "description": "Client admin cannot create sub-accounts",
+    "agent_id": "AGT-12",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000007",
+    "date": "2024-01-11",
+    "client_company": "DataBridge Ltd",
+    "category": "COMPLAINT",
+    "description": "Client reports inconsistent answers across agents",
+    "agent_id": "AGT-14",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000008",
+    "date": "2024-01-19",
+    "client_company": "InsureNow Group",
+    "category": "ACCESS",
+    "description": "SSO authentication failing for Microsoft 365 accounts",
+    "agent_id": "AGT-14",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000009",
+    "date": "2024-01-12",
+    "client_company": "Logify GmbH",
+    "category": "HR_QUERY",
+    "description": "Clarification needed on remote work expense policy",
+    "agent_id": "AGT-13",
+    "status": "CLOSED",
+    "satisfaction_score": 2
+  },
+  {
+    "ticket_id": "NXV-000010",
+    "date": "2024-01-23",
+    "client_company": "CloudBase Ltd",
+    "category": "HR_QUERY",
+    "description": "Clarification needed on remote work expense policy",
+    "agent_id": "AGT-07",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000011",
+    "date": "2024-01-24",
+    "client_company": "RetailMax Corp",
+    "category": "BILLING",
+    "description": "Missing credit note from previous billing cycle",
+    "agent_id": "AGT-15",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000012",
+    "date": "2024-01-05",
+    "client_company": "RetailMax Corp",
+    "category": "BILLING",
+    "description": "Invoice amount does not match agreed contract rate",
+    "agent_id": "AGT-03",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000013",
+    "date": "2024-01-17",
+    "client_company": "RetailMax Corp",
+    "category": "COMPLAINT",
+    "description": "Agent response time exceeded 48-hour SLA",
+    "agent_id": "AGT-12",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000014",
+    "date": "2024-01-03",
+    "client_company": "RetailMax Corp",
+    "category": "BILLING",
+    "description": "Client requesting VAT breakdown on recent invoice",
+    "agent_id": "AGT-06",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000015",
+    "date": "2024-01-28",
+    "client_company": "InsureNow Group",
+    "category": "ACCESS",
+    "description": "Client admin cannot create sub-accounts",
+    "agent_id": "AGT-07",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000016",
+    "date": "2024-01-02",
+    "client_company": "UrbanMobility SA",
+    "category": "ACCESS",
+    "description": "New team member cannot access the admin panel",
+    "agent_id": "AGT-04",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000018",
+    "date": "2024-01-04",
+    "client_company": "InsureNow Group",
+    "category": "COMPLAINT",
+    "description": "Agent response time exceeded 48-hour SLA",
+    "agent_id": "AGT-08",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000019",
+    "date": "2024-01-02",
+    "client_company": "Logify GmbH",
+    "category": "TECHNICAL",
+    "description": "Email notifications not being delivered to users",
+    "agent_id": "AGT-01",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000020",
+    "date": "2024-01-05",
+    "client_company": "CloudBase Ltd",
+    "category": "HR_QUERY",
+    "description": "Clarification needed on remote work expense policy",
+    "agent_id": "AGT-07",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000021",
+    "date": "2024-01-20",
+    "client_company": "PharmaCore SL",
+    "category": "HR_QUERY",
+    "description": "Clarification needed on remote work expense policy",
+    "agent_id": "AGT-11",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000022",
+    "date": "2024-01-08",
+    "client_company": "RetailMax Corp",
+    "category": "TECHNICAL",
+    "description": "API endpoint returns incorrect data for date ranges",
+    "agent_id": "AGT-05",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000023",
+    "date": "2024-01-29",
+    "client_company": "RetailMax Corp",
+    "category": "TECHNICAL",
+    "description": "Integration with CRM stopped syncing last night",
+    "agent_id": "AGT-11",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000024",
+    "date": "2024-01-19",
+    "client_company": "MediaFirst SA",
+    "category": "HR_QUERY",
+    "description": "Query about probation period terms in contract",
+    "agent_id": "AGT-07",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000025",
+    "date": "2024-01-13",
+    "client_company": "RetailMax Corp",
+    "category": "TECHNICAL",
+    "description": "User unable to log in after password reset",
+    "agent_id": "AGT-04",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000026",
+    "date": "2024-01-10",
+    "client_company": "SkyTech SL",
+    "category": "TECHNICAL",
+    "description": "Integration with CRM stopped syncing last night",
+    "agent_id": "AGT-01",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000027",
+    "date": "2024-01-28",
+    "client_company": "InsureNow Group",
+    "category": "HR_QUERY",
+    "description": "Query about probation period terms in contract",
+    "agent_id": "AGT-01",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000028",
+    "date": "2024-01-26",
+    "client_company": "Logify GmbH",
+    "category": "ACCESS",
+    "description": "User locked out after three failed login attempts",
+    "agent_id": "AGT-11",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000029",
+    "date": "2024-01-25",
+    "client_company": "SkyTech SL",
+    "category": "TECHNICAL",
+    "description": "Email notifications not being delivered to users",
+    "agent_id": "AGT-11",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000030",
+    "date": "2024-01-21",
+    "client_company": "TechNova Inc",
+    "category": "TECHNICAL",
+    "description": "Integration with CRM stopped syncing last night",
+    "agent_id": "AGT-13",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000031",
+    "date": "2024-01-24",
+    "client_company": "FinServ Group",
+    "category": "TECHNICAL",
+    "description": "User unable to log in after password reset",
+    "agent_id": "AGT-15",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000032",
+    "date": "2024-01-07",
+    "client_company": "FinServ Group",
+    "category": "COMPLAINT",
+    "description": "Complaint about tone of communication from agent",
+    "agent_id": "AGT-15",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000033",
+    "date": "2024-01-27",
+    "client_company": "FinServ Group",
+    "category": "ACCESS",
+    "description": "Role permissions not updated after department change",
+    "agent_id": "AGT-15",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000034",
+    "date": "2024-01-15",
+    "client_company": "Retail Iberia SL",
+    "category": "ACCESS",
+    "description": "User locked out after three failed login attempts",
+    "agent_id": "AGT-13",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000035",
+    "date": "2024-01-31",
+    "client_company": "DataBridge Ltd",
+    "category": "BILLING",
+    "description": "Client requesting VAT breakdown on recent invoice",
+    "agent_id": "AGT-02",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000036",
+    "date": "2024-01-04",
+    "client_company": "RetailMax Corp",
+    "category": "TECHNICAL",
+    "description": "Integration with CRM stopped syncing last night",
+    "agent_id": "AGT-11",
+    "status": "CLOSED",
+    "satisfaction_score": 1
+  },
+  {
+    "ticket_id": "NXV-000037",
+    "date": "2024-01-31",
+    "client_company": "Logify GmbH",
+    "category": "TECHNICAL",
+    "description": "User unable to log in after password reset",
+    "agent_id": "AGT-11",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000038",
+    "date": "2024-01-29",
+    "client_company": "DataBridge Ltd",
+    "category": "HR_QUERY",
+    "description": "Question on overtime policy during public holidays",
+    "agent_id": "AGT-15",
+    "status": "CLOSED",
+    "satisfaction_score": 2
+  },
+  {
+    "ticket_id": "NXV-000039",
+    "date": "2024-01-27",
+    "client_company": "RetailMax Corp",
+    "category": "HR_QUERY",
+    "description": "Query about probation period terms in contract",
+    "agent_id": "AGT-05",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000040",
+    "date": "2024-01-31",
+    "client_company": "TechNova Inc",
+    "category": "HR_QUERY",
+    "description": "Question on overtime policy during public holidays",
+    "agent_id": "AGT-08",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000041",
+    "date": "2024-01-05",
+    "client_company": "PharmaCore SL",
+    "category": "TECHNICAL",
+    "description": "Dashboard loading times exceed 30 seconds",
+    "agent_id": "AGT-06",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000042",
+    "date": "2024-01-21",
+    "client_company": "Retail Iberia SL",
+    "category": "COMPLAINT",
+    "description": "Escalation ignored for three business days",
+    "agent_id": "AGT-10",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000044",
+    "date": "2024-01-12",
+    "client_company": "CloudBase Ltd",
+    "category": "HR_QUERY",
+    "description": "Request to update bank account for payroll",
+    "agent_id": "AGT-08",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000045",
+    "date": "2024-01-12",
+    "client_company": "DataBridge Ltd",
+    "category": "BILLING",
+    "description": "Missing credit note from previous billing cycle",
+    "agent_id": "AGT-06",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000046",
+    "date": "2024-01-31",
+    "client_company": "Retail Iberia SL",
+    "category": "HR_QUERY",
+    "description": "Request to update bank account for payroll",
+    "agent_id": "AGT-02",
+    "status": "CLOSED",
+    "satisfaction_score": 1
+  },
+  {
+    "ticket_id": "NXV-000047",
+    "date": "2024-01-01",
+    "client_company": "TechNova Inc",
+    "category": "TECHNICAL",
+    "description": "Email notifications not being delivered to users",
+    "agent_id": "AGT-06",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000048",
+    "date": "2024-01-03",
+    "client_company": "DataBridge Ltd",
+    "category": "TECHNICAL",
+    "description": "Application throws 500 error on report export",
+    "agent_id": "AGT-10",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000049",
+    "date": "2024-01-26",
+    "client_company": "UrbanMobility SA",
+    "category": "ACCESS",
+    "description": "New team member cannot access the admin panel",
+    "agent_id": "AGT-05",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000050",
+    "date": "2024-01-26",
+    "client_company": "FinServ Group",
+    "category": "TECHNICAL",
+    "description": "User unable to log in after password reset",
+    "agent_id": "AGT-11",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000051",
+    "date": "2024-01-26",
+    "client_company": "CloudBase Ltd",
+    "category": "TECHNICAL",
+    "description": "Mobile app crashes on iOS 17 after update",
+    "agent_id": "AGT-06",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000052",
+    "date": "2024-01-05",
+    "client_company": "SkyTech SL",
+    "category": "TECHNICAL",
+    "description": "Dashboard loading times exceed 30 seconds",
+    "agent_id": "AGT-09",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000053",
+    "date": "2024-01-15",
+    "client_company": "Logify GmbH",
+    "category": "TECHNICAL",
+    "description": "Mobile app crashes on iOS 17 after update",
+    "agent_id": "AGT-10",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000054",
+    "date": "2024-01-31",
+    "client_company": "UrbanMobility SA",
+    "category": "TECHNICAL",
+    "description": "User unable to log in after password reset",
+    "agent_id": "AGT-12",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000055",
+    "date": "2024-01-02",
+    "client_company": "RetailMax Corp",
+    "category": "BILLING",
+    "description": "Payment processed but service still showing suspended",
+    "agent_id": "AGT-07",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000056",
+    "date": "2024-01-29",
+    "client_company": "Retail Iberia SL",
+    "category": "BILLING",
+    "description": "Client requesting VAT breakdown on recent invoice",
+    "agent_id": "AGT-10",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000057",
+    "date": "2024-01-20",
+    "client_company": "InsureNow Group",
+    "category": "ACCESS",
+    "description": "Client admin cannot create sub-accounts",
+    "agent_id": "AGT-09",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000058",
+    "date": "2024-01-10",
+    "client_company": "RetailMax Corp",
+    "category": "TECHNICAL",
+    "description": "Mobile app crashes on iOS 17 after update",
+    "agent_id": "AGT-10",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000059",
+    "date": "2024-01-28",
+    "client_company": "InsureNow Group",
+    "category": "ACCESS",
+    "description": "Password reset email not arriving in inbox",
+    "agent_id": "AGT-15",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000060",
+    "date": "2024-01-14",
+    "client_company": "Logify GmbH",
+    "category": "COMPLAINT",
+    "description": "Escalation ignored for three business days",
+    "agent_id": "AGT-07",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000061",
+    "date": "2024-01-14",
+    "client_company": "Logify GmbH",
+    "category": "COMPLAINT",
+    "description": "Client reports inconsistent answers across agents",
+    "agent_id": "AGT-06",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000062",
+    "date": "2024-01-03",
+    "client_company": "Retail Iberia SL",
+    "category": "TECHNICAL",
+    "description": "User unable to log in after password reset",
+    "agent_id": "AGT-07",
+    "status": "CLOSED",
+    "satisfaction_score": 2
+  },
+  {
+    "ticket_id": "NXV-000063",
+    "date": "2024-01-18",
+    "client_company": "TechNova Inc",
+    "category": "COMPLAINT",
+    "description": "Complaint about tone of communication from agent",
+    "agent_id": "AGT-09",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000064",
+    "date": "2024-01-12",
+    "client_company": "InsureNow Group",
+    "category": "COMPLAINT",
+    "description": "Escalation ignored for three business days",
+    "agent_id": "AGT-14",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000065",
+    "date": "2024-01-12",
+    "client_company": "Retail Iberia SL",
+    "category": "HR_QUERY",
+    "description": "Clarification needed on remote work expense policy",
+    "agent_id": "AGT-09",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000066",
+    "date": "2024-01-08",
+    "client_company": "Retail Iberia SL",
+    "category": "ACCESS",
+    "description": "Role permissions not updated after department change",
+    "agent_id": "AGT-14",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000067",
+    "date": "2024-01-08",
+    "client_company": "PharmaCore SL",
+    "category": "BILLING",
+    "description": "Dispute over pro-rata charge for partial month",
+    "agent_id": "AGT-13",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000068",
+    "date": "2024-01-09",
+    "client_company": "TechNova Inc",
+    "category": "BILLING",
+    "description": "Double charge detected on last monthly statement",
+    "agent_id": "AGT-05",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000069",
+    "date": "2024-01-06",
+    "client_company": "FinServ Group",
+    "category": "ACCESS",
+    "description": "Client admin cannot create sub-accounts",
+    "agent_id": "AGT-11",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000070",
+    "date": "2024-01-21",
+    "client_company": "TechNova Inc",
+    "category": "BILLING",
+    "description": "Invoice amount does not match agreed contract rate",
+    "agent_id": "AGT-12",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000071",
+    "date": "2024-01-11",
+    "client_company": "FinServ Group",
+    "category": "BILLING",
+    "description": "Client requesting VAT breakdown on recent invoice",
+    "agent_id": "AGT-05",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000072",
+    "date": "2024-01-29",
+    "client_company": "TechNova Inc",
+    "category": "TECHNICAL",
+    "description": "Application throws 500 error on report export",
+    "agent_id": "AGT-03",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000073",
+    "date": "2024-01-15",
+    "client_company": "InsureNow Group",
+    "category": "TECHNICAL",
+    "description": "Dashboard loading times exceed 30 seconds",
+    "agent_id": "AGT-08",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000074",
+    "date": "2024-01-25",
+    "client_company": "DataBridge Ltd",
+    "category": "ACCESS",
+    "description": "New team member cannot access the admin panel",
+    "agent_id": "AGT-06",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000075",
+    "date": "2024-01-22",
+    "client_company": "UrbanMobility SA",
+    "category": "COMPLAINT",
+    "description": "Escalation ignored for three business days",
+    "agent_id": "AGT-09",
+    "status": "CLOSED",
+    "satisfaction_score": 2
+  },
+  {
+    "ticket_id": "NXV-000076",
+    "date": "2024-01-20",
+    "client_company": "TechNova Inc",
+    "category": "ACCESS",
+    "description": "New team member cannot access the admin panel",
+    "agent_id": "AGT-04",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000077",
+    "date": "2024-01-10",
+    "client_company": "Logify GmbH",
+    "category": "HR_QUERY",
+    "description": "Request for confirmation of employment letter",
+    "agent_id": "AGT-01",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000078",
+    "date": "2024-01-05",
+    "client_company": "PharmaCore SL",
+    "category": "HR_QUERY",
+    "description": "Clarification needed on remote work expense policy",
+    "agent_id": "AGT-12",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000079",
+    "date": "2024-01-26",
+    "client_company": "Logify GmbH",
+    "category": "COMPLAINT",
+    "description": "Agent response time exceeded 48-hour SLA",
+    "agent_id": "AGT-07",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000080",
+    "date": "2024-01-30",
+    "client_company": "Retail Iberia SL",
+    "category": "ACCESS",
+    "description": "Role permissions not updated after department change",
+    "agent_id": "AGT-10",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000081",
+    "date": "2024-01-21",
+    "client_company": "PharmaCore SL",
+    "category": "BILLING",
+    "description": "Client requesting VAT breakdown on recent invoice",
+    "agent_id": "AGT-02",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000082",
+    "date": "2024-01-26",
+    "client_company": "UrbanMobility SA",
+    "category": "TECHNICAL",
+    "description": "Dashboard loading times exceed 30 seconds",
+    "agent_id": "AGT-14",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000083",
+    "date": "2024-01-08",
+    "client_company": "PharmaCore SL",
+    "category": "TECHNICAL",
+    "description": "Mobile app crashes on iOS 17 after update",
+    "agent_id": "AGT-07",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000084",
+    "date": "2024-01-11",
+    "client_company": "CloudBase Ltd",
+    "category": "ACCESS",
+    "description": "Role permissions not updated after department change",
+    "agent_id": "AGT-13",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000085",
+    "date": "2024-01-04",
+    "client_company": "DataBridge Ltd",
+    "category": "TECHNICAL",
+    "description": "Mobile app crashes on iOS 17 after update",
+    "agent_id": "AGT-04",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000087",
+    "date": "2024-01-08",
+    "client_company": "Retail Iberia SL",
+    "category": "HR_QUERY",
+    "description": "Query about holiday entitlement for part-time contract",
+    "agent_id": "AGT-05",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000088",
+    "date": "2024-01-25",
+    "client_company": "InsureNow Group",
+    "category": "COMPLAINT",
+    "description": "Agent response time exceeded 48-hour SLA",
+    "agent_id": "AGT-03",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000089",
+    "date": "2024-01-15",
+    "client_company": "InsureNow Group",
+    "category": "HR_QUERY",
+    "description": "Clarification needed on remote work expense policy",
+    "agent_id": "AGT-11",
+    "status": "CLOSED",
+    "satisfaction_score": 3
+  },
+  {
+    "ticket_id": "NXV-000091",
+    "date": "2024-01-15",
+    "client_company": "Retail Iberia SL",
+    "category": "BILLING",
+    "description": "Payment processed but service still showing suspended",
+    "agent_id": "AGT-08",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000092",
+    "date": "2024-01-12",
+    "client_company": "DataBridge Ltd",
+    "category": "BILLING",
+    "description": "Invoice amount does not match agreed contract rate",
+    "agent_id": "AGT-05",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000093",
+    "date": "2024-01-12",
+    "client_company": "MediaFirst SA",
+    "category": "BILLING",
+    "description": "Invoice amount does not match agreed contract rate",
+    "agent_id": "AGT-11",
+    "status": "CLOSED",
+    "satisfaction_score": 5
+  },
+  {
+    "ticket_id": "NXV-000094",
+    "date": "2024-01-13",
+    "client_company": "RetailMax Corp",
+    "category": "BILLING",
+    "description": "Dispute over pro-rata charge for partial month",
+    "agent_id": "AGT-09",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000095",
+    "date": "2024-01-07",
+    "client_company": "Logify GmbH",
+    "category": "TECHNICAL",
+    "description": "Mobile app crashes on iOS 17 after update",
+    "agent_id": "AGT-08",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000096",
+    "date": "2024-01-26",
+    "client_company": "Logify GmbH",
+    "category": "ACCESS",
+    "description": "Password reset email not arriving in inbox",
+    "agent_id": "AGT-02",
+    "status": "OPEN",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000097",
+    "date": "2024-01-15",
+    "client_company": "RetailMax Corp",
+    "category": "TECHNICAL",
+    "description": "Mobile app crashes on iOS 17 after update",
+    "agent_id": "AGT-09",
+    "status": "DISCARDED",
+    "satisfaction_score": null
+  },
+  {
+    "ticket_id": "NXV-000098",
+    "date": "2024-01-13",
+    "client_company": "PharmaCore SL",
+    "category": "BILLING",
+    "description": "Client requesting VAT breakdown on recent invoice",
+    "agent_id": "AGT-11",
+    "status": "CLOSED",
+    "satisfaction_score": 2
+  },
+  {
+    "ticket_id": "NXV-000099",
+    "date": "2024-01-03",
+    "client_company": "Logify GmbH",
+    "category": "ACCESS",
+    "description": "New team member cannot access the admin panel",
+    "agent_id": "AGT-09",
+    "status": "CLOSED",
+    "satisfaction_score": 4
+  },
+  {
+    "ticket_id": "NXV-000100",
+    "date": "2024-01-28",
+    "client_company": "InsureNow Group",
+    "category": "TECHNICAL",
+    "description": "Mobile app crashes on iOS 17 after update",
+    "agent_id": "AGT-14",
+    "status": "OPEN",
+    "satisfaction_score": null
+  }
+]

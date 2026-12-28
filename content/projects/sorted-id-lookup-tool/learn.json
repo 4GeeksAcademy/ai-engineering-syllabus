@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Sorted ID Lookup Tool",
+    "es": "Buscador de tickets por ID ordenado"
+  },
+  "description": {
+    "en": "Build a ticket lookup tool in Python with a binary search written by hand, and measure linear search, binary search and a dictionary with 1,000 and 100,000 IDs to defend your choice with a table of times and a one-line conclusion.",
+    "es": "Construye en Python un buscador de tickets con una búsqueda binaria escrita a mano, y mide la búsqueda lineal, la binaria y un diccionario con 1000 y 100 000 IDs para defender tu elección con una tabla de tiempos y una conclusión de una línea."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "sorted-id-lookup-tool",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "python",
+    "algorithms",
+    "binary-search",
+    "dictionaries"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/sorted-id-lookup-tool/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/sorted-id-lookup-tool/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Sorted ID Lookup Tool with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/sorted-id-lookup-tool #AIEngineering #LearnPack #4GeeksAcademy #python #algorithms #binarysearch",
+      "es": "Acabo de completar Buscador de tickets por ID ordenado con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/sorted-id-lookup-tool #AIEngineering #LearnPack #4GeeksAcademy #python #algorithms #binarysearch"
+    },
+    {
+      "en": "Built and shipped: Sorted ID Lookup Tool. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/sorted-id-lookup-tool #AIEngineering #LearnPack #4GeeksAcademy #python #algorithms #binarysearch",
+      "es": "Construido y publicado: Buscador de tickets por ID ordenado. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/sorted-id-lookup-tool #AIEngineering #LearnPack #4GeeksAcademy #python #algorithms #binarysearch"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
