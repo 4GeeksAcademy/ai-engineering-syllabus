@@ -1,0 +1,10 @@
+[
+  {"role": "system", "tokens": 60, "content": "You help the customers of a plant shop. Be brief and friendly."},
+  {"role": "user", "tokens": 30, "content": "Hi, I'm writing about order 5521."},
+  {"role": "assistant", "tokens": 25, "content": "Hello! How can I help you with it?"},
+  {"role": "user", "tokens": 70, "content": "The fern arrived with brown leaves. I watered it, and it's still the same."},
+  {"role": "assistant", "tokens": 80, "content": "I'm sorry. Some leaves can suffer during the trip. Cut the brown ones and wait one week."},
+  {"role": "user", "tokens": 35, "content": "A week has gone by and nothing has changed."},
+  {"role": "assistant", "tokens": 40, "content": "Then we can send you a new one, free of charge."},
+  {"role": "user", "tokens": 20, "content": "Great. What was my order number?"}
+]
