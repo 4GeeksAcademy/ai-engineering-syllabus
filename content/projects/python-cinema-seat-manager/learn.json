@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Cinema Seat Manager in Python",
+    "es": "Gestor de asientos de cine en Python"
+  },
+  "description": {
+    "en": "Build a console program in Python for the ticket office of a small cinema: show the room, book and cancel seats, and count free seats by row. Model the room with a list of lists and the bookings with a dictionary, and organize the code in modules.",
+    "es": "Construye en Python un programa de consola para la taquilla de un cine pequeño: muestra la sala, reserva y cancela asientos y cuenta los libres por fila. Representa la sala con una lista de listas y las reservas con un diccionario, y organiza el código en módulos."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "python-cinema-seat-manager",
+  "difficulty": "easy",
+  "duration": 4,
+  "technologies": [
+    "python",
+    "lists",
+    "dictionaries",
+    "modules"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/python-cinema-seat-manager/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-cinema-seat-manager/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Cinema Seat Manager in Python with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-cinema-seat-manager #AIEngineering #LearnPack #4GeeksAcademy #python #lists #dictionaries",
+      "es": "Acabo de completar Gestor de asientos de cine en Python con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-cinema-seat-manager #AIEngineering #LearnPack #4GeeksAcademy #python #lists #dictionaries"
+    },
+    {
+      "en": "Built and shipped: Cinema Seat Manager in Python. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-cinema-seat-manager #AIEngineering #LearnPack #4GeeksAcademy #python #lists #dictionaries",
+      "es": "Construido y publicado: Gestor de asientos de cine en Python. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-cinema-seat-manager #AIEngineering #LearnPack #4GeeksAcademy #python #lists #dictionaries"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
