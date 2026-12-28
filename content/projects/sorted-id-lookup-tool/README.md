@@ -213,9 +213,9 @@ These questions can help you:
 - [ ] Search for the first ID, the last one, one that doesn't exist and an empty text
 - [ ] Search for `NXV-000043`. It isn't in the file, because its record was not valid
 
-⚠️ **IMPORTANT:** Use only what you have learned so far: the topics of Days 2 to 5, sorting, linear and binary search, and `time.perf_counter`. You don't need classes.
+⚠️ **IMPORTANT:** Use only what you have learned so far: functions, modules, collections, files, sorting, linear and binary search, and `time.perf_counter`. Classes are outside the scope of this project.
 
-⚠️ **IMPORTANT:** Write the code yourself, without AI. This is practice for your own reasoning.
+⚠️ **IMPORTANT:** Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. This is practice for your own reasoning.
 
 > Note: `make_ids` returns the IDs in random order on purpose. Sorting a list that is already sorted is much faster, and the table would be misleading.
 >

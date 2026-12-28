@@ -1,6 +1,6 @@
 # Sorted ID Lookup Tool - Reference Solution
 
-Five modules that cover every requirement in the project README, using only topics from Days 2 to 6:
+Five modules that cover every requirement in the project README, using only functions, modules, collections, files, sorting and searching:
 
 - [`loader.py`](./loader.py): records sorted by ID
 - [`search.py`](./search.py): linear, binary and dictionary

@@ -213,9 +213,9 @@ Estas preguntas pueden ayudarte:
 - [ ] Busca el primer ID, el último, uno que no existe y un texto vacío
 - [ ] Busca `NXV-000043`. No está en el archivo, porque su registro no era válido
 
-⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: los temas de los Días 2 a 5, ordenar, búsqueda lineal y binaria, y `time.perf_counter`. No necesitas clases.
+⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: funciones, módulos, colecciones, archivos, ordenar, búsqueda lineal y binaria, y `time.perf_counter`. Las clases están fuera del alcance de este proyecto.
 
-⚠️ **IMPORTANTE:** Escribe tú el código, sin IA. Esto es práctica para tu propio razonamiento.
+⚠️ **IMPORTANTE:** Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Esto es práctica para tu propio razonamiento.
 
 > Nota: `make_ids` retorna los IDs desordenados a propósito. Ordenar una lista que ya está ordenada es mucho más rápido, y la tabla engañaría.
 >
