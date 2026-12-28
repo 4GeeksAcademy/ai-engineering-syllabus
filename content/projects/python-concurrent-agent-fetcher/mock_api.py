@@ -3,6 +3,7 @@
 Run it in its own terminal and leave it open: uv run mock_api.py
 You don't need to change this file.
 """
+
 import json
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -30,14 +31,17 @@ for number, agent_name in enumerate(NAMES, start=1):
 
 
 def waiting_time(agent_id):
-    """Return the seconds that the server takes to answer. Always the same for each agent."""
+    """Return the seconds the server takes. Always the same for each agent."""
     if agent_id in SLOW_AGENTS:
         return SLOW_SECONDS
     return 0.2 + int(agent_id[4:]) % 4 / 10
 
 
 class DirectoryHandler(BaseHTTPRequestHandler):
+    """Answer the requests of the agent directory."""
+
     def do_GET(self):  # noqa: N802
+        """Return one agent as JSON, after its waiting time."""
         agent = AGENTS.get(self.path.removeprefix("/agents/"))
         if agent is None:
             self.answer(404, {"error": "Agent not found"})
@@ -46,6 +50,7 @@ class DirectoryHandler(BaseHTTPRequestHandler):
         self.answer(200, agent)
 
     def answer(self, status, data):
+        """Send a JSON answer."""
         try:
             self.send_response(status)
             self.send_header("Content-Type", "application/json")
@@ -55,7 +60,7 @@ class DirectoryHandler(BaseHTTPRequestHandler):
             pass  # The client stopped waiting before the answer was ready
 
     def log_message(self, format, *args):
-        pass  # Keep the terminal quiet
+        """Keep the terminal quiet."""
 
 
 if __name__ == "__main__":
