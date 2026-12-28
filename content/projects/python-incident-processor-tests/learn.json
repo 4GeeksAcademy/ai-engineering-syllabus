@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Test Suite for the Incident Processor in Python",
+    "es": "Suite de tests para el procesador de incidentes en Python"
+  },
+  "description": {
+    "en": "Write a pytest suite for a real data pipeline: parametrized cases, fixtures with small data files, simulated HTTP answers, error paths and a privacy test, and prove that it catches a deliberate bug.",
+    "es": "Escribe una suite de pytest para un pipeline de datos real: casos parametrizados, fixtures con pequeños archivos de datos, respuestas HTTP simuladas, caminos de error y un test de privacidad, y demuestra que detecta un bug deliberado."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "python-incident-processor-tests",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "python",
+    "pytest",
+    "testing",
+    "mocking"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/python-incident-processor-tests/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-processor-tests/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Test Suite for the Incident Processor in Python with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-tests #AIEngineering #LearnPack #4GeeksAcademy #python #pytest #testing",
+      "es": "Acabo de completar Suite de tests para el procesador de incidentes en Python con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-tests #AIEngineering #LearnPack #4GeeksAcademy #python #pytest #testing"
+    },
+    {
+      "en": "Built and shipped: Test Suite for the Incident Processor in Python. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-tests #AIEngineering #LearnPack #4GeeksAcademy #python #pytest #testing",
+      "es": "Construido y publicado: Suite de tests para el procesador de incidentes en Python. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-tests #AIEngineering #LearnPack #4GeeksAcademy #python #pytest #testing"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
