@@ -406,11 +406,11 @@ Average per customer: $49.34
 
 ⚠️ **IMPORTANT:** Use only what you have learned so far: variables, conversions, operators, f-strings, `input()`, `print()`, `if` / `elif` / `else`, `for` with `range`, `while`, `break` and `continue`. Do not write your own functions, and do not try to store all the prices: the receipt only needs how many items there were and how much they add up to.
 
-⚠️ **IMPORTANT:** Write the code yourself, without AI. This is practice for your own reasoning.
+⚠️ **IMPORTANT:** Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. This is practice for your own reasoning.
 
 > Note: `input()` always gives you text. Think about what must happen first: checking for `done`, or turning the text into a number.
 >
-> Note: If the cashier types something that is not a number, such as `abc`, the program stops with an error. That is expected in this project. You will learn to handle it on Day 10.
+> Note: If the cashier types something that is not a number, such as `abc`, the program stops with an error. That is expected: handling that error is outside the scope of this project.
 
 ---
 

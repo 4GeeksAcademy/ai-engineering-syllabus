@@ -1,6 +1,6 @@
 # Console Shop Checkout - Reference Solution
 
-One Python file, [`solution.py`](./solution.py), that covers every requirement in the project README. It uses only what students know by Day 2: no functions of their own, no collections, no `try/except`.
+One Python file, [`solution.py`](./solution.py), that covers every requirement in the project README. It uses only variables, input and output, conditionals and loops: no functions of their own, no collections, no `try/except`.
 
 Run it by copying its content into `main.py` of the student project:
 
@@ -36,7 +36,7 @@ day summary
 - **The subtotal is rounded before the comparison.** `89.92 + 9.04 + 1.04` is slightly above 100 in Python. Without `round()` the receipt would show a subtotal of $100.00 and charge $90.00. Students get this as a hint; it is not evaluated.
 - **A customer without items uses a turn.** Receipts are numbered by turn, so a number can be missing from the receipts. In session 3 there is no receipt for customer 4.
 - **The average is protected by `if customers_served > 0`.** Otherwise `quit` before the first customer divides by zero.
-- **Text that is not a number stops the program.** This is accepted until Day 10, when students learn to handle errors.
+- **Text that is not a number stops the program.** This is accepted: handling errors is outside the scope of this project.
 
 ## Expected results
 
@@ -65,4 +65,4 @@ The project README has the full sample sessions. These are the results to look f
 
 ## Reviewing a different solution
 
-Accept other structures, such as an outer `while` with a turn counter, or `if / else` instead of `continue`. What matters is the behavior in the sample sessions and that only Day 2 topics are used.
+Accept other structures, such as an outer `while` with a turn counter, or `if / else` instead of `continue`. What matters is the behavior in the sample sessions and that only the topics of the project are used.

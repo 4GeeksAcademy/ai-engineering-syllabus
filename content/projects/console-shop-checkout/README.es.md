@@ -406,11 +406,11 @@ Average per customer: $49.34
 
 ⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: variables, conversiones, operadores, f-strings, `input()`, `print()`, `if` / `elif` / `else`, `for` con `range`, `while`, `break` y `continue`. No escribas funciones propias ni intentes guardar todos los precios: el recibo solo necesita cuántos artículos hubo y cuánto suman.
 
-⚠️ **IMPORTANTE:** Escribe tú el código, sin IA. Esto es práctica para tu propio razonamiento.
+⚠️ **IMPORTANTE:** Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Esto es práctica para tu propio razonamiento.
 
 > Nota: `input()` siempre te da texto. Piensa qué debe ocurrir primero: comprobar si es `done` o convertir el texto en un número.
 >
-> Nota: Si se escribe algo que no es un número, como `abc`, el programa se detiene con un error. En este proyecto es lo esperado. Aprenderás a controlarlo en el Día 10.
+> Nota: Si se escribe algo que no es un número, como `abc`, el programa se detiene con un error. Es lo esperado: controlar ese error está fuera del alcance de este proyecto.
 
 ---
 
