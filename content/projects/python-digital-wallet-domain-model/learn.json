@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Digital Wallet Domain Model in Python",
+    "es": "Modelo de dominio de una billetera digital en Python"
+  },
+  "description": {
+    "en": "Design a typed domain model for a multi-currency digital wallet in Python: draw the class diagram, write the dataclasses, load a customer from JSON, and run deposits, withdrawals and transfers that record every attempt and never lose a cent.",
+    "es": "Diseña en Python un modelo de dominio con tipos para una billetera digital con varias monedas: dibuja el diagrama de clases, escribe las dataclasses, carga un cliente desde JSON y ejecuta depósitos, retiros y transferencias que registran cada intento y no pierden ni un céntimo."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "python-digital-wallet-domain-model",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "python",
+    "dataclasses",
+    "type-hints",
+    "oop"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/python-digital-wallet-domain-model/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-digital-wallet-domain-model/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Digital Wallet Domain Model in Python with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-digital-wallet-domain-model #AIEngineering #LearnPack #4GeeksAcademy #python #dataclasses #typehints",
+      "es": "Acabo de completar Modelo de dominio de una billetera digital en Python con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-digital-wallet-domain-model #AIEngineering #LearnPack #4GeeksAcademy #python #dataclasses #typehints"
+    },
+    {
+      "en": "Built and shipped: Digital Wallet Domain Model in Python. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-digital-wallet-domain-model #AIEngineering #LearnPack #4GeeksAcademy #python #dataclasses #typehints",
+      "es": "Construido y publicado: Modelo de dominio de una billetera digital en Python. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-digital-wallet-domain-model #AIEngineering #LearnPack #4GeeksAcademy #python #dataclasses #typehints"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
