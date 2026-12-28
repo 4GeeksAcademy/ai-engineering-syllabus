@@ -1,6 +1,6 @@
 # LLM Cost Estimator - Reference Solution
 
-Three modules that cover every requirement in the project README, using only Day 2 and Day 3 topics:
+Three modules that cover every requirement in the project README, using only variables, conditionals, loops, functions, modules and `uv`:
 
 - [`pricing.py`](./pricing.py): one function per calculation
 - [`display.py`](./display.py): money format and `rich` table

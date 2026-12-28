@@ -277,11 +277,11 @@ Console().print(table)
 - [ ] Open `main.py` and check that there are no calculations in it
 - [ ] Write your own `README.md` for the project: what it does, how to run it and one example with its result
 
-⚠️ **IMPORTANT:** Use only what you have learned so far: the topics of Day 2, functions, modules and `uv`. You don't need files, lists or dictionaries.
+⚠️ **IMPORTANT:** Use only what you have learned so far: variables, conditionals, loops, functions, modules and `uv`. Files, lists and dictionaries are outside the scope of this project.
 
-⚠️ **IMPORTANT:** Write the code yourself, without AI. This is practice for your own reasoning.
+⚠️ **IMPORTANT:** Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. This is practice for your own reasoning.
 
-> Note: If you type something that is not a number, such as `abc`, the program stops with an error. That is expected in this project. You will learn to handle it on Day 10.
+> Note: If you type something that is not a number, such as `abc`, the program stops with an error. That is expected: handling that error is outside the scope of this project.
 
 ---
 

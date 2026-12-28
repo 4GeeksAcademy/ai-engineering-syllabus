@@ -277,11 +277,11 @@ Console().print(table)
 - [ ] Abre `main.py` y comprueba que no contiene cálculos
 - [ ] Escribe tu propio `README.md` del proyecto: qué hace, cómo se ejecuta y un ejemplo con su resultado
 
-⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: los temas del Día 2, funciones, módulos y `uv`. No necesitas archivos, listas ni diccionarios.
+⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: variables, condicionales, bucles, funciones, módulos y `uv`. Los archivos, las listas y los diccionarios están fuera del alcance de este proyecto.
 
-⚠️ **IMPORTANTE:** Escribe tú el código, sin IA. Esto es práctica para tu propio razonamiento.
+⚠️ **IMPORTANTE:** Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Esto es práctica para tu propio razonamiento.
 
-> Nota: Si escribes algo que no es un número, como `abc`, el programa se detiene con un error. En este proyecto es lo esperado. Aprenderás a controlarlo en el Día 10.
+> Nota: Si escribes algo que no es un número, como `abc`, el programa se detiene con un error. Es lo esperado: controlar ese error está fuera del alcance de este proyecto.
 
 ---
 
