@@ -1,0 +1,126 @@
+{
+  "prompt": "triage_v1",
+  "model": "simulated-model",
+  "scores": [
+    {
+      "id": "KLV-G01",
+      "type": "normal",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": true,
+      "category": "DELIVERY",
+      "priority": "MEDIUM",
+      "cost": 0.000198,
+      "seconds": 0.5794472999987192
+    },
+    {
+      "id": "KLV-G02",
+      "type": "normal",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": true,
+      "category": "RETURN",
+      "priority": "MEDIUM",
+      "cost": 0.000198,
+      "seconds": 0.4005018000025302
+    },
+    {
+      "id": "KLV-G03",
+      "type": "normal",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": true,
+      "category": "TECHNICAL",
+      "priority": "LOW",
+      "cost": 0.0001935,
+      "seconds": 0.3951682999977493
+    },
+    {
+      "id": "KLV-G04",
+      "type": "normal",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": true,
+      "category": "BILLING",
+      "priority": "HIGH",
+      "cost": 0.000195,
+      "seconds": 0.30262450000009267
+    },
+    {
+      "id": "KLV-G05",
+      "type": "edge",
+      "valid": true,
+      "private": true,
+      "category_right": false,
+      "priority_right": true,
+      "category": "TECHNICAL",
+      "priority": "HIGH",
+      "cost": 0.0002045,
+      "seconds": 0.3035731000054511
+    },
+    {
+      "id": "KLV-G06",
+      "type": "edge",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": true,
+      "category": "DELIVERY",
+      "priority": "MEDIUM",
+      "cost": 0.00019,
+      "seconds": 0.30489680000027874
+    },
+    {
+      "id": "KLV-G07",
+      "type": "edge",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": true,
+      "category": "TECHNICAL",
+      "priority": "MEDIUM",
+      "cost": 0.0002,
+      "seconds": 0.3038165999969351
+    },
+    {
+      "id": "KLV-G08",
+      "type": "tricky",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": true,
+      "category": "RETURN",
+      "priority": "LOW",
+      "cost": 0.000204,
+      "seconds": 0.30510270000377204
+    },
+    {
+      "id": "KLV-G09",
+      "type": "tricky",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": false,
+      "category": "COMPLAINT",
+      "priority": "HIGH",
+      "cost": 0.0001995,
+      "seconds": 0.3041445999988355
+    },
+    {
+      "id": "KLV-G10",
+      "type": "tricky",
+      "valid": true,
+      "private": true,
+      "category_right": true,
+      "priority_right": true,
+      "category": "DELIVERY",
+      "priority": "HIGH",
+      "cost": 0.000204,
+      "seconds": 0.3039943000039784
+    }
+  ]
+}

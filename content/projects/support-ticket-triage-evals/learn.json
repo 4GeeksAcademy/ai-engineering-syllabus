@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Measure Your Ticket Triage",
+    "es": "Mide tu triaje de tickets"
+  },
+  "description": {
+    "en": "Find out if a new prompt is really better: evaluate a golden set of 10 tickets with pytest, compare right answers, cost and latency of two versions, decide with numbers and show a summary in streaming.",
+    "es": "Averigua si un prompt nuevo es mejor de verdad: evalúa un golden set de 10 tickets con pytest, compara aciertos, coste y latencia de dos versiones, decide con números y muestra un resumen en streaming."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "support-ticket-triage-evals",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "llm",
+    "python",
+    "evals",
+    "pytest"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/support-ticket-triage-evals/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-evals/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Measure Your Ticket Triage with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals #AIEngineering #LearnPack #4GeeksAcademy #llm #python #evals",
+      "es": "Acabo de completar Mide tu triaje de tickets con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals #AIEngineering #LearnPack #4GeeksAcademy #llm #python #evals"
+    },
+    {
+      "en": "Built and shipped: Measure Your Ticket Triage. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals #AIEngineering #LearnPack #4GeeksAcademy #llm #python #evals",
+      "es": "Construido y publicado: Mide tu triaje de tickets. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals #AIEngineering #LearnPack #4GeeksAcademy #llm #python #evals"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
