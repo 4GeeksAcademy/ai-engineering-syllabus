@@ -1,8 +1,8 @@
 valid_categories:
-  - TECHNICAL
+  - DELIVERY
+  - RETURN
   - BILLING
-  - ACCESS
-  - HR_QUERY
+  - TECHNICAL
   - COMPLAINT
 valid_statuses:
   - OPEN

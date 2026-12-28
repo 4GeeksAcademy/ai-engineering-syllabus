@@ -1,0 +1,101 @@
+ticket_id,date,client_company,category,description,agent_id,status,customer_email,satisfaction_score
+KLV-000001,2026-10-14,Alba Beauty,DELIVERY,Order arrived two days after the promised date,AGT-07,CLOSED,pablo.rossi39@example.com,1
+KLV-000002,2026-10-02,Paper Fox,TECHNICAL,Shopping cart is emptied after signing in,AGT-01,DISCARDED,nora.novak63@example.com,
+KLV-000003,2026-10-07,Northwind Toys,RETURN,Return label link does not open,AGT-17,CLOSED,ben.weber51@example.com,5
+KLV-000004,2026-10-31,Oslo Living,RETURN,Return label link does not open,AGT-09,DISCARDED,nora.weber16@example.com,
+KLV-000005,2026-10-27,Oslo Living,TECHNICAL,Search returns no results for valid products,AGT-13,CLOSED,ana.lopez87@example.com,3
+KLV-000006,2026-10-26,Oslo Living,RETURN,Return rejected without an explanation,AGT-06,OPEN,omar.novak39@example.com,
+KLV-000007,2026-10-08,Zen Tea House,TECHNICAL,Password reset email never arrives,AGT-09,CLOSED,clara.costa98@example.com,5
+KLV-000008,2026-10-20,Luna Shoes,RETURN,Customer asks how many days are left to return,AGT-20,OPEN,pablo.silva69@example.com,
+KLV-000009,2026-10-10,Verde Garden,BILLING,Payment accepted but the order was not created,AGT-01,CLOSED,clara.meyer10@example.com,4
+KLV-000010,2026-10-28,Luna Shoes,BILLING,Payment accepted but the order was not created,AGT-20,CLOSED,omar.meyer27@example.com,3
+KLV-000011,2026-10-13,Northwind Toys,BILLING,Invoice shows the wrong company name,AGT-03,CLOSED,pablo.meyer71@example.com,4
+KLV-000012,2026-10-13,Volt Bikes,DELIVERY,Package marked as delivered but never arrived,AGT-7,OPEN,iris.novak86@example.com,
+KLV-000013,2026-10-09,Verde Garden,RETURN,Return rejected without an explanation,AGT-16,CLOSED,leo.diaz69@example.com,3
+KLV-000014,2026-10-08,Oslo Living,COMPLAINT,Customer waited four days for a first reply,AGT-05,CLOSED,leo.novak80@example.com,3
+KLV-000015,2026-10-08,Alba Beauty,TECHNICAL,Checkout page freezes on the payment step,AGT-19,OPEN,pablo.rossi73@example.com,
+KLV-000016,2026-10-02,Zen Tea House,TECHNICAL,Shopping cart is emptied after signing in,AGT-20,CLOSED,ben.meyer67@example.com,4
+KLV-000017,2026-10-16,Oslo Living,TECHNICAL,Shopping cart is emptied after signing in,AGT-08,CLOSED,ben.weber71@example.com,2
+KLV-000018,2026-10-07,Pixel Corner,DELIVERY,Courier left the parcel at the wrong address,AGT-03,CLOSED,nora.meyer86@example.com,3
+KLV-000019,2026-10-08,Zen Tea House,DELIVERY,Package marked as delivered but never arrived,AGT-07,OPEN,ana.meyer44@example.com,
+KLV-000020,2026-10-25,Northwind Toys,RETURN,Customer asks how many days are left to return,AGT-08,CLOSED,omar.weber25@example.com,1
+KLV-000021,2026-10-06,Tiny Trek,TECHNICAL,Shopping cart is emptied after signing in,AGT-19,CLOSED,iris.weber64@example.com,5
+KLV-000022,2026-10-17,Mar Books,DELIVERY,Tracking number shows no updates for five days,AGT-09,OPEN,hugo.meyer99@example.com,
+KLV-000023,2026-10-20,Pixel Corner,DELIVERY,Tracking number shows no updates for five days,AGT-18,OPEN,iris.novak72@example.com,
+KLV-000024,2026-10-21,Verde Garden,DELIVERY,Order arrived two days after the promised date,AGT-15,OPEN,clara.lopez48@example.com,
+KLV-000025,2026-10-05,Zen Tea House,BILLING,Customer needs an invoice with tax details,AGT-12,OPEN,ben.diaz83@example.com,
+KLV-000026,2026-10-12,Northwind Toys,BILLING,Invoice shows the wrong company name,AGT-19,OPEN,ana.diaz63@example.com,
+KLV-000027,2026-10-23,Luna Shoes,DELIVERY,Order arrived two days after the promised date,AGT-01,DISCARDED,pablo.rossi54@example.com,
+KLV-000028,2026-10-12,Mar Books,DELIVERY,Order arrived two days after the promised date,AGT-19,CLOSED,marta.lopez85@example.com,5
+KLV-000029,2026-10-17,Tiny Trek,BILLING,Invoice shows the wrong company name,AGT-14,CLOSED,clara.meyer28@example.com,1
+KLV-000030,2026-10-24,Luna Shoes,RETURN,Request to exchange shoes for a larger size,AGT-08,CLOSED,clara.weber73@example.com,4
+KLV-000031,2026-10-06,Pixel Corner,DELIVERY,Delivery attempted while the customer was at home,AGT-19,CLOSED,clara.meyer58@example.com,4
+KLV-000032,2026-10-13,Oslo Living,DELIVERY,Tracking number shows no updates for five days,AGT-02,CLOSED,nora.costa85@example.com,2
+KLV-000033,2026-10-10,Volt Bikes,DELIVERY,Order arrived two days after the promised date,AGT-19,DISCARDED,iris.silva17@example.com,
+KLV-000034,2026-10-15,Oslo Living,COMPLAINT,Ticket closed without solving the problem,AGT-06,OPEN,hugo.rossi29@example.com,
+KLV-000035,2026-10-12,Zen Tea House,RETURN,Request to exchange shoes for a larger size,AGT-01,DISCARDED,pablo.weber89@example.com,
+KLV-000036,2026-10-04,Pixel Corner,DELIVERY,Customer wants to change the delivery address,AGT-12,CLOSED,pablo.diaz92@example.com,4
+KLV-000037,2026-10-13,Volt Bikes,RETURN,Customer sent back the wrong product,AGT-09,CLOSED,nora.costa50@example.com,3
+KLV-000038,2026-10-14,Volt Bikes,DELIVERY,Order arrived two days after the promised date,AGT-10,CLOSED,nora.novak59@example.com,2
+KLV-000039,2026-10-09,Volt Bikes,DELIVERY,Tracking number shows no updates for five days,AGT-16,CLOSED,pablo.novak96@example.com,5
+KLV-000040,2026-10-31,Zen Tea House,DELIVERY,Customer wants to change the delivery address,AGT-02,CLOSED,pablo.costa83@example.com,3
+KLV-000041,2026-10-09,Northwind Toys,RETURN,Customer asks how many days are left to return,AGT-06,CLOSED,hugo.silva71@example.com,5
+KLV-000042,2026-10-22,Mar Books,COMPLAINT,Customer unhappy with the tone of the reply,AGT-03,CLOSED,leo.diaz29@example.com,5
+KLV-000043,2026-10-29,Mar Books,REFUND,Customer wants the money back on a store card,AGT-16,OPEN,pablo.lopez99@example.com,
+KLV-000044,2026-10-16,Oslo Living,RETURN,Return rejected without an explanation,AGT-08,CLOSED,clara.novak64@example.com,5
+KLV-000045,2026-10-24,Pixel Corner,BILLING,Customer needs an invoice with tax details,AGT-18,CLOSED,ana.costa35@example.com,3
+KLV-000046,2026-10-31,Luna Shoes,RETURN,Customer asks how many days are left to return,AGT-18,CLOSED,ana.diaz53@example.com,3
+KLV-000047,2026-10-07,Tiny Trek,DELIVERY,Customer wants to change the delivery address,AGT-13,CLOSED,iris.novak16@example.com,4
+KLV-000048,2026-10-03,Verde Garden,RETURN,Customer sent back the wrong product,AGT-11,DISCARDED,pablo.meyer69@example.com,
+KLV-000049,2026-10-17,Luna Shoes,BILLING,Invoice shows the wrong company name,AGT-09,CLOSED,ana.novak25@example.com,1
+KLV-000050,2026-10-09,Volt Bikes,TECHNICAL,Password reset email never arrives,AGT-12,CLOSED,nora.weber48@example.com,3
+KLV-000051,2026-10-31,Volt Bikes,BILLING,Payment accepted but the order was not created,AGT-11,CLOSED,nora.novak93@example.com,4
+KLV-000052,2026-10-06,Oslo Living,DELIVERY,Courier left the parcel at the wrong address,AGT-09,OPEN,ben.lopez89@example.com,
+KLV-000053,2026-10-12,Verde Garden,RETURN,Return label link does not open,AGT-03,OPEN,pablo.lopez21@example.com,
+KLV-000054,2026-10-23,Luna Shoes,COMPLAINT,Customer waited four days for a first reply,AGT-13,CLOSED,hugo.weber17@example.com,5
+KLV-000055,2026-10-19,Casa Nube,TECHNICAL,Order history page shows an error,AGT-03,CLOSED,iris.silva84@example.com,5
+KLV-000056,2026-10-17,Paper Fox,BILLING,Gift card balance is lower than expected,AGT-08,CLOSED,ben.novak70@example.com,2
+KLV-000057,2026-10-04,Oslo Living,BILLING,Discount code was not applied at checkout,AGT-19,OPEN,marta.meyer12@example.com,
+KLV-000058,2026-10-21,Verde Garden,TECHNICAL,Product photos do not load on mobile,AGT-01,DISCARDED,nora.rossi84@example.com,
+KLV-000059,2026-10-22,Pixel Corner,DELIVERY,Delivery attempted while the customer was at home,AGT-20,DISCARDED,pablo.novak12@example.com,
+KLV-000060,2026-10-28,Mar Books,RETURN,Return label link does not open,AGT-19,OPEN,marta.lopez77@example.com,
+KLV-000061,2026-10-10,Northwind Toys,RETURN,Return label link does not open,AGT-15,OPEN,clara.silva35@example.com,
+KLV-000062,2026-10-17,Mar Books,RETURN,Customer sent back the wrong product,AGT-18,OPEN,nora.rossi19@example.com,
+KLV-000063,2026-10-22,Paper Fox,DELIVERY,Order arrived two days after the promised date,AGT-04,OPEN,leo.costa82@example.com,
+KLV-000064,2026-10-01,Luna Shoes,DELIVERY,Order arrived two days after the promised date,AGT-14,DISCARDED,pablo.rossi43@example.com,
+KLV-000065,2026-10-19,Oslo Living,RETURN,Return rejected without an explanation,AGT-01,DISCARDED,iris.novak28@example.com,
+KLV-000066,2026-10-14,Zen Tea House,COMPLAINT,Three agents gave three different answers,AGT-12,CLOSED,clara.lopez55@example.com,3
+KLV-000067,2026-10-02,Tiny Trek,DELIVERY,Tracking number shows no updates for five days,AGT-16,CLOSED,iris.weber49@example.com,3
+KLV-000068,2026-10-05,Mar Books,RETURN,Return rejected without an explanation,AGT-04,CLOSED,nora.weber84@example.com,3
+KLV-000069,2026-10-19,Tiny Trek,BILLING,Gift card balance is lower than expected,AGT-08,CLOSED,ana.rossi26@example.com,5
+KLV-000070,2026-10-02,Zen Tea House,COMPLAINT,Three agents gave three different answers,AGT-20,CLOSED,clara.meyer56@example.com,1
+KLV-000071,2026-10-19,Casa Nube,TECHNICAL,Search returns no results for valid products,AGT-17,OPEN,ana.lopez.example.com,
+KLV-000072,2026-10-21,Zen Tea House,COMPLAINT,Customer unhappy with the tone of the reply,AGT-05,CLOSED,omar.novak88@example.com,4
+KLV-000073,2026-10-10,Zen Tea House,RETURN,Request to exchange shoes for a larger size,AGT-03,CLOSED,marta.diaz75@example.com,3
+KLV-000074,2026-10-28,Northwind Toys,RETURN,Return rejected without an explanation,AGT-13,DISCARDED,hugo.diaz35@example.com,
+KLV-000075,2026-10-29,Pixel Corner,COMPLAINT,Three agents gave three different answers,AGT-11,CLOSED,marta.costa70@example.com,4
+KLV-000076,2026-10-24,Paper Fox,DELIVERY,Customer wants to change the delivery address,AGT-17,OPEN,pablo.meyer97@example.com,
+KLV-000077,2026-10-28,Casa Nube,COMPLAINT,Customer unhappy with the tone of the reply,AGT-09,OPEN,clara.meyer17@example.com,
+KLV-000078,2026-10-01,Casa Nube,DELIVERY,Customer wants to change the delivery address,AGT-10,DISCARDED,clara.silva79@example.com,
+KLV-000079,2026-10-26,Paper Fox,DELIVERY,Courier left the parcel at the wrong address,AGT-02,OPEN,omar.diaz22@example.com,
+KLV-000080,2026-10-15,Oslo Living,DELIVERY,Order arrived two days after the promised date,AGT-08,OPEN,pablo.lopez15@example.com,
+KLV-000081,2026-10-19,Pixel Corner,COMPLAINT,Three agents gave three different answers,AGT-10,CLOSED,hugo.weber54@example.com,4
+KLV-000082,2026-10-01,Zen Tea House,RETURN,Return label link does not open,AGT-11,CLOSED,iris.novak72@example.com,3
+KLV-000083,2026-10-04,Volt Bikes,RETURN,Customer asks how many days are left to return,AGT-10,OPEN,clara.costa38@example.com,
+KLV-000084,2026-10-10,Tiny Trek,BILLING,Gift card balance is lower than expected,AGT-14,CLOSED,hugo.meyer76@example.com,3
+KLV-000085,2026-10-23,Luna Shoes,TECHNICAL,Shopping cart is emptied after signing in,AGT-20,OPEN,marta.weber99@example.com,
+KLV-000086,2026-10-12,Northwind Toys,DELIVERY,Courier left the parcel at the wrong address,AGT-16,DISCARDED,omar.silva46@example.com,
+KLV-000087,2026-10-03,Oslo Living,BILLING,Customer needs an invoice with tax details,AGT-04,CLOSED,hugo.lopez37@example.com,4
+KLV-000088,2026-10-24,Luna Shoes,BILLING,Discount code was not applied at checkout,AGT-12,CLOSED,iris.weber81@example.com,
+KLV-000089,2026-10-24,Paper Fox,TECHNICAL,Shopping cart is emptied after signing in,AGT-02,OPEN,iris.weber90@example.com,
+KLV-000090,2026-10-16,Paper Fox,DELIVERY,Customer wants to change the delivery address,AGT-11,CLOSED,ben.silva43@example.com,5
+KLV-000091,2026-10-31,Oslo Living,BILLING,Customer needs an invoice with tax details,AGT-15,OPEN,marta.rossi68@example.com,
+KLV-000092,2026-10-18,Pixel Corner,DELIVERY,Tracking number shows no updates for five days,AGT-19,CLOSED,marta.weber78@example.com,1
+KLV-000093,2026-10-02,Mar Books,DELIVERY,Delivery attempted while the customer was at home,AGT-08,DISCARDED,leo.meyer26@example.com,
+KLV-000094,2026-10-29,Mar Books,BILLING,Payment accepted but the order was not created,AGT-16,CLOSED,iris.weber54@example.com,5
+KLV-000095,2026-10-26,Paper Fox,TECHNICAL,Order history page shows an error,AGT-14,OPEN,hugo.rossi57@example.com,
+KLV-000096,2026-10-02,Pixel Corner,BILLING,Payment accepted but the order was not created,AGT-06,CLOSED,clara.weber17@example.com,4
+KLV-000097,2026-10-18,Northwind Toys,DELIVERY,Delivery attempted while the customer was at home,AGT-19,OPEN,ben.rossi60@example.com,
+KLV-000098,2026-10-14,Pixel Corner,TECHNICAL,Password reset email never arrives,AGT-12,CLOSED,hugo.costa51@example.com,4
+KLV-000099,2026-10-29,Oslo Living,DELIVERY,Package marked as delivered but never arrived,AGT-20,OPEN,nora.lopez48@example.com,
+KLV-000100,2026-10-04,Casa Nube,COMPLAINT,Customer waited four days for a first reply,AGT-18,OPEN,ben.silva34@example.com,

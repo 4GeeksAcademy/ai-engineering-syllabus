@@ -9,7 +9,7 @@ Five modules that cover every requirement in the project README, using only func
 - [`main.py`](./main.py): the pipeline, in order
 - [`config/rules.yaml`](./config/rules.yaml): lists, ranges and limits
 
-To run it, copy these files to a project created from `python-hello`, add [`data/incidents-nexova.csv`](../../data/incidents-nexova.csv) in its `data` folder, and run:
+To run it, copy these files to a project created from `python-hello`, add [`data/incidents-kelvia.csv`](../../data/incidents-kelvia.csv) in its `data` folder, and run:
 
 ```bash
 uv add pyyaml
@@ -22,7 +22,7 @@ Other projects read these files. Don't change their names or fields.
 
 | File | Content |
 | ---- | ------- |
-| `data/incidents-nexova.csv` | Input, 100 records. It is never modified |
+| `data/incidents-kelvia.csv` | Input, 100 records. It is never modified |
 | `config/rules.yaml` | `valid_categories`, `valid_statuses`, `min_description_length`, `score_range`, `alerts` |
 | `output/summary.json` | `total_records`, `valid_records`, `invalid_records`, `invalid_by_reason`, `by_category`, `by_status`, `average_score`, `alerts` |
 | `output/incidents_clean.json` | List of 96 records: `ticket_id`, `date`, `client_company`, `category`, `description`, `agent_id`, `status`, `satisfaction_score` (number or `null`) |
@@ -32,10 +32,10 @@ Other projects read these files. Don't change their names or fields.
 | Value | Reference |
 | ----- | --------- |
 | Records | 100 in total, 96 valid, 4 invalid |
-| Invalid | `NXV-000017` company, `NXV-000043` category, `NXV-000086` email, `NXV-000090` score |
-| By status | OPEN 27, CLOSED 56, DISCARDED 13 |
-| By category | TECHNICAL 28, BILLING 18, ACCESS 21, HR_QUERY 17, COMPLAINT 12 |
-| Average score | 3.84 |
+| Invalid | `KLV-000012` agent, `KLV-000043` category, `KLV-000071` email, `KLV-000088` score |
+| By status | OPEN 29, CLOSED 53, DISCARDED 14 |
+| By category | DELIVERY 31, RETURN 23, BILLING 17, TECHNICAL 14, COMPLAINT 11 |
+| Average score | 3.45 |
 | Alerts | Both |
 
 ## Key decisions
@@ -52,7 +52,7 @@ Other projects read these files. Don't change their names or fields.
 
 | What you see | Likely cause |
 | ------------ | ------------ |
-| The average is not 3.84 | Empty scores counted as 0, or invalid records included |
+| The average is not 3.45 | Empty scores counted as 0, or invalid records included |
 | More than 4 invalid records | An empty score is rejected in tickets that are not `CLOSED` |
 | `ValueError` in `int()` | An empty score was converted |
 | `FileNotFoundError` from another folder | Paths written as `"data/..."` |

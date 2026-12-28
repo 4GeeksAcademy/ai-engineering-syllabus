@@ -19,7 +19,7 @@ _Estas instrucciones están [disponibles en español](./README.es.md)._
 
 ## 🎯 Your challenge
 
-Nexova answers support tickets for other companies. Every month, its ticket system exports a file with all the incidents. Raquel, who leads the support team, opens it in a spreadsheet, deletes the rows with errors, counts by hand and writes a summary. It takes her a whole morning, and last month she deleted a row that was right.
+Kelvia answers support tickets for online stores. Every month, its ticket system exports a file with all the incidents. Raquel, who leads the support team, opens it in a spreadsheet, deletes the rows with errors, counts by hand and writes a summary. It takes her a whole morning, and last month she deleted a row that was right.
 
 She asked you for a program that does it the same way every time:
 
@@ -38,14 +38,14 @@ She asked you for a program that does it the same way every time:
 Records read: 100
 Valid: 96
 Invalid: 4
-- NXV-000017: missing_client_company
-- NXV-000043: invalid_category
-- NXV-000086: invalid_email
-- NXV-000090: missing_score
+- KLV-000012: invalid_agent_id
+- KLV-000043: invalid_category
+- KLV-000071: invalid_email
+- KLV-000088: missing_score
 
 Alerts: 2
-- Average score 3.84 is below the minimum of 4.0
-- 27 open tickets, over the maximum of 25
+- Average score 3.45 is below the minimum of 4.0
+- 29 open tickets, over the maximum of 25
 
 Files saved in output: summary.json, incidents_clean.json
 ```
@@ -60,31 +60,31 @@ The program also creates two files. The names, the fields and their order are fi
   "valid_records": 96,
   "invalid_records": 4,
   "invalid_by_reason": {
-    "missing_client_company": 1,
+    "missing_client_company": 0,
     "invalid_category": 1,
     "invalid_description": 0,
-    "invalid_agent_id": 0,
+    "invalid_agent_id": 1,
     "invalid_status": 0,
     "invalid_email": 1,
     "missing_score": 1,
     "invalid_score": 0
   },
   "by_category": {
-    "TECHNICAL": 28,
-    "BILLING": 18,
-    "ACCESS": 21,
-    "HR_QUERY": 17,
-    "COMPLAINT": 12
+    "DELIVERY": 31,
+    "RETURN": 23,
+    "BILLING": 17,
+    "TECHNICAL": 14,
+    "COMPLAINT": 11
   },
   "by_status": {
-    "OPEN": 27,
-    "CLOSED": 56,
-    "DISCARDED": 13
+    "OPEN": 29,
+    "CLOSED": 53,
+    "DISCARDED": 14
   },
-  "average_score": 3.84,
+  "average_score": 3.45,
   "alerts": [
-    "Average score 3.84 is below the minimum of 4.0",
-    "27 open tickets, over the maximum of 25"
+    "Average score 3.45 is below the minimum of 4.0",
+    "29 open tickets, over the maximum of 25"
   ]
 }
 ```
@@ -94,22 +94,22 @@ The program also creates two files. The names, the fields and their order are fi
 ```json
 [
   {
-    "ticket_id": "NXV-000001",
-    "date": "2024-01-18",
-    "client_company": "FinServ Group",
-    "category": "ACCESS",
-    "description": "Role permissions not updated after department change",
-    "agent_id": "AGT-08",
+    "ticket_id": "KLV-000001",
+    "date": "2026-10-14",
+    "client_company": "Alba Beauty",
+    "category": "DELIVERY",
+    "description": "Order arrived two days after the promised date",
+    "agent_id": "AGT-07",
     "status": "CLOSED",
-    "satisfaction_score": 5
+    "satisfaction_score": 1
   },
   {
-    "ticket_id": "NXV-000006",
-    "date": "2024-01-07",
-    "client_company": "UrbanMobility SA",
-    "category": "ACCESS",
-    "description": "Client admin cannot create sub-accounts",
-    "agent_id": "AGT-12",
+    "ticket_id": "KLV-000006",
+    "date": "2026-10-26",
+    "client_company": "Oslo Living",
+    "category": "RETURN",
+    "description": "Return rejected without an explanation",
+    "agent_id": "AGT-06",
     "status": "OPEN",
     "satisfaction_score": null
   }
@@ -135,17 +135,17 @@ Raquel has the next monthly meeting on Friday. This time she wants to bring the 
 3. Create three folders in your project: `data`, `config` and `output`. Then download the incident file to `data` with this command. If it doesn't work on your computer, open the link in your browser and save the file:
 
    ```bash
-   curl -o data/incidents-nexova.csv https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-report-file-processor/data/incidents-nexova.csv
+   curl -o data/incidents-kelvia.csv https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-report-file-processor/data/incidents-kelvia.csv
    ```
 
 4. Create `config/rules.yaml` with Raquel's rules:
 
    ```yaml
    valid_categories:
-     - TECHNICAL
+     - DELIVERY
+     - RETURN
      - BILLING
-     - ACCESS
-     - HR_QUERY
+     - TECHNICAL
      - COMPLAINT
    valid_statuses:
      - OPEN
@@ -180,7 +180,7 @@ Raquel has the next monthly meeting on Friday. This time she wants to bring the 
 
    BASE = Path(__file__).parent
 
-   rows = load_rows(BASE / "data" / "incidents-nexova.csv")
+   rows = load_rows(BASE / "data" / "incidents-kelvia.csv")
 
    print("=== Incident Report Processor ===")
    print(f"Records read: {len(rows)}")
@@ -259,10 +259,10 @@ Work in stages. Each one leaves you with a program that works, so test it before
 Records read: 100
 Valid: 96
 Invalid: 4
-- NXV-000017: missing_client_company
-- NXV-000043: invalid_category
-- NXV-000086: invalid_email
-- NXV-000090: missing_score
+- KLV-000012: invalid_agent_id
+- KLV-000043: invalid_category
+- KLV-000071: invalid_email
+- KLV-000088: missing_score
 ```
 
 ### Stage 3: Save the clean records
