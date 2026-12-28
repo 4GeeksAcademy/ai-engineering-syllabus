@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Concurrent Agent Fetcher in Python",
+    "es": "Consulta concurrente de agentes en Python"
+  },
+  "description": {
+    "en": "Ask a slow service about 20 support agents with Python and httpx: first one by one, then up to five at the same time, with a 2-second timeout, typed results and a report that shows how much time you save.",
+    "es": "Pregunta a un servicio lento por 20 agentes de soporte con Python y httpx: primero uno a uno y después hasta cinco a la vez, con un timeout de 2 segundos, resultados con tipos y un informe que muestra cuánto tiempo ahorras."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "python-concurrent-agent-fetcher",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "python",
+    "asyncio",
+    "httpx",
+    "concurrency"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/python-concurrent-agent-fetcher/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-concurrent-agent-fetcher/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Concurrent Agent Fetcher in Python with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-concurrent-agent-fetcher #AIEngineering #LearnPack #4GeeksAcademy #python #asyncio #httpx",
+      "es": "Acabo de completar Consulta concurrente de agentes en Python con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-concurrent-agent-fetcher #AIEngineering #LearnPack #4GeeksAcademy #python #asyncio #httpx"
+    },
+    {
+      "en": "Built and shipped: Concurrent Agent Fetcher in Python. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-concurrent-agent-fetcher #AIEngineering #LearnPack #4GeeksAcademy #python #asyncio #httpx",
+      "es": "Construido y publicado: Consulta concurrente de agentes en Python. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-concurrent-agent-fetcher #AIEngineering #LearnPack #4GeeksAcademy #python #asyncio #httpx"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
