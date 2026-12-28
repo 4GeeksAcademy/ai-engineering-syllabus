@@ -37,7 +37,7 @@ def waiting_time(agent_id):
 
 
 class DirectoryHandler(BaseHTTPRequestHandler):
-    def do_GET(self):
+    def do_GET(self):  # noqa: N802
         agent = AGENTS.get(self.path.removeprefix("/agents/"))
         if agent is None:
             self.answer(404, {"error": "Agent not found"})
