@@ -289,9 +289,9 @@ Invalid: 4
 - [ ] Busca `@` en los archivos de `output`. No debe haber resultados
 - [ ] Entra en otra carpeta con `cd output` y ejecuta `uv run ../main.py`. Debe seguir encontrando sus archivos
 
-⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: los temas de los Días 2 a 4 y archivos con `pathlib`, `with open`, `csv`, `json` y `yaml`.
+⚠️ **IMPORTANTE:** Usa solo lo que has aprendido hasta ahora: variables, condicionales, bucles, funciones, módulos, colecciones y archivos con `pathlib`, `with open`, `csv`, `json` y `yaml`.
 
-⚠️ **IMPORTANTE:** Escribe tú el código, sin IA. Esto es práctica para tu propio razonamiento.
+⚠️ **IMPORTANTE:** Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Esto es práctica para tu propio razonamiento.
 
 > Nota: Todo lo que lees de un CSV es texto, también los números. Antes de usar `int()`, comprueba que el texto solo tiene dígitos: `"5".isdigit()` es `True`, y `"".isdigit()` y `"4.5".isdigit()` son `False`.
 >

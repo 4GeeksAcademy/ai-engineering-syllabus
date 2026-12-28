@@ -289,9 +289,9 @@ Invalid: 4
 - [ ] Search for `@` in the files of `output`. There must be no results
 - [ ] Go to another folder with `cd output` and run `uv run ../main.py`. It must still find its files
 
-⚠️ **IMPORTANT:** Use only what you have learned so far: the topics of Days 2 to 4 and files with `pathlib`, `with open`, `csv`, `json` and `yaml`.
+⚠️ **IMPORTANT:** Use only what you have learned so far: variables, conditionals, loops, functions, modules, collections, and files with `pathlib`, `with open`, `csv`, `json` and `yaml`.
 
-⚠️ **IMPORTANT:** Write the code yourself, without AI. This is practice for your own reasoning.
+⚠️ **IMPORTANT:** Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. This is practice for your own reasoning.
 
 > Note: Everything you read from a CSV is text, even the numbers. Before you use `int()`, check that the text only has digits: `"5".isdigit()` is `True`, and `"".isdigit()` and `"4.5".isdigit()` are `False`.
 >

@@ -1,6 +1,6 @@
 # Incident Report File Processor in Python - Reference Solution
 
-Five modules that cover every requirement in the project README, using only topics from Days 2 to 5:
+Five modules that cover every requirement in the project README, using only functions, modules, collections and files:
 
 - [`loader.py`](./loader.py): read the CSV and the YAML
 - [`validator.py`](./validator.py): problems of each row and clean records
@@ -44,7 +44,7 @@ Other projects read these files. Don't change their names or fields.
 - **`invalid` only keeps the ID and the problems**, so no email can reach the screen.
 - **The counts start at 0 for every value.** The summary always has the same fields, even in a month without complaints.
 - **A record with two problems counts in both reasons.** The reasons can add up to more than `invalid_records`.
-- **Text is checked with `isdigit()` before `int()`**, because students can't handle errors until Day 10.
+- **Text is checked with `isdigit()` before `int()`**, because `try/except` is outside the scope of this project.
 - **If no record has a score, the average is `null`** and there is no alert for it.
 - **Paths start at `Path(__file__).parent`**, so the program works from any folder.
 
