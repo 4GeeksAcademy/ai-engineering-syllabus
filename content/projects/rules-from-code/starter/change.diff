@@ -1,0 +1,86 @@
+diff --git a/loans.py b/loans.py
+index 27cdd1f..93c6ea1 100644
+--- a/loans.py
++++ b/loans.py
+@@ -28,6 +28,13 @@ def lend_bike(
+     )
+ 
+ 
++def extend_loan(loan: Loan, days: int) -> None:
++    """Give a member more days."""
++    if loan.due_date < date.today():
++        raise LoanError(f"{loan.bike_id} can't be extended: the loan is already late")
++    loan.due_date += timedelta(days=days)
++
++
+ def days_late(loan: Loan, today: date) -> int:
+     """Return how many days late a loan is, or 0 if it's on time."""
+     if loan.returned:
+diff --git a/messages.py b/messages.py
+index 97b1b94..1f0cb98 100644
+--- a/messages.py
++++ b/messages.py
+@@ -12,6 +12,14 @@ def reminder(loan: Loan, late: int) -> str:
+     )
+ 
+ 
++def extension_message(loan: Loan) -> str:
++    """Tell a member the new date of a loan."""
++    return (
++        f"Hello, {loan.member_name}. You can keep {loan.bike_id} until "
++        f"{loan.due_date}. After that day, the fee is {show_price(150)} a day."
++    )
++
++
+ def send_reminder(loan: Loan, late: int) -> None:
+     """Send a reminder. For now, it only shows it on the screen."""
+     print(f"SMS to {loan.member_name} ({loan.member_phone}): {reminder(loan, late)}")
+diff --git a/prices.py b/prices.py
+index af64d43..04181e4 100644
+--- a/prices.py
++++ b/prices.py
+@@ -1,5 +1,7 @@
+ """What a member has to pay."""
+ 
++LOST_BIKE_CENTS = 25000
++
+ 
+ def calc(a, b, c):
+     """Calculate."""
+diff --git a/report.py b/report.py
+index 614370b..c37d6ca 100644
+--- a/report.py
++++ b/report.py
+@@ -12,3 +12,9 @@ def loans_this_month(today: date) -> int:
+         return sum(row["start"].startswith(f"{today:%Y-%m}") for row in rows)
+     except Exception:
+         return 0
++
++
++def bikes_in_repair() -> int:
++    """Count the bikes that can't be lent today."""
++    with open("data/bikes.json", encoding="utf-8") as file:
++        return sum(row["status"] == "IN_REPAIR" for row in json.load(file))
+diff --git a/tests/test_loans.py b/tests/test_loans.py
+index 5e3db25..08ef9d9 100644
+--- a/tests/test_loans.py
++++ b/tests/test_loans.py
+@@ -4,7 +4,7 @@ from datetime import date
+ 
+ import pytest
+ 
+-from loans import LoanError, days_late, lend_bike
++from loans import LoanError, days_late, extend_loan, lend_bike
+ from models import Bike, BikeStatus, Loan
+ 
+ TODAY = date(2027, 5, 10)
+@@ -36,3 +36,9 @@ def test_a_loan_is_late_after_its_due_date():
+ 
+ def test_a_returned_loan_is_never_late():
+     assert days_late(make_loan(date(2027, 5, 1), returned=True), TODAY) == 0
++
++
++def test_an_extended_loan_has_a_new_due_date():
++    loan = make_loan(date(2099, 5, 7))
++    extend_loan(loan, 3)
++    assert loan.due_date == date(2099, 5, 10)

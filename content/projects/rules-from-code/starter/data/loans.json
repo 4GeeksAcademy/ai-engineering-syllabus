@@ -1,0 +1,6 @@
+[
+  {"id": "L-001", "bike_id": "RN-01", "member_name": "Teo", "member_phone": "555-0101", "start_date": "2027-02-20", "due_date": "2027-02-27", "returned": true},
+  {"id": "L-002", "bike_id": "RN-02", "member_name": "Nora", "member_phone": "555-0102", "start_date": "2027-03-02", "due_date": "2027-03-09", "returned": false},
+  {"id": "L-003", "bike_id": "RN-01", "member_name": "Bilal", "member_phone": "555-0103", "start_date": "2027-03-03", "due_date": "2027-03-10", "returned": true},
+  {"id": "L-004", "bike_id": "RN-04", "member_name": "Greta", "member_phone": "555-0104", "start_date": "2027-03-07", "due_date": "2027-03-14", "returned": false}
+]
