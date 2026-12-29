@@ -131,7 +131,7 @@ The tests don't call the model. `uv run replies.py` makes one call for each tick
 - [ ] In `spec.md`, write between 8 and 12 requirements in EARS, each one with its ID and **how it's checked**: a test, or a person
 - [ ] Include what can go wrong: the ticket has no valid triage, the answer isn't valid, the model doesn't answer
 - [ ] Write the decisions that weren't in the message, and what stays out
-- [ ] Include the requirement of the refunds: if a draft promises one, a person has to look at it. **Mark it as pending**
+- [ ] Include the requirement of the refunds: if a draft promises one, a person has to look at it. **Mark it as pending**, with the word `pending`
 - [ ] In `plan.md`, write which files you'll create, which ones don't change, and the signatures of the functions
 - [ ] In `tasks.md`, write small tasks. Each one cites its requirements and says how to check it. The one of the refunds is there, without doing it
 - [ ] Ask the agent in a new chat: `Read docs/reply-drafts/. You're going to build it. What would you have to ask me? Don't write any code.` Improve the spec with its questions

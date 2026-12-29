@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "From Business Request to Tested Feature",
+    "es": "De la petición a una función probada"
+  },
+  "description": {
+    "en": "Turn an ambiguous message into a tested feature: a one-page note, a spec in EARS, acceptance tests that fail first and an agent that writes the code. The result is a reply draft for each support ticket, reviewed by a person.",
+    "es": "Convierte un mensaje ambiguo en una función probada: una nota de una página, una spec en EARS, tests de aceptación que primero fallan y un agente que escribe el código. El resultado: un borrador de respuesta por ticket."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "support-ticket-replies",
+  "difficulty": "intermediate",
+  "duration": 6,
+  "technologies": [
+    "ai-agents",
+    "spec-driven-development",
+    "python",
+    "pytest"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/support-ticket-replies/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-replies/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed From Business Request to Tested Feature with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-replies #AIEngineering #LearnPack #4GeeksAcademy #aiagents #specdrivendevelopment #python",
+      "es": "Acabo de completar De la petición a una función probada con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-replies #AIEngineering #LearnPack #4GeeksAcademy #aiagents #specdrivendevelopment #python"
+    },
+    {
+      "en": "Built and shipped: From Business Request to Tested Feature. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-replies #AIEngineering #LearnPack #4GeeksAcademy #aiagents #specdrivendevelopment #python",
+      "es": "Construido y publicado: De la petición a una función probada. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-replies #AIEngineering #LearnPack #4GeeksAcademy #aiagents #specdrivendevelopment #python"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
