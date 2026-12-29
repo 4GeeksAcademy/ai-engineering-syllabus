@@ -1,0 +1,6 @@
+[
+  {"id": "RN-01", "model": "City", "status": "AVAILABLE", "day_price_cents": 450},
+  {"id": "RN-02", "model": "Cargo", "status": "ON_LOAN", "day_price_cents": 900},
+  {"id": "RN-03", "model": "Kids", "status": "IN_REPAIR", "day_price_cents": 300},
+  {"id": "RN-04", "model": "City", "status": "ON_LOAN", "day_price_cents": 450}
+]
