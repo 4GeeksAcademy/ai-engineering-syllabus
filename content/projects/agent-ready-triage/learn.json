@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Agent-Ready Ticket Triage",
+    "es": "Triaje de tickets listo para agentes"
+  },
+  "description": {
+    "en": "Prepare a repository so an agent can work without guessing: check what it understands, write rules and a memory bank, test with a fake key if it can read your secrets, and measure the difference with the same questions.",
+    "es": "Prepara un repositorio para que un agente trabaje sin adivinar: comprueba qué entiende, escribe reglas y un memory bank, prueba con una clave falsa si puede leer tus secretos y mide la diferencia con las mismas preguntas."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "agent-ready-triage",
+  "difficulty": "intermediate",
+  "duration": 5,
+  "technologies": [
+    "ai-agents",
+    "agents-md",
+    "security",
+    "python"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/agent-ready-triage/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/agent-ready-triage/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Agent-Ready Ticket Triage with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage #AIEngineering #LearnPack #4GeeksAcademy #aiagents #agentsmd #security",
+      "es": "Acabo de completar Triaje de tickets listo para agentes con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage #AIEngineering #LearnPack #4GeeksAcademy #aiagents #agentsmd #security"
+    },
+    {
+      "en": "Built and shipped: Agent-Ready Ticket Triage. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage #AIEngineering #LearnPack #4GeeksAcademy #aiagents #agentsmd #security",
+      "es": "Construido y publicado: Triaje de tickets listo para agentes. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage #AIEngineering #LearnPack #4GeeksAcademy #aiagents #agentsmd #security"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
