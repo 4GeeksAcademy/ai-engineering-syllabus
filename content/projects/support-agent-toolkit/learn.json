@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Your Team's Agent Toolkit",
+    "es": "El kit de tu equipo para trabajar con agentes"
+  },
+  "description": {
+    "en": "Stop explaining the same thing to your agent: write a command and two skills, review a public one before you install it, add a real failure to your golden set and test when each skill activates and when it doesn't.",
+    "es": "Deja de explicarle lo mismo a tu agente: escribe un comando y dos skills, revisa una pública antes de instalarla, añade un fallo real a tu golden set y prueba cuándo se activa cada skill y cuándo no."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "support-agent-toolkit",
+  "difficulty": "intermediate",
+  "duration": 5,
+  "technologies": [
+    "ai-agents",
+    "agent-skills",
+    "python",
+    "evals"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/support-agent-toolkit/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-agent-toolkit/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Your Team's Agent Toolkit with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-agent-toolkit #AIEngineering #LearnPack #4GeeksAcademy #aiagents #agentskills #python",
+      "es": "Acabo de completar El kit de tu equipo para trabajar con agentes con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-agent-toolkit #AIEngineering #LearnPack #4GeeksAcademy #aiagents #agentskills #python"
+    },
+    {
+      "en": "Built and shipped: Your Team's Agent Toolkit. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-agent-toolkit #AIEngineering #LearnPack #4GeeksAcademy #aiagents #agentskills #python",
+      "es": "Construido y publicado: El kit de tu equipo para trabajar con agentes. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-agent-toolkit #AIEngineering #LearnPack #4GeeksAcademy #aiagents #agentskills #python"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
