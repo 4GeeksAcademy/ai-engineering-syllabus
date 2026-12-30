@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeReadFile": [
+      {
+        "command": "uv run --no-project .agents/hooks/protect_secrets.py",
+        "timeout": 30,
+        "failClosed": true
+      }
+    ],
+    "beforeShellExecution": [
+      {
+        "command": "uv run --no-project .agents/hooks/protect_secrets.py",
+        "timeout": 30,
+        "failClosed": true
+      }
+    ]
+  }
+}
