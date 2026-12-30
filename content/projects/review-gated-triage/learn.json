@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Review-Gated Triage",
+    "es": "Triaje con revisión obligatoria"
+  },
+  "description": {
+    "en": "The agent writes and you decide: say what a refund promise is, review its Pull Request with comments on lines, and let it refactor a function against a suite that nobody can change.",
+    "es": "El agente escribe y tú decides: di qué es una promesa de reembolso, revisa su Pull Request con comentarios en líneas y deja que haga un refactor con una suite que nadie puede cambiar."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "review-gated-triage",
+  "difficulty": "intermediate",
+  "duration": 5,
+  "technologies": [
+    "ai-agents",
+    "code-review",
+    "python",
+    "testing"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/review-gated-triage/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Review-Gated Triage with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/review-gated-triage #AIEngineering #LearnPack #4GeeksAcademy #aiagents #codereview #python",
+      "es": "Acabo de completar Triaje con revisión obligatoria con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/review-gated-triage #AIEngineering #LearnPack #4GeeksAcademy #aiagents #codereview #python"
+    },
+    {
+      "en": "Built and shipped: Review-Gated Triage. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/review-gated-triage #AIEngineering #LearnPack #4GeeksAcademy #aiagents #codereview #python",
+      "es": "Construido y publicado: Triaje con revisión obligatoria. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/review-gated-triage #AIEngineering #LearnPack #4GeeksAcademy #aiagents #codereview #python"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
