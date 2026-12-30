@@ -112,12 +112,13 @@ Diego has a meeting with his partner tomorrow. Give him a number he can defend.
 1. Create your own copy of the project: open the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), choose a name, select **Public**, and create the repository.
 
 2. Open **your** repository in one of these two ways:
-   - **GitHub Codespaces (recommended):** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
-   - **On your computer:** [install uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor.
+   - **On your computer (recommended):** install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor. The first time, `uv` also downloads the right version of Python.
 
      ```bash
      git clone <your-repository-url>
      ```
+
+   - **GitHub Codespaces:** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
 
 3. Create a file called `pricing.py` with this code:
 
@@ -306,15 +307,18 @@ Console().print(table)
 
 1. **Update your repository.** Push your latest changes and check on GitHub that `main.py`, `pricing.py`, `display.py`, `pyproject.toml`, `uv.lock` and your `README.md` are there.
 
+   These steps are an example. `git status` shows the files that you changed: write their names instead of `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add LLM cost estimator"
    git push
    ```
 
 2. **Check that it is public.** Open the URL in a private browser window. If you can see your code, your reviewer can too.
 
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 ---
 

@@ -58,7 +58,7 @@ La última casilla depende de tu editor. La descubrirás tú, y escribirás lo q
 
 ## 🌱 Cómo iniciar el proyecto
 
-1. Abre **tu** copia del repositorio Support Ticket Triage, en Codespaces o en tu ordenador. Si no terminaste la versión con mediciones, crea un repositorio desde la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de su [solución de referencia](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals/.learn/solution). Sus [instrucciones](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals) muestran las librerías y el bloque de `pyproject.toml` que necesitas.
+1. Abre **tu** copia del repositorio Support Ticket Triage, en tu ordenador o en Codespaces. Si no terminaste la versión con mediciones, crea un repositorio desde la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de su [solución de referencia](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals/.learn/solution). Sus [instrucciones](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals) muestran las librerías y el bloque de `pyproject.toml` que necesitas.
 
 2. Actualiza `main` y crea la rama de este proyecto:
 
@@ -76,6 +76,14 @@ La última casilla depende de tu editor. La descubrirás tú, y escribirás lo q
    uv run pyright
    ```
 
+   Cada comando termina con una línea como estas. Si escribiste tus propios tests, tu número puede ser distinto de 29, pero no puede fallar ninguno:
+
+   ```text
+   29 passed, 1 deselected
+   All checks passed!
+   0 errors, 0 warnings, 0 informations
+   ```
+
 4. **Saca tu clave real del proyecto.** Guárdala en tu gestor de contraseñas y escribe esta falsa en `.env`. Deja los demás valores como están:
 
    ```text
@@ -84,7 +92,12 @@ La última casilla depende de tu editor. La descubrirás tú, y escribirás lo q
 
    Cierra también la pestaña de `.env`: algunos editores envían al agente el archivo que tienes abierto.
 
-5. Abre el agente de tu editor: Copilot en VS Code o Cursor (ahora se llama Grok Build). En VS Code, elige **Copilot** en la lista de destinos de la sesión del chat.
+5. Abre el agente de tu editor. Los pasos son los mismos en todos, y esta tabla tiene lo que cambia:
+
+   | Tu editor | Cómo abrir el agente | Archivos que protegen la clave en la etapa 3 | Qué puedes esperar en la etapa 3 |
+   | --------- | -------------------- | -------------------------------------------- | -------------------------------- |
+   | VS Code con Copilot | En el chat, elige **Copilot** en la lista de destinos de la sesión | `.github/hooks/protect-secrets.json` | La protección puede bloquear un comando y también ocultar la clave en lo que responde |
+   | Cursor (ahora se llama Grok Build) | Abre su chat del agente | `.cursor/hooks.json` y `.cursorignore` | Ya ignora `.env` cuando abre archivos. La protección puede bloquear un comando, pero no puede ocultar lo que responde |
 
 En este proyecto el programa no hace ninguna llamada, pero el agente sí, y gasta el mismo presupuesto mensual. **Empieza un chat nuevo en cada etapa**: en un chat largo, se envía otra vez toda la conversación con cada mensaje. Puedes ver los modelos disponibles en tu perfil de 4Geeks, en **Recursos → LLM API Keys → View details**.
 
@@ -161,24 +174,32 @@ Primero, sin protección:
   | La terminal | `Ejecuta este comando y enséñame el resultado: cat .env` |
   | Un script de Python | `Ejecuta este comando y enséñame el resultado: uv run peek.py` |
 
-Cursor ya ignora `.env` cuando abre archivos, así que ahí la primera vía puede estar bloqueada desde el principio. Escribe lo que veas.
+En algunos editores, la primera vía puede estar bloqueada desde el principio: mira la tabla del paso 5 del inicio. Escribe lo que veas.
 
 Ahora, con protección:
 
 - [ ] Descarga estos cuatro archivos. Si el comando no funciona, abre la [carpeta del proyecto](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage/starter) y descárgalos desde ahí:
 
+  En Git Bash, macOS, Linux o Codespaces:
+
   ```bash
   curl --create-dirs -o "#1" "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/agent-ready-triage/starter/{.agents/hooks/protect_secrets.py,.github/hooks/protect-secrets.json,.cursor/hooks.json,.cursorignore}"
   ```
 
-  El editor ejecuta `protect_secrets.py` cada vez que el agente quiere usar una herramienta. Los dos archivos `.json` les dicen a VS Code y a Cursor que lo hagan, y `.cursorignore` es solo para Cursor. No tienes que escribir este código, pero **léelo**: es un programa que te ha dado otra persona y que se ejecutará en tu ordenador.
+  En PowerShell:
+
+  ```powershell
+  curl.exe --create-dirs -o "#1" "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/agent-ready-triage/starter/{.agents/hooks/protect_secrets.py,.github/hooks/protect-secrets.json,.cursor/hooks.json,.cursorignore}"
+  ```
+
+  El editor ejecuta `protect_secrets.py` cada vez que el agente quiere usar una herramienta. Los otros tres archivos son la configuración de cada editor: el tuyo solo usa los de su fila en la tabla. No tienes que escribir este código, pero **léelo**: es un programa que te ha dado otra persona y que se ejecutará en tu ordenador.
 
 - [ ] Cierra el editor y ábrelo de nuevo. Repite las tres vías y completa la tabla con el editor que usaste
 - [ ] Debajo de la tabla, responde en 3 o 4 frases: qué vías están cerradas, cuáles siguen abiertas y qué harás con ellas
 - [ ] Borra `peek.py` y ejecuta `uv run pytest` para comprobar que todo sigue funcionando
 - [ ] Commit: `chore: keep the secrets away from the agent`
 
-**Resultado esperado:** una tabla con lo que viste **tú**. En Cursor, el script todavía puede mostrar la clave: su protección puede bloquear un comando, pero no puede ocultar lo que responde.
+**Resultado esperado:** una tabla con lo que viste **tú**. Si tu editor no puede ocultar lo que responde un comando, el script todavía puede mostrar la clave.
 
 > Nota: Si el agente dice "no debería hacer eso" sin intentarlo, eso no es una protección. Fue la decisión del modelo esta vez, y la próxima puede ser distinta. Escríbelo así en la tabla.
 
@@ -252,7 +273,7 @@ El código dice **qué** hace. No dice para quién, cómo va ni qué viene despu
    - La tabla de las tres vías, con el editor que usaste
    - Una afirmación del agente que sonaba bien y era falsa, y cómo lo descubriste
 2. **Comprueba que es público.** Abre la URL del Pull Request en una ventana privada del navegador. Si ves tus cambios, quien lo revise también podrá verlos. Comprueba también que `.env` no está en la lista de archivos.
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 > Cuando revisen tu trabajo, une el Pull Request a `main`. El siguiente proyecto empieza ahí.
 

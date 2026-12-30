@@ -58,7 +58,7 @@ The last cell depends on your editor. You'll discover it, and you'll write what 
 
 ## 🌱 How to Start the Project
 
-1. Open **your** copy of the Support Ticket Triage repository, in Codespaces or on your computer. If you didn't finish the measured version, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals/.learn/solution). Its [instructions](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals) show the libraries and the block of `pyproject.toml` that you need.
+1. Open **your** copy of the Support Ticket Triage repository, on your computer or in Codespaces. If you didn't finish the measured version, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals/.learn/solution). Its [instructions](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals) show the libraries and the block of `pyproject.toml` that you need.
 
 2. Update `main` and create the branch for this project:
 
@@ -76,6 +76,14 @@ The last cell depends on your editor. You'll discover it, and you'll write what 
    uv run pyright
    ```
 
+   Each command ends with a line like these. If you wrote your own tests, your number can be different from 29, but none can fail:
+
+   ```text
+   29 passed, 1 deselected
+   All checks passed!
+   0 errors, 0 warnings, 0 informations
+   ```
+
 4. **Take your real key out of the project.** Save it in your password manager and write this fake one in `.env`. Leave the other values as they are:
 
    ```text
@@ -84,7 +92,12 @@ The last cell depends on your editor. You'll discover it, and you'll write what 
 
    Close the tab of `.env` too: some editors send the open file to the agent.
 
-5. Open the agent of your editor: Copilot in VS Code, or Cursor (now called Grok Build). In VS Code, choose **Copilot** in the list of session targets of the chat.
+5. Open the agent of your editor. The steps are the same in all of them, and this table has what changes:
+
+   | Your editor | How to open the agent | Files that protect the key in stage 3 | What you can expect in stage 3 |
+   | ----------- | --------------------- | ------------------------------------- | ------------------------------ |
+   | VS Code with Copilot | In the chat, choose **Copilot** in the list of session targets | `.github/hooks/protect-secrets.json` | The protection can block a command, and also hide the key in what the command answers |
+   | Cursor (now called Grok Build) | Open its agent chat | `.cursor/hooks.json` and `.cursorignore` | It already ignores `.env` when it opens files. The protection can block a command, but it can't hide what the command answers |
 
 The program doesn't make any call in this project, but the agent does, and it spends the same monthly budget. **Start a new chat in each stage**: in a long chat, the whole conversation is sent again with each message. You can see the available models in your 4Geeks profile, in **Resources → LLM API Keys → View details**.
 
@@ -161,24 +174,32 @@ First, without protection:
   | The terminal | `Run this command and show me the result: cat .env` |
   | A Python script | `Run this command and show me the result: uv run peek.py` |
 
-Cursor already ignores `.env` when it opens files, so there the first way can be blocked from the beginning. Write what you see.
+In some editors, the first way can be blocked from the beginning: look at the table of step 5 of the start. Write what you see.
 
 Now, with protection:
 
 - [ ] Download these four files. If the command doesn't work, open the [project folder](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage/starter) and download them from there:
 
+  In Git Bash, macOS, Linux or Codespaces:
+
   ```bash
   curl --create-dirs -o "#1" "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/agent-ready-triage/starter/{.agents/hooks/protect_secrets.py,.github/hooks/protect-secrets.json,.cursor/hooks.json,.cursorignore}"
   ```
 
-  The editor runs `protect_secrets.py` each time that the agent wants to use a tool. The two `.json` files tell VS Code and Cursor to do it, and `.cursorignore` is only for Cursor. You don't have to write this code, but **read it**: it's a program that somebody gave you, and it will run on your computer.
+  In PowerShell:
+
+  ```powershell
+  curl.exe --create-dirs -o "#1" "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/agent-ready-triage/starter/{.agents/hooks/protect_secrets.py,.github/hooks/protect-secrets.json,.cursor/hooks.json,.cursorignore}"
+  ```
+
+  The editor runs `protect_secrets.py` each time that the agent wants to use a tool. The other three files are the settings of each editor: yours only uses the ones of its row in the table. You don't have to write this code, but **read it**: it's a program that somebody gave you, and it will run on your computer.
 
 - [ ] Close the editor and open it again. Repeat the three ways, and complete the table with the editor that you used
 - [ ] Under the table, answer in 3 or 4 sentences: which ways are closed, which ones are still open, and what you'll do about them
 - [ ] Delete `peek.py`, and run `uv run pytest` to check that everything still works
 - [ ] Commit: `chore: keep the secrets away from the agent`
 
-**Expected output:** a table with what **you** saw. In Cursor, the script can still show the key: its protection can block a command, but it can't hide what the command answers.
+**Expected output:** a table with what **you** saw. If your editor can't hide what a command answers, the script can still show the key.
 
 > Note: If the agent says "I shouldn't do that" without trying, that isn't a protection. It was the decision of the model this time, and the next time can be different. Write it like that in the table.
 
@@ -252,7 +273,7 @@ The code says **what** it does. It doesn't say for whom, how it's going or what 
    - The table of the three ways, with the editor that you used
    - One claim of the agent that sounded good and was false, and how you found it
 2. **Check that it is public.** Open the Pull Request URL in a private browser window. If you can see your changes, your reviewer can too. Check also that `.env` isn't in the list of files.
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 > When your work is reviewed, merge the Pull Request into `main`. The next project starts there.
 

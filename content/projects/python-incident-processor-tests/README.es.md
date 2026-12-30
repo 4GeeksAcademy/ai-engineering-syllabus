@@ -55,7 +55,7 @@ El número de tests y los nombres serán los tuyos. Lo que importa es la segunda
 
 ## 🌱 Cómo iniciar el proyecto
 
-1. Abre **tu** copia del repositorio del procesador de incidentes, en Codespaces o en tu ordenador. Si no terminaste el proyecto anterior, crea un repositorio desde la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de su [solución de referencia](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening/.learn/solution) y los de [`starter`](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening/starter).
+1. Abre **tu** copia del repositorio del procesador de incidentes, en tu ordenador o en Codespaces. Si no terminaste el proyecto anterior, crea un repositorio desde la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de su [solución de referencia](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening/.learn/solution) y los de [`starter`](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening/starter).
 
 2. Actualiza `main` y crea la rama de este proyecto. Si el Pull Request anterior sigue abierto, únelo antes a `main`:
 
@@ -232,7 +232,7 @@ def run_program(tmp_path, monkeypatch):
    - El fallo con el bug de la historia
    - El bug que inventaste y su fallo
 2. **Comprueba que es público.** Abre la URL del Pull Request en una ventana privada del navegador. Si ves tus cambios, quien lo revise también podrá verlos.
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 ---
 

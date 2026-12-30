@@ -85,7 +85,7 @@ And this is a part of `logs/triage.jsonl`. The first answer wasn't valid, and th
 
 ## 🌱 How to Start the Project
 
-1. Open **your** copy of the Support Ticket Triage repository, in Codespaces or on your computer. If you didn't finish that project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage/.learn/solution).
+1. Open **your** copy of the Support Ticket Triage repository, on your computer or in Codespaces. If you didn't finish that project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage/.learn/solution).
 
 2. Update `main` and create the branch for this project:
 
@@ -104,11 +104,19 @@ And this is a part of `logs/triage.jsonl`. The first answer wasn't valid, and th
 
 4. Download the new tickets. If the command doesn't work, open the [project folder](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured) and download the file from there:
 
+   In Git Bash, macOS, Linux or Codespaces:
+
    ```bash
    curl --create-dirs -o data/tickets_batch.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-structured/data/tickets_batch.json
    ```
 
-5. Check your `.env`. It's the same as in the previous project: your key, the URL, the model and its prices. If you're starting in a new Codespace, create it again: it isn't in GitHub, and that's how it should be. The models that you can use are in your 4Geeks profile, in **Resources → LLM API Keys → View details**. If the one that you used is no longer there, choose another one. The lesson [How to get an LLM API key in 4Geeks](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/lessons/how-to-get-llm-api-key-4geeks/how-to-get-llm-api-key-4geeks.md) explains it.
+   In PowerShell:
+
+   ```powershell
+   curl.exe --create-dirs -o data/tickets_batch.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-structured/data/tickets_batch.json
+   ```
+
+5. Check your `.env`. It's the same as in the previous project: your key, the URL, the model and its prices. If you're starting on another computer or in a new Codespace, create it again: it isn't in GitHub, and that's how it should be. The models that you can use are in your 4Geeks profile, in **Resources → LLM API Keys → View details**. If the one that you used is no longer there, choose another one. The lesson [How to get an LLM API key in 4Geeks](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/lessons/how-to-get-llm-api-key-4geeks/how-to-get-llm-api-key-4geeks.md) explains it.
 
 6. Add this line to `.gitignore`. The logs belong to each computer, not to the repository:
 
@@ -241,7 +249,7 @@ Work in stages. Each one leaves you with a program that works, so test it before
    - Two lines of your log: a call that was valid and one that wasn't. If all of them were valid, use the ones of the forced mistake
    - One sentence: what would you change in the prompt first, and why?
 2. **Check that it is public.** Open the Pull Request URL in a private browser window. If you can see your changes, your reviewer can too. Check also that `.env` isn't in the list of files.
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 > When your work is reviewed, merge the Pull Request into `main`. The next project of this series starts there.
 

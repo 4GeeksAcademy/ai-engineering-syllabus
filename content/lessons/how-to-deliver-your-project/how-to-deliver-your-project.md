@@ -1,6 +1,6 @@
 ---
 title: "How to deliver your project"
-description: "Learn how to submit a project in 4Geeks with the paper plane button, what to do with projects that are only marked as done, what happens after you submit, and what responsibility the submission confirmation involves."
+description: "Learn how to submit a project in 4Geeks with the submit button, what to do with projects that are only marked as done, what happens after you submit, and what responsibility the submission confirmation involves."
 author: "@ehiber"
 tags: ["4Geeks", "Getting Started", "Projects", "Submissions"]
 ---
@@ -33,7 +33,7 @@ The most common way to submit is a **GitHub repository URL**, but some projects 
 ## How to submit, step by step
 
 1. Read the submission instructions at the end of the project and gather what they ask for (in this example, your repository URL).
-2. Click the **paper plane** button in the bottom-right corner.
+2. Click the **submit button** (paper plane icon) in the bottom-right corner.
 3. The **Update assignment** window will open.
 4. Paste your URL into the text field.
 5. Check the confirmation box.
@@ -45,7 +45,7 @@ The **Update assignment** button becomes active once you've pasted the URL and c
 
 ## Projects that aren't submitted
 
-Some projects don't require a submission. You'll recognize them because, when you open the paper plane window, you can't submit anything: you can only **mark the project as done**. In that case, mark it when you finish and you're all set.
+Some projects don't require a submission. You'll recognize them because, when you open the submission window, you can't submit anything: you can only **mark the project as done**. In that case, mark it when you finish and you're all set.
 
 ## After you submit
 
@@ -67,7 +67,7 @@ That confirmation matters: what you submit represents what you know and what you
 - My project meets what was asked.
 - My URL is complete and opens correctly.
 - If I'm submitting a repository, it is **public**, so whoever reviews it can see it.
-- I clicked the paper plane button and filled in the fields.
+- I clicked the submit button and filled in the fields.
 - I checked the confirmation box and sent the submission.
 
 ## Wrapping up

@@ -72,7 +72,7 @@ docs: add the note about the reply drafts
 
 ## 🌱 Cómo iniciar el proyecto
 
-1. Abre **tu** copia del repositorio Support Ticket Triage, en Codespaces o en tu ordenador. Si no terminaste el proyecto anterior, crea un repositorio desde la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de la solución de la [versión con mediciones](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals/.learn/solution) y, después, los de la [versión lista para agentes](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage/.learn/solution).
+1. Abre **tu** copia del repositorio Support Ticket Triage, en tu ordenador o en Codespaces. Si no terminaste el proyecto anterior, crea un repositorio desde la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de la solución de la [versión con mediciones](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals/.learn/solution) y, después, los de la [versión lista para agentes](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage/.learn/solution).
 
 2. Actualiza `main` y crea la rama de este proyecto:
 
@@ -88,6 +88,14 @@ docs: add the note about the reply drafts
    uv run pytest
    uv run ruff check
    uv run pyright
+   ```
+
+   Cada comando termina con una línea como estas. Si escribiste tus propios tests, tu número puede ser distinto de 29, pero no puede fallar ninguno:
+
+   ```text
+   29 passed, 1 deselected
+   All checks passed!
+   0 errors, 0 warnings, 0 informations
    ```
 
 4. Crea la carpeta de tus documentos, `docs/reply-drafts/`, y la de tus tests, `tests/acceptance/`.
@@ -172,7 +180,7 @@ git diff <commit-of-the-tests> -- tests/acceptance
 
 Los tests en verde dicen que el programa hace lo que escribiste. No dicen si los textos son buenos.
 
-- [ ] Escribe tu clave real en `.env` y ejecuta `uv run main.py` y `uv run replies.py`. Cuando termines, vuelve a poner la falsa
+- [ ] Escribe tu clave real en `.env` y ejecuta `uv run main.py` y `uv run replies.py`. El primero muestra el triaje de los 8 tickets, y el segundo, cuántos borradores hay que revisar y el coste. Cuando termines, vuelve a poner la falsa
 - [ ] En `review.md`, escribe para cada uno de los 8 tickets si enviarías el borrador **tal como está**, **con cambios** o **no**, y por qué. Comprueba también el idioma
 - [ ] Compara el resultado con la métrica de tu nota y actualiza el coste con el real
 - [ ] Escribe una cosa que encontró la revisión y que ningún test podía encontrar
@@ -220,7 +228,7 @@ Los tests en verde dicen que el programa hace lo que escribiste. No dicen si los
    - El resultado de `uv run pytest`, `uv run ruff check` y `uv run pyright`
    - Cuántos de los 8 borradores enviarías, y qué no encontró ningún test
 2. **Comprueba que es público.** Abre la URL del Pull Request en una ventana privada del navegador. Si ves tus cambios, quien lo revise también podrá verlos. Comprueba también que `.env` no está en la lista de archivos.
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 > Cuando revisen tu trabajo, une el Pull Request a `main`. Harás la tarea pendiente en otro proyecto, que empieza ahí.
 

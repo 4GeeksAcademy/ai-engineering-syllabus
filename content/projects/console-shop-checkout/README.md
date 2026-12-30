@@ -206,12 +206,13 @@ Marta opens again tomorrow morning. Give her a register she can trust.
 1. Create your own copy of the project: open the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), choose a name, select **Public**, and create the repository.
 
 2. Open **your** repository in one of these two ways:
-   - **GitHub Codespaces (recommended):** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
-   - **On your computer:** [install uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor.
+   - **On your computer (recommended):** install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor. The first time, `uv` also downloads the right version of Python.
 
      ```bash
      git clone <your-repository-url>
      ```
+
+   - **GitHub Codespaces:** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
 
 3. Open `main.py` and replace its content with this starter code. It already runs: it prints the receipt of a customer who has not bought anything yet.
 
@@ -243,6 +244,18 @@ Marta opens again tomorrow morning. Give her a register she can trust.
 
    ```bash
    uv run main.py
+   ```
+
+   You'll see this receipt:
+
+   ```text
+   === Console Shop Checkout ===
+
+   --- Receipt: customer 1 ---
+   Items: 0
+   Subtotal: $0.00
+   Discount: $0.00
+   Total: $0.00
    ```
 
 `uv` is the tool that runs your program with the right version of Python. For now this command is all you need; you will learn how it works in the next class.
@@ -436,15 +449,18 @@ Average per customer: $49.34
 
 1. **Update your repository.** Push your latest changes and check on GitHub that `main.py` has your finished program.
 
+   These steps are an example. `git status` shows the files that you changed: write their names instead of `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add console shop checkout"
    git push
    ```
 
 2. **Check that it is public.** Open the URL in a private browser window. If you can see your code, your reviewer can too.
 
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 ---
 

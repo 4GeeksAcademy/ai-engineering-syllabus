@@ -175,12 +175,13 @@ The next movie starts at seven. Lucía would like to put the printed map away.
 1. Create your own copy of the project: open the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), choose a name, select **Public**, and create the repository.
 
 2. Open **your** repository in one of these two ways:
-   - **GitHub Codespaces (recommended):** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
-   - **On your computer:** [install uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor.
+   - **On your computer (recommended):** install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor. The first time, `uv` also downloads the right version of Python.
 
      ```bash
      git clone <your-repository-url>
      ```
+
+   - **GitHub Codespaces:** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
 
 3. Create `room.py`, which knows how the room works:
 
@@ -230,6 +231,20 @@ The next movie starts at seven. Lucía would like to put the printed map away.
 
    ```bash
    uv run main.py
+   ```
+
+   ```text
+   === Cinema Seat Manager ===
+
+       1  2  3  4  5  6  7  8  9 10
+   A   L  L  L  L  L  L  L  L  L  L
+   B   L  L  L  L  L  L  L  L  L  L
+   C   L  L  L  L  L  L  L  L  L  L
+   D   L  L  L  L  L  L  L  L  L  L
+   E   L  L  L  L  L  L  L  L  L  L
+   F   L  L  L  L  L  L  L  L  L  L
+   G   L  L  L  L  L  L  L  L  L  L
+   H   L  L  L  L  L  L  L  L  L  L
    ```
 
 📗 Detailed instructions: [How to start a coding project](https://4geeks.com/lesson/how-to-start-a-project)
@@ -459,15 +474,18 @@ Add an option that finds the first two free seats next to each other in the same
 
 1. **Update your repository.** Push your latest changes and check on GitHub that `main.py`, `room.py`, `bookings.py` and `display.py` are there.
 
+   These steps are an example. `git status` shows the files that you changed: write their names instead of `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add cinema seat manager"
    git push
    ```
 
 2. **Check that it is public.** Open the URL in a private browser window. If you can see your code, your reviewer can too.
 
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 ---
 

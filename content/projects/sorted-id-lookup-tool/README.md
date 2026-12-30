@@ -66,19 +66,28 @@ Raquel decides tomorrow. Bring her a table, not an opinion.
 1. Create your own copy of the project: open the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), choose a name, select **Public**, and create the repository.
 
 2. Open **your** repository in one of these two ways:
-   - **GitHub Codespaces (recommended):** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
-   - **On your computer:** [install uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor.
+   - **On your computer (recommended):** install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor. The first time, `uv` also downloads the right version of Python.
 
      ```bash
      git clone <your-repository-url>
      ```
 
+   - **GitHub Codespaces:** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
+
 3. Create a folder called `data` with the file `incidents_clean.json`. You have two options:
    - If you finished the **Incident Report File Processor**, copy the file from its `output` folder.
    - If you didn't, download it with this command. If it doesn't work on your computer, open the link in your browser and save the file:
 
+     In Git Bash, macOS, Linux or Codespaces:
+
      ```bash
      curl -o data/incidents_clean.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/sorted-id-lookup-tool/data/incidents_clean.json
+     ```
+
+     In PowerShell:
+
+     ```powershell
+     curl.exe -o data/incidents_clean.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/sorted-id-lookup-tool/data/incidents_clean.json
      ```
 
 4. Create `make_ids.py`. It creates the IDs for the benchmark, and you don't need to change it:
@@ -245,15 +254,18 @@ These questions can help you:
 
 1. **Update your repository.** Push your latest changes and check on GitHub that your Python files, `data/incidents_clean.json` and the `README.md` with your table and conclusion are there.
 
+   These steps are an example. `git status` shows the files that you changed: write their names instead of `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add sorted ID lookup tool"
    git push
    ```
 
 2. **Check that it is public.** Open the URL in a private browser window. If you can see your code, your reviewer can too.
 
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 ---
 

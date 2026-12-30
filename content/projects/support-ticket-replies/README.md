@@ -72,7 +72,7 @@ docs: add the note about the reply drafts
 
 ## 🌱 How to Start the Project
 
-1. Open **your** copy of the Support Ticket Triage repository, in Codespaces or on your computer. If you didn't finish the previous project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of the solution of the [measured version](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals/.learn/solution), and then the ones of the [agent-ready version](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage/.learn/solution).
+1. Open **your** copy of the Support Ticket Triage repository, on your computer or in Codespaces. If you didn't finish the previous project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of the solution of the [measured version](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals/.learn/solution), and then the ones of the [agent-ready version](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/agent-ready-triage/.learn/solution).
 
 2. Update `main` and create the branch for this project:
 
@@ -88,6 +88,14 @@ docs: add the note about the reply drafts
    uv run pytest
    uv run ruff check
    uv run pyright
+   ```
+
+   Each command ends with a line like these. If you wrote your own tests, your number can be different from 29, but none can fail:
+
+   ```text
+   29 passed, 1 deselected
+   All checks passed!
+   0 errors, 0 warnings, 0 informations
    ```
 
 4. Create the folder for your documents, `docs/reply-drafts/`, and the one for your tests, `tests/acceptance/`.
@@ -172,7 +180,7 @@ git diff <commit-of-the-tests> -- tests/acceptance
 
 Green tests say that the program does what you wrote. They don't say if the texts are good.
 
-- [ ] Write your real key in `.env`, and run `uv run main.py` and `uv run replies.py`. When you finish, put the fake one back
+- [ ] Write your real key in `.env`, and run `uv run main.py` and `uv run replies.py`. The first one shows the triage of the 8 tickets, and the second one, how many drafts there are to review and the cost. When you finish, put the fake one back
 - [ ] In `review.md`, write for each one of the 8 tickets if you would send the draft **as it is**, **with changes** or **not**, and why. Check also the language
 - [ ] Compare the result with the metric of your note, and update the cost with the real one
 - [ ] Write one thing that the review found and that no test could find
@@ -220,7 +228,7 @@ Green tests say that the program does what you wrote. They don't say if the text
    - The result of `uv run pytest`, `uv run ruff check` and `uv run pyright`
    - How many of the 8 drafts you would send, and what no test found
 2. **Check that it is public.** Open the Pull Request URL in a private browser window. If you can see your changes, your reviewer can too. Check also that `.env` isn't in the list of files.
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 > When your work is reviewed, merge the Pull Request into `main`. You'll do the pending task in another project, and it starts there.
 

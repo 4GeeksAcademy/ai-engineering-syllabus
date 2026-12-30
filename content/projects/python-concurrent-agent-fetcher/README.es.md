@@ -75,12 +75,13 @@ Raquel decide hoy con qué programa se queda. Enséñale la diferencia.
 1. Crea tu propia copia del proyecto: abre la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), elige un nombre, selecciona **Public** y crea el repositorio.
 
 2. Abre **tu** repositorio de una de estas dos formas:
-   - **GitHub Codespaces (recomendado):** pulsa _Code → Codespaces → Create codespace on main_. Ya está todo instalado.
-   - **En tu ordenador:** [instala uv](https://docs.astral.sh/uv/getting-started/installation/), clona tu repositorio y abre la carpeta en tu editor.
+   - **En tu ordenador (recomendado):** instala [Git](https://git-scm.com/downloads) y [uv](https://docs.astral.sh/uv/getting-started/installation/), clona tu repositorio y abre la carpeta en tu editor. La primera vez, `uv` también descarga la versión correcta de Python.
 
      ```bash
      git clone <your-repository-url>
      ```
+
+   - **GitHub Codespaces:** pulsa _Code → Codespaces → Create codespace on main_. Ya está todo instalado.
 
 3. Instala **httpx**, la librería que hace las peticiones:
 
@@ -90,8 +91,16 @@ Raquel decide hoy con qué programa se queda. Enséñale la diferencia.
 
 4. Descarga el directorio de agentes. Es un pequeño servidor que funciona en tu ordenador, así que no necesitas una cuenta ni una clave. Si el comando no funciona, abre el enlace en tu navegador y guarda el archivo:
 
+   En Git Bash, macOS, Linux o Codespaces:
+
    ```bash
    curl -o mock_api.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-concurrent-agent-fetcher/mock_api.py
+   ```
+
+   En PowerShell:
+
+   ```powershell
+   curl.exe -o mock_api.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-concurrent-agent-fetcher/mock_api.py
    ```
 
 5. Enciende el directorio y **deja esa terminal abierta**:
@@ -258,15 +267,18 @@ Cuando se acaba el tiempo, httpx lanza un error llamado `httpx.TimeoutException`
 
 1. **Actualiza tu repositorio.** Sube tus últimos cambios y comprueba en GitHub que están tus cuatro archivos de Python, `pyproject.toml` y `uv.lock`.
 
+   Estos pasos son un ejemplo. `git status` te muestra los archivos que cambiaste: escribe sus nombres en lugar de `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add concurrent agent fetcher"
    git push
    ```
 
 2. **Comprueba que es público.** Abre la URL en una ventana privada del navegador. Si ves tu código, quien lo revise también podrá verlo.
 
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 ---
 
