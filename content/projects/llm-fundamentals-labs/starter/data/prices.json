@@ -1,5 +1,0 @@
-[
-  {"model": "Small", "input": 0.1, "output": 0.4},
-  {"model": "Medium", "input": 0.8, "output": 3.2},
-  {"model": "Large", "input": 4, "output": 16}
-]
