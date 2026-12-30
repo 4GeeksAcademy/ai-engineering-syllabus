@@ -1,0 +1,150 @@
+{
+  "info": {
+    "slug": "quiz-comprobacion-del-bloque-de-python",
+    "name": "Comprobación del bloque de Python",
+    "difficulty": "BEGINNER",
+    "technologies": [
+      "python"
+    ],
+    "main": "Pon a prueba tus conocimientos de Python: valores, bucles, funciones, colecciones, archivos, ordenación, clases y programación asíncrona.",
+    "results": "¡Felicidades! Ahora tienes una sólida comprensión de los fundamentos de Python.",
+    "badges": []
+  },
+  "questions": [
+    {
+      "q": "Un programa ejecuta `answer = input(\"7 x 8 = \")`. El usuario escribe 56, pero la condición de `if answer == 56:` es falsa. ¿Por qué?",
+      "a": [
+        { "option": "Una comparación dentro de un `if` necesita `=`, no `==`", "correct": false },
+        { "option": "`input` devuelve `None`, no lo que escribió el usuario", "correct": false },
+        { "option": "`answer` contiene el texto `\"56\"`, no un número", "correct": true },
+        { "option": "El usuario tiene que escribir las comillas alrededor del número", "correct": false }
+      ]
+    },
+    {
+      "q": "¿Qué valores toma `week` en el bucle `for week in range(2, 8, 3):`?",
+      "a": [
+        { "option": "2 y 5", "correct": true },
+        { "option": "2, 5 y 8", "correct": false },
+        { "option": "5 y 8", "correct": false },
+        { "option": "2, 3, 4, 5, 6 y 7", "correct": false }
+      ]
+    },
+    {
+      "q": "El cuerpo de la función `get_bonus(years)` es solo `if years > 5: return 100`. ¿Qué devuelve `get_bonus(3)`?",
+      "a": [
+        { "option": "`0`", "correct": false },
+        { "option": "`False`", "correct": false },
+        { "option": "Un error", "correct": false },
+        { "option": "`None`", "correct": true }
+      ]
+    },
+    {
+      "q": "`lottery.py` tiene una función que necesitas. Cuando la importas, arranca todo el programa de la lotería y te pide tus números. ¿Qué deberías cambiar?",
+      "a": [
+        { "option": "Importar solo esa función, con `from lottery import draw`", "correct": false },
+        { "option": "Iniciar el programa dentro de `if __name__ == \"__main__\":` en `lottery.py`", "correct": true },
+        { "option": "Mover la importación a la última línea de tu propio archivo", "correct": false },
+        { "option": "Darle un nombre corto a la importación, con `import lottery as lot`", "correct": false }
+      ]
+    },
+    {
+      "q": "Un festival de música guarda tres cosas: las bandas en el orden en que tocan, el escenario donde toca cada banda y los países de donde vienen, sin repeticiones. ¿Qué colecciones encajan mejor, en ese orden?",
+      "a": [
+        { "option": "Un conjunto, una lista y un diccionario", "correct": false },
+        { "option": "Una lista, un diccionario y un conjunto", "correct": true },
+        { "option": "Un diccionario, un conjunto y una lista", "correct": false },
+        { "option": "Una lista, un conjunto y un diccionario", "correct": false }
+      ]
+    },
+    {
+      "q": "`friday` es la lista `[\"Jaws\", \"Up\"]`. Un programa ejecuta `saturday = friday` y después `saturday.append(\"Coco\")`. ¿Qué muestra `print(len(friday))`?",
+      "a": [
+        { "option": "`2`", "correct": false },
+        { "option": "`1`", "correct": false },
+        { "option": "`5`", "correct": false },
+        { "option": "`3`", "correct": true }
+      ]
+    },
+    {
+      "q": "El diccionario `medals` no tiene la clave `\"Kenya\"`. Un programa ejecuta `medals.get(\"Kenya\", 0)`. Después de eso, ¿qué da `\"Kenya\" in medals`?",
+      "a": [
+        { "option": "`False`", "correct": true },
+        { "option": "`True`", "correct": false },
+        { "option": "`0`", "correct": false },
+        { "option": "Un `KeyError`", "correct": false }
+      ]
+    },
+    {
+      "q": "Un parque de aves necesita dos archivos. En uno, el personal edita a mano los horarios de apertura y agrega comentarios. El otro envía a una app móvil los datos de cada ave, con una lista de sus comidas. ¿Qué formatos encajan mejor?",
+      "a": [
+        { "option": "YAML para los horarios y CSV para las aves", "correct": false },
+        { "option": "CSV para los horarios y JSON para las aves", "correct": false },
+        { "option": "YAML para los horarios y JSON para las aves", "correct": true },
+        { "option": "JSON para los horarios y YAML para las aves", "correct": false }
+      ]
+    },
+    {
+      "q": "Un programa abre un archivo de texto nuevo y después ejecuta `file.write(\"Ana\")` y `file.write(\"Ben\")`. ¿Qué contiene el archivo?",
+      "a": [
+        { "option": "`Ana` y `Ben`, en dos líneas", "correct": false },
+        { "option": "`AnaBen`, en una línea", "correct": true },
+        { "option": "`Ana Ben`, en una línea", "correct": false },
+        { "option": "Solo `Ben`, en una línea", "correct": false }
+      ]
+    },
+    {
+      "q": "¿Qué muestra `print(sorted([\"Oslo\", \"Lisbon\", \"Paris\"], key=len))`?",
+      "a": [
+        { "option": "`['Lisbon', 'Oslo', 'Paris']`", "correct": false },
+        { "option": "`['Lisbon', 'Paris', 'Oslo']`", "correct": false },
+        { "option": "`[4, 5, 6]`", "correct": false },
+        { "option": "`['Oslo', 'Paris', 'Lisbon']`", "correct": true }
+      ]
+    },
+    {
+      "q": "Un programa tiene una lista de 300 direcciones de correo en orden aleatorio. Debe comprobar si una dirección está en la lista, y después termina. ¿Qué forma da la respuesta correcta con menos trabajo?",
+      "a": [
+        { "option": "Revisar las direcciones una por una desde el principio", "correct": true },
+        { "option": "Ordenar la lista y después hacer una búsqueda binaria en ella", "correct": false },
+        { "option": "Hacer una búsqueda binaria en la lista tal como está", "correct": false },
+        { "option": "Poner todas las direcciones en un diccionario y después buscarla", "correct": false }
+      ]
+    },
+    {
+      "q": "El `__init__` de `Doorbell` ejecuta `self.is_ringing = False`. Su método `ring` contiene solo la línea `is_ringing = True`. ¿Qué vale `doorbell.is_ringing` después de `doorbell.ring()`?",
+      "a": [
+        { "option": "`True`, porque `ring` cambió el atributo", "correct": false },
+        { "option": "`None`, porque `ring` no devuelve ningún valor", "correct": false },
+        { "option": "`False`, porque `ring` solo creó una variable local", "correct": true },
+        { "option": "Nada, porque `ring` se detiene con un error", "correct": false }
+      ]
+    },
+    {
+      "q": "Un tren tiene muchos vagones, y hay una clase para el tren (`Train`) y otra para el vagón (`Carriage`). ¿Qué código encaja?",
+      "a": [
+        { "option": "`class Train(Carriage):`", "correct": false },
+        { "option": "`class Carriage(Train):`", "correct": false },
+        { "option": "`self.trains = []` en el `__init__` de `Carriage`", "correct": false },
+        { "option": "`self.carriages = []` en el `__init__` de `Train`", "correct": true }
+      ]
+    },
+    {
+      "q": "Cargar un perfil tarda 2 segundos, las fotos 3 y los mensajes 1. `main` espera con `await` un `gather` del perfil y las fotos, y después espera los mensajes. ¿Cuánto tarda todo, aproximadamente?",
+      "a": [
+        { "option": "3 segundos", "correct": false },
+        { "option": "4 segundos", "correct": true },
+        { "option": "5 segundos", "correct": false },
+        { "option": "6 segundos", "correct": false }
+      ]
+    },
+    {
+      "q": "Dos solicitudes empiezan juntas con `gather`. Una tardaría 1 segundo y la otra 10. Cada una tiene su propio tiempo límite de 2 segundos, que el programa maneja. ¿Cuánto tarda el `gather`, aproximadamente?",
+      "a": [
+        { "option": "2 segundos", "correct": true },
+        { "option": "1 segundo", "correct": false },
+        { "option": "10 segundos", "correct": false },
+        { "option": "4 segundos", "correct": false }
+      ]
+    }
+  ]
+}

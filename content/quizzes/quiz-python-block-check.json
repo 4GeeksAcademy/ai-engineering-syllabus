@@ -1,0 +1,150 @@
+{
+  "info": {
+    "slug": "quiz-python-block-check",
+    "name": "Python Block Check",
+    "difficulty": "BEGINNER",
+    "technologies": [
+      "python"
+    ],
+    "main": "Test your knowledge of Python: values, loops, functions, collections, files, sorting, classes and async.",
+    "results": "Congratulations! You now have a solid understanding of Python fundamentals.",
+    "badges": []
+  },
+  "questions": [
+    {
+      "q": "A program runs `answer = input(\"7 x 8 = \")`. The user types 56, but the condition in `if answer == 56:` is false. Why?",
+      "a": [
+        { "option": "A comparison inside an `if` needs `=`, not `==`", "correct": false },
+        { "option": "`input` gives back `None`, not what the user typed", "correct": false },
+        { "option": "`answer` holds the text `\"56\"`, not a number", "correct": true },
+        { "option": "The user has to type the quotes around the number", "correct": false }
+      ]
+    },
+    {
+      "q": "What are the values of `week` in the loop `for week in range(2, 8, 3):`?",
+      "a": [
+        { "option": "2 and 5", "correct": true },
+        { "option": "2, 5 and 8", "correct": false },
+        { "option": "5 and 8", "correct": false },
+        { "option": "2, 3, 4, 5, 6 and 7", "correct": false }
+      ]
+    },
+    {
+      "q": "The body of the function `get_bonus(years)` is only `if years > 5: return 100`. What does `get_bonus(3)` give back?",
+      "a": [
+        { "option": "`0`", "correct": false },
+        { "option": "`False`", "correct": false },
+        { "option": "An error", "correct": false },
+        { "option": "`None`", "correct": true }
+      ]
+    },
+    {
+      "q": "`lottery.py` has a function you need. When you import it, the whole lottery program starts and asks for your numbers. What should you change?",
+      "a": [
+        { "option": "Import only that function, with `from lottery import draw`", "correct": false },
+        { "option": "Start the program under `if __name__ == \"__main__\":` in `lottery.py`", "correct": true },
+        { "option": "Move the import to the last line of your own file", "correct": false },
+        { "option": "Give the import a short name, with `import lottery as lot`", "correct": false }
+      ]
+    },
+    {
+      "q": "A music festival stores three things: the bands in playing order, the stage where each band plays, and the countries they come from, without repeats. Which collections fit best, in that order?",
+      "a": [
+        { "option": "A set, a list and a dictionary", "correct": false },
+        { "option": "A list, a dictionary and a set", "correct": true },
+        { "option": "A dictionary, a set and a list", "correct": false },
+        { "option": "A list, a set and a dictionary", "correct": false }
+      ]
+    },
+    {
+      "q": "`friday` is the list `[\"Jaws\", \"Up\"]`. A program runs `saturday = friday`, then `saturday.append(\"Coco\")`. What does `print(len(friday))` show?",
+      "a": [
+        { "option": "`2`", "correct": false },
+        { "option": "`1`", "correct": false },
+        { "option": "`5`", "correct": false },
+        { "option": "`3`", "correct": true }
+      ]
+    },
+    {
+      "q": "The dictionary `medals` has no key `\"Kenya\"`. A program runs `medals.get(\"Kenya\", 0)`. What does `\"Kenya\" in medals` give after that?",
+      "a": [
+        { "option": "`False`", "correct": true },
+        { "option": "`True`", "correct": false },
+        { "option": "`0`", "correct": false },
+        { "option": "A `KeyError`", "correct": false }
+      ]
+    },
+    {
+      "q": "A bird park needs two files. In one, the staff edit the opening hours by hand and add comments. The other sends the data of each bird to a phone app, with a list of its meals. Which formats fit best?",
+      "a": [
+        { "option": "YAML for the hours, and CSV for the birds", "correct": false },
+        { "option": "CSV for the hours, and JSON for the birds", "correct": false },
+        { "option": "YAML for the hours, and JSON for the birds", "correct": true },
+        { "option": "JSON for the hours, and YAML for the birds", "correct": false }
+      ]
+    },
+    {
+      "q": "A program opens a new text file, then runs `file.write(\"Ana\")` and `file.write(\"Ben\")`. What does the file contain?",
+      "a": [
+        { "option": "`Ana` and `Ben`, on two lines", "correct": false },
+        { "option": "`AnaBen`, on one line", "correct": true },
+        { "option": "`Ana Ben`, on one line", "correct": false },
+        { "option": "Only `Ben`, on one line", "correct": false }
+      ]
+    },
+    {
+      "q": "What does `print(sorted([\"Oslo\", \"Lisbon\", \"Paris\"], key=len))` show?",
+      "a": [
+        { "option": "`['Lisbon', 'Oslo', 'Paris']`", "correct": false },
+        { "option": "`['Lisbon', 'Paris', 'Oslo']`", "correct": false },
+        { "option": "`[4, 5, 6]`", "correct": false },
+        { "option": "`['Oslo', 'Paris', 'Lisbon']`", "correct": true }
+      ]
+    },
+    {
+      "q": "A program has a list of 300 email addresses in random order. It must check whether one address is in the list, then it ends. Which way gives the right answer with the least work?",
+      "a": [
+        { "option": "Check the addresses one by one from the start", "correct": true },
+        { "option": "Sort the list, then run a binary search on it", "correct": false },
+        { "option": "Run a binary search on the list as it is", "correct": false },
+        { "option": "Put all the addresses in a dictionary, then look it up", "correct": false }
+      ]
+    },
+    {
+      "q": "The `__init__` of `Doorbell` sets `self.is_ringing = False`. Its method `ring` contains only the line `is_ringing = True`. What is `doorbell.is_ringing` after `doorbell.ring()`?",
+      "a": [
+        { "option": "`True`, because `ring` changed the attribute", "correct": false },
+        { "option": "`None`, because `ring` doesn't return a value", "correct": false },
+        { "option": "`False`, because `ring` only set a local variable", "correct": true },
+        { "option": "Nothing, because `ring` stops with an error", "correct": false }
+      ]
+    },
+    {
+      "q": "A train has many carriages, and there is a class for each of the two. Which code fits?",
+      "a": [
+        { "option": "`class Train(Carriage):`", "correct": false },
+        { "option": "`class Carriage(Train):`", "correct": false },
+        { "option": "`self.trains = []` in the `__init__` of `Carriage`", "correct": false },
+        { "option": "`self.carriages = []` in the `__init__` of `Train`", "correct": true }
+      ]
+    },
+    {
+      "q": "Loading a profile takes 2 seconds, the photos 3 and the messages 1. `main` awaits a `gather` of the profile and the photos, and then awaits the messages. About how long does it all take?",
+      "a": [
+        { "option": "3 seconds", "correct": false },
+        { "option": "4 seconds", "correct": true },
+        { "option": "5 seconds", "correct": false },
+        { "option": "6 seconds", "correct": false }
+      ]
+    },
+    {
+      "q": "Two requests start together with `gather`. One would take 1 second and the other 10. Each has its own timeout of 2 seconds, which the program handles. About how long does the `gather` take?",
+      "a": [
+        { "option": "2 seconds", "correct": true },
+        { "option": "1 second", "correct": false },
+        { "option": "10 seconds", "correct": false },
+        { "option": "4 seconds", "correct": false }
+      ]
+    }
+  ]
+}
