@@ -1,0 +1,43 @@
+{
+  "gitpod": true,
+  "title": {
+    "en": "Product Catalog API",
+    "es": "API de catálogo de productos"
+  },
+  "description": {
+    "en": "Build your first API with FastAPI and your agent: save the messy products of an online store, ask a language model for a description, a category and tags, and never show what each product costs.",
+    "es": "Crea tu primera API con FastAPI y tu agente: guarda los productos desordenados de una tienda online, pide a un modelo descripción, categoría y etiquetas, y no muestres nunca lo que cuesta cada producto."
+  },
+  "status": "draft",
+  "template_url": "https://github.com/4GeeksAcademy/python-hello",
+  "slug": "product-catalog-api",
+  "difficulty": "intermediate",
+  "duration": 4,
+  "technologies": [
+    "fastapi",
+    "python",
+    "llm",
+    "rest-api"
+  ],
+  "translations": [
+    "es",
+    "en"
+  ],
+  "projectType": "project",
+  "telemetry": {
+    "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id="
+  },
+  "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/product-catalog-api/.learn/solution/README.md",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/product-catalog-api/.learn/preview.png",
+  "sharing": [
+    {
+      "en": "I just completed Product Catalog API with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/product-catalog-api #AIEngineering #LearnPack #4GeeksAcademy #llm #python #fastapi",
+      "es": "Acabo de completar API de catálogo de productos con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/product-catalog-api #AIEngineering #LearnPack #4GeeksAcademy #llm #python #fastapi"
+    },
+    {
+      "en": "Built and shipped: Product Catalog API. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/product-catalog-api #AIEngineering #LearnPack #4GeeksAcademy #llm #python #fastapi",
+      "es": "Construido y publicado: API de catálogo de productos. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/product-catalog-api #AIEngineering #LearnPack #4GeeksAcademy #llm #python #fastapi"
+    }
+  ],
+  "coverImage": "ai-coding.svg"
+}
