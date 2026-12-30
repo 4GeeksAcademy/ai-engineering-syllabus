@@ -81,7 +81,7 @@ First piece: 0.41 s | Complete: 0.96 s
 
 ## 🌱 How to Start the Project
 
-1. Open **your** copy of the Support Ticket Triage repository, in Codespaces or on your computer. If you didn't finish the structured version, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured/.learn/solution).
+1. Open **your** copy of the Support Ticket Triage repository, on your computer or in Codespaces. If you didn't finish the structured version, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured/.learn/solution).
 
 2. Update `main` and create the branch for this project:
 
@@ -100,8 +100,16 @@ First piece: 0.41 s | Complete: 0.96 s
 
 4. Download the 10 cases. If the command doesn't work, open the [project folder](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals) and download the file from there:
 
+   In Git Bash, macOS, Linux or Codespaces:
+
    ```bash
    curl --create-dirs -o data/golden_set.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-evals/data/golden_set.json
+   ```
+
+   In PowerShell:
+
+   ```powershell
+   curl.exe --create-dirs -o data/golden_set.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-evals/data/golden_set.json
    ```
 
 5. Check your `.env`. Use **the same model for the two versions**: if you change the prompt and the model at the same time, you won't know which of the two made the difference. You can see the models that are available today in your 4Geeks profile, in **Resources → LLM API Keys → View details**.
@@ -240,7 +248,7 @@ Work in stages. Each one leaves you with a program that works, so test it before
    - The change that you made in the prompt, in one sentence
    - The two times of your summary
 2. **Check that it is public.** Open the Pull Request URL in a private browser window. If you can see your changes, your reviewer can too. Check also that `.env` isn't in the list of files.
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 ---
 

@@ -56,12 +56,13 @@ Es un ejemplo: tu modelo escribirá otra cosa. El texto original del proveedor s
 1. Crea tu propia copia del proyecto: abre la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), llámala `product-catalog-api`, selecciona **Public** y crea el repositorio.
 
 2. Abre **tu** repositorio de una de estas dos formas:
-   - **GitHub Codespaces (recomendado):** haz clic en _Code → Codespaces → Create codespace on main_. Ya está todo instalado.
-   - **En tu ordenador:** [instala uv](https://docs.astral.sh/uv/getting-started/installation/), clona tu repositorio y abre la carpeta en tu editor.
+   - **En tu ordenador (recomendado):** instala [Git](https://git-scm.com/downloads) y [uv](https://docs.astral.sh/uv/getting-started/installation/), clona tu repositorio y abre la carpeta en tu editor. La primera vez, `uv` también descarga la versión correcta de Python.
 
      ```bash
      git clone <your-repository-url>
      ```
+
+   - **GitHub Codespaces:** haz clic en _Code → Codespaces → Create codespace on main_. Ya está todo instalado.
 
 3. Instala las librerías. `uvicorn` es el servidor, y `httpx2` es lo que usan los tests para enviar peticiones:
 
@@ -71,6 +72,8 @@ Es un ejemplo: tu modelo escribirá otra cosa. El texto original del proveedor s
    ```
 
 4. Descarga los archivos que te damos. Si algún comando no funciona, abre la [carpeta `starter`](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/product-catalog-api/starter) y descárgalos desde ahí:
+
+   En Git Bash, macOS, Linux o Codespaces:
 
    ```bash
    BASE=https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/product-catalog-api/starter
@@ -82,7 +85,17 @@ Es un ejemplo: tu modelo escribirá otra cosa. El texto original del proveedor s
    curl -o tests/test_enrich.py $BASE/tests/test_enrich.py
    ```
 
-   Los comandos son para la terminal de Codespaces, macOS, Linux o Git Bash.
+   En PowerShell:
+
+   ```powershell
+   $BASE="https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/product-catalog-api/starter"
+   curl.exe -o .env.example $BASE/.env.example
+   curl.exe -o load_products.py $BASE/load_products.py
+   curl.exe --create-dirs -o data/products.json $BASE/data/products.json
+   curl.exe --create-dirs -o tests/conftest.py $BASE/tests/conftest.py
+   curl.exe -o tests/test_products.py $BASE/tests/test_products.py
+   curl.exe -o tests/test_enrich.py $BASE/tests/test_enrich.py
+   ```
 
 5. Copia los ajustes con `cp .env.example .env`. De momento escribe una clave falsa, como `not-a-key`: necesitarás la real en la etapa 4. Está en tu perfil de 4Geeks, en **Resources → LLM API Keys**, y **View details** muestra los modelos que puedes usar.
 
@@ -148,9 +161,16 @@ Un producto entra con estos campos:
   uv run uvicorn main:app --reload
   ```
 
+  Aparecen estas líneas, entre otras. La terminal se queda ocupada, y así debe ser:
+
+  ```text
+  INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+  INFO:     Application startup complete.
+  ```
+
 - [ ] Abre `/docs`. En tu ordenador, es `http://127.0.0.1:8000/docs`. En Codespaces, abre la pestaña **Ports**, abre el puerto `8000` en el navegador y añade `/docs` a la dirección
 - [ ] Crea un producto. Después prueba otro con el precio 0. Busca `supplier_cost` en las respuestas
-- [ ] En otra terminal, carga los 10 productos de los proveedores: `uv run load_products.py`
+- [ ] En otra terminal, carga los 10 productos de los proveedores: `uv run load_products.py`. Muestra una línea por producto, como `201 | id 5 | Vase`. Tus ids pueden ser distintos
 - [ ] Commit: `feat: save and list products`
 
 **Resultado esperado:** `GET /products` devuelve 10 productos o más, y ninguno lleva su coste.
@@ -166,6 +186,8 @@ Un producto entra con estos campos:
   ```bash
   uv run pytest tests/test_products.py
   ```
+
+  La última línea dice `13 passed`.
 
 - [ ] Commit: `feat: return one product with its suggestions`
 
@@ -277,7 +299,7 @@ La API funciona. ¿Son buenas las sugerencias? Esa es otra pregunta.
 
 2. **Comprueba que es público.** Abre la URL en una ventana privada del navegador. Si ves tu código, quien lo revise también podrá verlo.
 
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 > Conserva este repositorio: tu próximo proyecto lo continúa.
 

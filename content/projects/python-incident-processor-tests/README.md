@@ -55,7 +55,7 @@ The number of tests and the names will be yours. What matters is the second sess
 
 ## 🌱 How to Start the Project
 
-1. Open **your** copy of the incident processor repository, in Codespaces or on your computer. If you didn't finish the previous project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening/.learn/solution) and the ones in [`starter`](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening/starter).
+1. Open **your** copy of the incident processor repository, on your computer or in Codespaces. If you didn't finish the previous project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening/.learn/solution) and the ones in [`starter`](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening/starter).
 
 2. Update `main` and create the branch for this project. If the previous Pull Request is still open, merge it into `main` first:
 
@@ -232,7 +232,7 @@ def run_program(tmp_path, monkeypatch):
    - The failure with the bug of the story
    - The bug that you invented, and its failure
 2. **Check that it is public.** Open the Pull Request URL in a private browser window. If you can see your changes, your reviewer can too.
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 ---
 

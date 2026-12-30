@@ -146,7 +146,7 @@ Follow this structure exactly, in this order:
 
 ### Start and submission (mandatory)
 
-Follow `.cursor/rules/project-start-and-submission.mdc`. Company monorepo projects use **Start 2: Branch** and **Submit B: Pull Request**. List the evidence the reviewer needs in the Pull Request description, and keep the last step (paper plane button on 4Geeks.com) unchanged.
+Follow `.cursor/rules/project-start-and-submission.mdc`. Company monorepo projects use **Start 2: Branch** and **Submit B: Pull Request**. List the evidence the reviewer needs in the Pull Request description, and keep the last step (submit button on 4Geeks.com) unchanged.
 
 ### Milestone Title (length — mandatory)
 

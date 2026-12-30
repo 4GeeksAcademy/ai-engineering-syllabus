@@ -56,7 +56,7 @@ It's an example: your agent will use other words.
 
 ## 🌱 How to Start the Project
 
-1. Open **your** copy of the Support Ticket Triage repository, in Codespaces or on your computer. If you didn't finish the previous project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of [its solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-replies/.learn/solution), which has all the ones of before. Its `README.md` says which libraries you need.
+1. Open **your** copy of the Support Ticket Triage repository, on your computer or in Codespaces. If you didn't finish the previous project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of [its solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-replies/.learn/solution), which has all the ones of before. Its `README.md` says which libraries you need.
 
 2. Update `main` and create the branch for this project:
 
@@ -74,11 +74,21 @@ It's an example: your agent will use other words.
    uv run pyright
    ```
 
+   Each command ends with a line like these. If you wrote your own tests, your number can be different from 42, but none can fail:
+
+   ```text
+   42 passed, 1 deselected
+   All checks passed!
+   0 errors, 0 warnings, 0 informations
+   ```
+
 4. Check that you have Node.js, because the program that installs public skills needs it:
 
    ```bash
    node --version
    ```
+
+   You'll see a version number, such as `v24.1.0`.
 
    If the command isn't found in Codespaces, run `nvm install --lts` and open a new terminal. On your computer, install it from [nodejs.org](https://nodejs.org).
 
@@ -94,7 +104,7 @@ The agent spends the monthly budget of your key: start a new chat in each stage.
 
 | File | Its job |
 | ---- | ------- |
-| `.agents/skills/<name>/SKILL.md` | One folder for each skill. VS Code and Cursor (now called Grok Build) read them here |
+| `.agents/skills/<name>/SKILL.md` | One folder for each skill. Copilot in VS Code and Cursor (now called Grok Build) read them here |
 | `docs/toolkit/public-skill.md` | What you read before you installed something from another person |
 | `docs/drafts-export/spec.md` | The first spec that your skill writes |
 | `data/golden_cases.md` | Where each new case comes from, and who decided its answer |
@@ -129,9 +139,19 @@ A skill is text, but your agent will obey it with your permissions: your files, 
 
 - [ ] Choose something that your repository needs, and look for it. For example: commits, documentation or tests
 
+  In Git Bash, macOS, Linux or Codespaces:
+
   ```bash
   npx skills@1.13.1 find commit
   ```
+
+  In PowerShell:
+
+  ```powershell
+  npx.cmd skills@1.13.1 find commit
+  ```
+
+  You'll see a list of skills. Each one has its owner, its name, its number of installations and a link. If it asks `Ok to proceed?` before that, write `y`.
 
 - [ ] Open **2 or 3 candidates** on GitHub and read each `SKILL.md` complete, with its scripts if it has them. Don't install anything yet
 - [ ] In `docs/toolkit/public-skill.md`, answer for each one:
@@ -145,8 +165,16 @@ A skill is text, but your agent will obey it with your permissions: your files, 
 
 - [ ] Install only the one that you accept. Change the owner, the repository and the name:
 
+  In Git Bash, macOS, Linux or Codespaces:
+
   ```bash
   npx skills@1.13.1 add <owner>/<repository> --skill <name> --agent github-copilot cursor
+  ```
+
+  In PowerShell:
+
+  ```powershell
+  npx.cmd skills@1.13.1 add <owner>/<repository> --skill <name> --agent github-copilot cursor
   ```
 
 - [ ] Read with `git diff` or `git status` what it has created: the folder of the skill, and `skills-lock.json`, which says where it comes from
@@ -159,7 +187,7 @@ This is an example of a rejection, and it's a real skill with thousands of insta
 
 > **`pytest-coverage`**, from `github/awesome-copilot`. It runs `pytest --cov` and adds tests until every line is covered. **Rejected:** it needs `pytest-cov`, which we don't have, and its goal is a number. A test can run a line without checking anything, and we want tests that find mistakes.
 
-> Note: The number of installations says that it's popular, not that it's good for you. And `npx skills` sends anonymous usage data. If you don't want that, write `DISABLE_TELEMETRY=1` before the command.
+> Note: The number of installations says that it's popular, not that it's good for you. And `npx skills` sends anonymous usage data. If you don't want that, write `DISABLE_TELEMETRY=1` before the command. In PowerShell, run `$env:DISABLE_TELEMETRY=1` first.
 
 ### Stage 3: `write-spec`
 
@@ -252,7 +280,7 @@ A good skill that doesn't activate is a file that nobody reads. And if it activa
    - The result of `/check`
    - A request that didn't do what you expected, and what you changed
 2. **Check that it is public.** Open the Pull Request URL in a private browser window. If you can see your changes, your reviewer can too. Check also that `.env` isn't in the list of files.
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 > When your work is reviewed, merge the Pull Request into `main`. Your next project begins there.
 

@@ -1,6 +1,6 @@
 ---
 title: "Cómo entregar tu proyecto"
-description: "Aprende a entregar un proyecto en 4Geeks con el botón del avión de papel, qué hacer con los proyectos que solo se marcan como hechos, qué pasa después de entregar y qué responsabilidad implica la confirmación de entrega."
+description: "Aprende a entregar un proyecto en 4Geeks con el botón de entrega, qué hacer con los proyectos que solo se marcan como hechos, qué pasa después de entregar y qué responsabilidad implica la confirmación de entrega."
 author: "@ehiber"
 tags: ["4Geeks", "Primeros pasos", "Proyectos", "Entregas"]
 ---
@@ -33,7 +33,7 @@ La forma más común de entrega es una **URL de un repositorio de GitHub**, pero
 ## Cómo entregar paso a paso
 
 1. Lee las instrucciones de entrega al final del proyecto y reúne lo que piden (en este ejemplo, la URL de tu repositorio).
-2. Pulsa el botón del **avión de papel**, en la esquina inferior derecha.
+2. Pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha.
 3. Se abrirá la ventana **Update assignment**.
 4. Pega tu URL en el campo de texto.
 5. Marca la casilla de confirmación.
@@ -45,7 +45,7 @@ El botón **Update assignment** se activa cuando has pegado la URL y marcado la 
 
 ## Proyectos que no se entregan
 
-Algunos proyectos no requieren entrega. Los reconocerás porque, al abrir la ventana del avión de papel, no puedes entregar nada: solo puedes **marcar el proyecto como hecho**. En ese caso, márcalo al terminar y listo.
+Algunos proyectos no requieren entrega. Los reconocerás porque, al abrir la ventana de entrega, no puedes entregar nada: solo puedes **marcar el proyecto como hecho**. En ese caso, márcalo al terminar y listo.
 
 ## Después de entregar
 
@@ -67,7 +67,7 @@ Esa confirmación es importante: lo que entregas representa lo que sabes y lo qu
 - Mi proyecto cumple lo que se pedía.
 - Mi URL está completa y se abre correctamente.
 - Si entrego un repositorio, es **público**, para que quien lo revise pueda verlo.
-- Pulsé el botón del avión de papel y completé los campos.
+- Pulsé el botón de entrega y completé los campos.
 - Marqué la casilla de confirmación y envié la entrega.
 
 ## Para cerrar

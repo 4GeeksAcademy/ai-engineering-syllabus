@@ -81,7 +81,7 @@ First piece: 0.41 s | Complete: 0.96 s
 
 ## 🌱 Cómo iniciar el proyecto
 
-1. Abre **tu** copia del repositorio Triaje de tickets de soporte, en Codespaces o en tu ordenador. Si no terminaste la versión estructurada, crea un repositorio con la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de su [solución de referencia](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured/.learn/solution).
+1. Abre **tu** copia del repositorio Triaje de tickets de soporte, en tu ordenador o en Codespaces. Si no terminaste la versión estructurada, crea un repositorio con la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de su [solución de referencia](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured/.learn/solution).
 
 2. Actualiza `main` y crea la rama de este proyecto:
 
@@ -100,8 +100,16 @@ First piece: 0.41 s | Complete: 0.96 s
 
 4. Descarga los 10 casos. Si el comando no funciona, abre la [carpeta del proyecto](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-evals) y descarga el archivo desde ahí:
 
+   En Git Bash, macOS, Linux o Codespaces:
+
    ```bash
    curl --create-dirs -o data/golden_set.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-evals/data/golden_set.json
+   ```
+
+   En PowerShell:
+
+   ```powershell
+   curl.exe --create-dirs -o data/golden_set.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-evals/data/golden_set.json
    ```
 
 5. Revisa tu `.env`. Usa **el mismo modelo para las dos versiones**: si cambias a la vez el prompt y el modelo, no sabrás cuál de los dos marcó la diferencia. Puedes ver los modelos disponibles hoy en tu perfil de 4Geeks, en **Recursos → LLM API Keys → View details**.
@@ -240,7 +248,7 @@ Trabaja por etapas. Cada una te deja con un programa que funciona, así que pru�
    - El cambio que hiciste en el prompt, en una frase
    - Los dos tiempos de tu resumen
 2. **Comprueba que es público.** Abre la URL del Pull Request en una ventana privada del navegador. Si ves tus cambios, quien lo revise también podrá verlos. Comprueba también que `.env` no está en la lista de archivos.
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 ---
 

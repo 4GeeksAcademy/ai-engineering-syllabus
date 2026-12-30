@@ -79,12 +79,13 @@ Omar se reúne con el equipo el lunes. Si el modelo está claro, todos construir
 1. Crea tu propia copia del proyecto: abre la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), elige un nombre, selecciona **Public** y crea el repositorio.
 
 2. Abre **tu** repositorio de una de estas dos formas:
-   - **GitHub Codespaces (recomendado):** pulsa _Code → Codespaces → Create codespace on main_. Ya tiene todo instalado.
-   - **En tu ordenador:** [instala uv](https://docs.astral.sh/uv/getting-started/installation/), clona tu repositorio y abre la carpeta en tu editor.
+   - **En tu ordenador (recomendado):** instala [Git](https://git-scm.com/downloads) y [uv](https://docs.astral.sh/uv/getting-started/installation/), clona tu repositorio y abre la carpeta en tu editor. La primera vez, `uv` también descarga la versión correcta de Python.
 
      ```bash
      git clone <your-repository-url>
      ```
+
+   - **GitHub Codespaces:** pulsa _Code → Codespaces → Create codespace on main_. Ya tiene todo instalado.
 
 3. Crea una carpeta llamada `data` y, dentro, el archivo `wallet.json`:
 
@@ -292,15 +293,18 @@ ACC-USD-1    200.00 USD
 
 1. **Actualiza tu repositorio.** Sube tus últimos cambios y comprueba en GitHub que están tus cuatro archivos de Python, `data/wallet.json` y el `README.md` con tu diagrama.
 
+   Estos pasos son un ejemplo. `git status` te muestra los archivos que cambiaste: escribe sus nombres en lugar de `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add digital wallet domain model"
    git push
    ```
 
 2. **Comprueba que es público.** Abre la URL en una ventana privada del navegador. Si ves tu código, quien lo revise también podrá verlo.
 
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 ---
 

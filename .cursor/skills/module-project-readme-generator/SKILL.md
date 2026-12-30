@@ -191,7 +191,7 @@ When suggesting a branch, PR title, or label:
 
 - Copy **one** submission format from `.cursor/rules/project-start-and-submission.mdc`: **A. Repository**, **B. Pull Request** or **C. File or link**
 - Fill in only the marked parts: required files, branch name, Pull Request evidence
-- Keep the last step unchanged: submit with the paper plane button on 4Geeks.com
+- Keep the last step unchanged: submit with the **submit button** (paper plane icon) on 4Geeks.com
 - Never write "share it following your instructor's instructions"
 
 ---

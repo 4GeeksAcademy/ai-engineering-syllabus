@@ -66,19 +66,28 @@ Raquel decide mañana. Llévale una tabla, no una opinión.
 1. Crea tu propia copia del proyecto: abre la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), elige un nombre, selecciona **Public** y crea el repositorio.
 
 2. Abre **tu** repositorio de una de estas dos formas:
-   - **GitHub Codespaces (recomendado):** pulsa _Code → Codespaces → Create codespace on main_. Ya tiene todo instalado.
-   - **En tu ordenador:** [instala uv](https://docs.astral.sh/uv/getting-started/installation/), clona tu repositorio y abre la carpeta en tu editor.
+   - **En tu ordenador (recomendado):** instala [Git](https://git-scm.com/downloads) y [uv](https://docs.astral.sh/uv/getting-started/installation/), clona tu repositorio y abre la carpeta en tu editor. La primera vez, `uv` también descarga la versión correcta de Python.
 
      ```bash
      git clone <your-repository-url>
      ```
 
+   - **GitHub Codespaces:** pulsa _Code → Codespaces → Create codespace on main_. Ya tiene todo instalado.
+
 3. Crea una carpeta llamada `data` con el archivo `incidents_clean.json`. Tienes dos opciones:
    - Si terminaste el **Procesador de reportes de incidentes**, copia el archivo de su carpeta `output`.
    - Si no, descárgalo con este comando. Si no funciona en tu ordenador, abre el enlace en el navegador y guarda el archivo:
 
+     En Git Bash, macOS, Linux o Codespaces:
+
      ```bash
      curl -o data/incidents_clean.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/sorted-id-lookup-tool/data/incidents_clean.json
+     ```
+
+     En PowerShell:
+
+     ```powershell
+     curl.exe -o data/incidents_clean.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/sorted-id-lookup-tool/data/incidents_clean.json
      ```
 
 4. Crea `make_ids.py`. Genera los IDs para la medición y no necesitas cambiarlo:
@@ -245,15 +254,18 @@ Estas preguntas pueden ayudarte:
 
 1. **Actualiza tu repositorio.** Sube tus últimos cambios y comprueba en GitHub que están tus archivos de Python, `data/incidents_clean.json` y el `README.md` con tu tabla y tu conclusión.
 
+   Estos pasos son un ejemplo. `git status` te muestra los archivos que cambiaste: escribe sus nombres en lugar de `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add sorted ID lookup tool"
    git push
    ```
 
 2. **Comprueba que es público.** Abre la URL en una ventana privada del navegador. Si ves tu código, quien lo revise también podrá verlo.
 
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 ---
 

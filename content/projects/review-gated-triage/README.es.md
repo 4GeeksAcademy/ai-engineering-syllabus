@@ -60,7 +60,7 @@ Es un ejemplo: tu agente escribirá otro código, y tú encontrarás otras cosas
 
 ## 🌱 Cómo iniciar el proyecto
 
-1. Abre **tu** copia del repositorio Support Ticket Triage, en Codespaces o en tu ordenador. Si no terminaste el proyecto anterior, crea un repositorio desde la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de [su solución](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-agent-toolkit/.learn/solution), que tiene todos los anteriores. Su `README.md` dice qué librerías necesitas.
+1. Abre **tu** copia del repositorio Support Ticket Triage, en tu ordenador o en Codespaces. Si no terminaste el proyecto anterior, crea un repositorio desde la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de [su solución](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-agent-toolkit/.learn/solution), que tiene todos los anteriores. Su `README.md` dice qué librerías necesitas.
 
 2. Une el Pull Request del proyecto anterior si sigue abierto. Después actualiza `main` y crea la rama de la parte 1:
 
@@ -76,6 +76,14 @@ Es un ejemplo: tu agente escribirá otro código, y tú encontrarás otras cosas
    uv run ruff check
    uv run pyright
    uv run pytest
+   ```
+
+   Cada comando termina con una línea como estas. Si escribiste tus propios tests, tu número puede ser distinto de 45, pero no puede fallar ninguno:
+
+   ```text
+   All checks passed!
+   0 errors, 0 warnings, 0 informations
+   45 passed, 1 deselected
    ```
 
 4. Comprueba que `.env` tiene la clave falsa. Los tests no llaman al modelo.
@@ -121,8 +129,16 @@ En tu spec, R11 dice: "Si un borrador promete un reembolso, entonces el programa
 
 - [ ] Descarga el test de aceptación:
 
+  En Git Bash, macOS, Linux o Codespaces:
+
   ```bash
   curl --create-dirs -o tests/acceptance/test_refund_promises.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/starter/test_refund_promises.py
+  ```
+
+  En PowerShell:
+
+  ```powershell
+  curl.exe --create-dirs -o tests/acceptance/test_refund_promises.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/starter/test_refund_promises.py
   ```
 
 - [ ] Ejecútalo antes de cambiar nada: `uv run pytest tests/acceptance/test_refund_promises.py`. Los 7 tests con promesas fallan, y los otros 7 pasan. **Un test que nunca has visto fallar todavía no demuestra nada**
@@ -178,10 +194,21 @@ Vas a pedir un objetivo en lugar de unos pasos: el agente elige cómo, y una sui
 
 - [ ] Vuelve a `main`, actualízala y descarga la suite:
 
+  En Git Bash, macOS, Linux o Codespaces:
+
   ```bash
   git switch main
   git pull
   curl --create-dirs -o tests/fixed/test_triage_calls.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/starter/test_triage_calls.py
+  uv run pytest tests/fixed
+  ```
+
+  En PowerShell:
+
+  ```powershell
+  git switch main
+  git pull
+  curl.exe --create-dirs -o tests/fixed/test_triage_calls.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/starter/test_triage_calls.py
   uv run pytest tests/fixed
   ```
 
@@ -268,7 +295,7 @@ Vas a pedir un objetivo en lugar de unos pasos: el agente elige cómo, y una sui
    - El resultado de `git diff main --stat -- tests/` y de las tres comprobaciones
    - El comentario de tus revisiones que crees que fue más útil, y por qué
 2. **Comprueba que los dos son públicos.** Abre las dos URL en una ventana privada del navegador. Si ves tus cambios y tus comentarios, quien lo revise también podrá verlos. Comprueba también que `.env` no está en la lista de archivos.
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 > Cuando revisen tu trabajo, une el Pull Request a `main`.
 

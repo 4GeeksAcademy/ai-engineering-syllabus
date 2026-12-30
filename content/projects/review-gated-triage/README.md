@@ -60,7 +60,7 @@ It's an example: your agent will write other code, and you will find other thing
 
 ## 🌱 How to Start the Project
 
-1. Open **your** copy of the Support Ticket Triage repository, in Codespaces or on your computer. If you didn't finish the previous project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of [its solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-agent-toolkit/.learn/solution), which has all the ones of before. Its `README.md` says which libraries you need.
+1. Open **your** copy of the Support Ticket Triage repository, on your computer or in Codespaces. If you didn't finish the previous project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of [its solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-agent-toolkit/.learn/solution), which has all the ones of before. Its `README.md` says which libraries you need.
 
 2. Merge the Pull Request of the previous project if it's still open. Then update `main` and create the branch for part 1:
 
@@ -76,6 +76,14 @@ It's an example: your agent will write other code, and you will find other thing
    uv run ruff check
    uv run pyright
    uv run pytest
+   ```
+
+   Each command ends with a line like these. If you wrote your own tests, your number can be different from 45, but none can fail:
+
+   ```text
+   All checks passed!
+   0 errors, 0 warnings, 0 informations
+   45 passed, 1 deselected
    ```
 
 4. Check that `.env` has the fake key. The tests don't call the model.
@@ -121,8 +129,16 @@ In your spec, R11 says: "If a draft promises a refund, then the program shall ma
 
 - [ ] Download the acceptance test:
 
+  In Git Bash, macOS, Linux or Codespaces:
+
   ```bash
   curl --create-dirs -o tests/acceptance/test_refund_promises.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/starter/test_refund_promises.py
+  ```
+
+  In PowerShell:
+
+  ```powershell
+  curl.exe --create-dirs -o tests/acceptance/test_refund_promises.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/starter/test_refund_promises.py
   ```
 
 - [ ] Run it before you change anything: `uv run pytest tests/acceptance/test_refund_promises.py`. The 7 tests with promises fail, and the other 7 pass. **A test that you have never seen fail doesn't prove anything yet**
@@ -178,10 +194,21 @@ You're going to ask for a goal instead of steps: the agent chooses how, and a fi
 
 - [ ] Go back to `main`, update it and download the suite:
 
+  In Git Bash, macOS, Linux or Codespaces:
+
   ```bash
   git switch main
   git pull
   curl --create-dirs -o tests/fixed/test_triage_calls.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/starter/test_triage_calls.py
+  uv run pytest tests/fixed
+  ```
+
+  In PowerShell:
+
+  ```powershell
+  git switch main
+  git pull
+  curl.exe --create-dirs -o tests/fixed/test_triage_calls.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/review-gated-triage/starter/test_triage_calls.py
   uv run pytest tests/fixed
   ```
 
@@ -268,7 +295,7 @@ You're going to ask for a goal instead of steps: the agent chooses how, and a fi
    - The result of `git diff main --stat -- tests/` and of the three checks
    - The comment of your reviews that you think was the most useful, and why
 2. **Check that both are public.** Open the two URLs in a private browser window. If you can see your changes and your comments, your reviewer can too. Check also that `.env` isn't in the list of files.
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 > When your work is reviewed, merge the Pull Request into `main`.
 

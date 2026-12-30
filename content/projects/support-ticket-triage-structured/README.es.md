@@ -85,7 +85,7 @@ Y esta es una parte de `logs/triage.jsonl`. La primera respuesta no era válida 
 
 ## 🌱 Cómo iniciar el proyecto
 
-1. Abre **tu** copia del repositorio Triaje de tickets de soporte, en Codespaces o en tu ordenador. Si no terminaste ese proyecto, crea un repositorio con la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de su [solución de referencia](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage/.learn/solution).
+1. Abre **tu** copia del repositorio Triaje de tickets de soporte, en tu ordenador o en Codespaces. Si no terminaste ese proyecto, crea un repositorio con la [plantilla python-hello](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) y copia los archivos de su [solución de referencia](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage/.learn/solution).
 
 2. Actualiza `main` y crea la rama de este proyecto:
 
@@ -104,11 +104,19 @@ Y esta es una parte de `logs/triage.jsonl`. La primera respuesta no era válida 
 
 4. Descarga los tickets nuevos. Si el comando no funciona, abre la [carpeta del proyecto](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage-structured) y descarga el archivo desde ahí:
 
+   En Git Bash, macOS, Linux o Codespaces:
+
    ```bash
    curl --create-dirs -o data/tickets_batch.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-structured/data/tickets_batch.json
    ```
 
-5. Revisa tu `.env`. Es el mismo del proyecto anterior: tu clave, la URL, el modelo y sus precios. Si empiezas en un Codespace nuevo, créalo otra vez: no está en GitHub, y así debe ser. Los modelos que puedes usar están en tu perfil de 4Geeks, en **Recursos → LLM API Keys → View details**. Si el que usaste ya no aparece, elige otro. Lo explica la lección [Cómo obtener una API key de LLM en 4Geeks](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/lessons/how-to-get-llm-api-key-4geeks/how-to-get-llm-api-key-4geeks.es.md).
+   En PowerShell:
+
+   ```powershell
+   curl.exe --create-dirs -o data/tickets_batch.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage-structured/data/tickets_batch.json
+   ```
+
+5. Revisa tu `.env`. Es el mismo del proyecto anterior: tu clave, la URL, el modelo y sus precios. Si empiezas en otro ordenador o en un Codespace nuevo, créalo otra vez: no está en GitHub, y así debe ser. Los modelos que puedes usar están en tu perfil de 4Geeks, en **Recursos → LLM API Keys → View details**. Si el que usaste ya no aparece, elige otro. Lo explica la lección [Cómo obtener una API key de LLM en 4Geeks](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/lessons/how-to-get-llm-api-key-4geeks/how-to-get-llm-api-key-4geeks.es.md).
 
 6. Añade esta línea a `.gitignore`. Los logs son de cada ordenador, no del repositorio:
 
@@ -241,7 +249,7 @@ Trabaja por etapas. Cada una te deja con un programa que funciona, así que pru�
    - Dos líneas de tu log: una llamada válida y una que no lo fue. Si todas fueron válidas, usa las del error forzado
    - Una frase: ¿qué cambiarías primero en el prompt y por qué?
 2. **Comprueba que es público.** Abre la URL del Pull Request en una ventana privada del navegador. Si ves tus cambios, quien lo revise también podrá verlos. Comprueba también que `.env` no está en la lista de archivos.
-3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el botón del **avión de papel**, en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
+3. **Entrégalo en 4Geeks.com.** En la página de este proyecto, pulsa el **botón de entrega** (icono del avión de papel), en la esquina inferior derecha, pega la URL, marca la casilla de confirmación y pulsa **Update assignment**.
 
 > Cuando revisen tu trabajo, une el Pull Request a `main`. El siguiente proyecto de esta serie empieza ahí.
 

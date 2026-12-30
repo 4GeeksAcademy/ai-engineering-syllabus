@@ -91,7 +91,7 @@ A program that fails is normal. A program that fails without explaining anything
 
 ## 🌱 How to Start the Project
 
-1. Open **your** copy of the Incident Report File Processor repository, in Codespaces or on your computer. If you didn't finish that project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-report-file-processor/.learn/solution) and its [CSV file](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/python-incident-report-file-processor/data/incidents-kelvia.csv).
+1. Open **your** copy of the Incident Report File Processor repository, on your computer or in Codespaces. If you didn't finish that project, create a repository from the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy) and copy the files of its [reference solution](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-report-file-processor/.learn/solution) and its [CSV file](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/python-incident-report-file-processor/data/incidents-kelvia.csv).
 
 2. Update `main` and create the branch for this project. If you cleaned that code in another branch, merge it into `main` first:
 
@@ -109,12 +109,18 @@ A program that fails is normal. A program that fails without explaining anything
 
 4. Download the damaged file and the four modules that are already written. If a command doesn't work, open the [project folder](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/python-incident-processor-hardening) and download the files from there:
 
-   ```bash
-   curl -o data/incidents-kelvia-dirty.csv https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-processor-hardening/data/incidents-kelvia-dirty.csv
-   ```
+   In Git Bash, macOS, Linux or Codespaces:
 
    ```bash
+   curl -o data/incidents-kelvia-dirty.csv https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-processor-hardening/data/incidents-kelvia-dirty.csv
    curl -O "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-processor-hardening/starter/{mock_api,models,fetcher,log_setup}.py"
+   ```
+
+   In PowerShell:
+
+   ```powershell
+   curl.exe -o data/incidents-kelvia-dirty.csv https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-processor-hardening/data/incidents-kelvia-dirty.csv
+   curl.exe -O "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-incident-processor-hardening/starter/{mock_api,models,fetcher,log_setup}.py"
    ```
 
    | File | What it does |
@@ -136,7 +142,24 @@ A program that fails is normal. A program that fails without explaining anything
    cp -r output output-before
    ```
 
-7. In `main.py`, change `incidents-kelvia.csv` to `incidents-kelvia-dirty.csv` and run the program. It stops with an error: that is your starting point. Then undo the change.
+   The program shows the same report as in the previous project. It begins like this:
+
+   ```text
+   === Incident Report Processor ===
+   Records read: 100
+   Valid: 96
+   Invalid: 4
+   ```
+
+   The second command doesn't show anything: it creates the folder `output-before`.
+
+7. In `main.py`, change `incidents-kelvia.csv` to `incidents-kelvia-dirty.csv` and run the program. It stops with an error, and its last line looks like this:
+
+   ```text
+   UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf1 in position 6615: invalid continuation byte
+   ```
+
+   That is your starting point. Undo the change.
 
 📗 Detailed instructions: [How to start a coding project](https://4geeks.com/lesson/how-to-start-a-project)
 
@@ -205,7 +228,7 @@ Error: File not found: november.csv
 
 ### Stage 5: The open tickets of each team
 
-- [ ] Start the directory in a second terminal and leave it open: `uv run mock_api.py`
+- [ ] Start the directory in a second terminal and leave it open: `uv run mock_api.py`. When it's ready, it shows `Agent directory ready at` and an address
 - [ ] Write a module `teams.py`. It asks for the agents who have open tickets, and returns the team of each one. This is how you use the fetcher:
 
   ```python
@@ -267,7 +290,7 @@ Error: File not found: november.csv
    - Three lines of your log: one row, one agent and one error that stops the program
    - One sentence: which problem did you decide **not** to catch, and why?
 2. **Check that it is public.** Open the Pull Request URL in a private browser window. If you can see your changes, your reviewer can too.
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 > When your work is reviewed, merge the Pull Request into `main`. The next project of this series starts there.
 

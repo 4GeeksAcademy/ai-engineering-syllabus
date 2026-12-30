@@ -75,12 +75,13 @@ Raquel decides today which program she keeps. Show her the difference.
 1. Create your own copy of the project: open the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), choose a name, select **Public**, and create the repository.
 
 2. Open **your** repository in one of these two ways:
-   - **GitHub Codespaces (recommended):** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
-   - **On your computer:** [install uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor.
+   - **On your computer (recommended):** install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor. The first time, `uv` also downloads the right version of Python.
 
      ```bash
      git clone <your-repository-url>
      ```
+
+   - **GitHub Codespaces:** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
 
 3. Install **httpx**, the library that makes the requests:
 
@@ -90,8 +91,16 @@ Raquel decides today which program she keeps. Show her the difference.
 
 4. Download the agent directory. It is a small server that runs on your computer, so you don't need an account or a key. If the command doesn't work, open the link in your browser and save the file:
 
+   In Git Bash, macOS, Linux or Codespaces:
+
    ```bash
    curl -o mock_api.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-concurrent-agent-fetcher/mock_api.py
+   ```
+
+   In PowerShell:
+
+   ```powershell
+   curl.exe -o mock_api.py https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/python-concurrent-agent-fetcher/mock_api.py
    ```
 
 5. Start the directory and **leave that terminal open**:
@@ -258,15 +267,18 @@ When the time runs out, httpx raises an error called `httpx.TimeoutException`. T
 
 1. **Update your repository.** Push your latest changes and check on GitHub that your four Python files, `pyproject.toml` and `uv.lock` are there.
 
+   These steps are an example. `git status` shows the files that you changed: write their names instead of `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add concurrent agent fetcher"
    git push
    ```
 
 2. **Check that it is public.** Open the URL in a private browser window. If you can see your code, your reviewer can too.
 
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 ---
 

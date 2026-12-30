@@ -82,12 +82,13 @@ This program proposes. The decision is still made by a person.
 1. Create your own copy of the project: open the [python-hello template](https://github.com/new?template_name=python-hello&template_owner=4GeeksAcademy), choose a name, select **Public**, and create the repository.
 
 2. Open **your** repository in one of these two ways:
-   - **GitHub Codespaces (recommended):** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
-   - **On your computer:** [install uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor.
+   - **On your computer (recommended):** install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/), clone your repository, and open the folder in your editor. The first time, `uv` also downloads the right version of Python.
 
      ```bash
      git clone <your-repository-url>
      ```
+
+   - **GitHub Codespaces:** click _Code → Codespaces → Create codespace on main_. Everything is already installed.
 
 3. Install the libraries. `openai` is the one that makes the calls: many services use its same format, and the 4Geeks one does too.
 
@@ -97,9 +98,18 @@ This program proposes. The decision is still made by a person.
 
 4. Download the tickets and the example of the settings. If a command doesn't work, open the [project folder](https://github.com/4GeeksAcademy/ai-engineering-syllabus/tree/main/content/projects/support-ticket-triage) and download the files from there:
 
+   In Git Bash, macOS, Linux or Codespaces:
+
    ```bash
    curl --create-dirs -o data/tickets_sample.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage/data/tickets_sample.json
    curl -o .env.example https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage/starter/.env.example
+   ```
+
+   In PowerShell:
+
+   ```powershell
+   curl.exe --create-dirs -o data/tickets_sample.json https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage/data/tickets_sample.json
+   curl.exe -o .env.example https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/support-ticket-triage/starter/.env.example
    ```
 
 5. Get your key and choose a model:
@@ -114,7 +124,7 @@ This program proposes. The decision is still made by a person.
 
    ⚠️ The key is yours, and it spends your budget. It only lives in `.env`, which is already in `.gitignore`. Never write it in the code, in a screenshot or in a chat.
 
-6. Replace the content of `main.py` with this code, and run it with `uv run main.py`:
+6. Replace the content of `main.py` with this code:
 
    ```python
    import os
@@ -143,7 +153,18 @@ This program proposes. The decision is still made by a person.
    print(response.usage)
    ```
 
-   You'll see one word and an object that contains `prompt_tokens` and `completion_tokens`. It already works: now you have to turn it into Raquel's program.
+   Run it from the terminal, in the project folder:
+
+   ```bash
+   uv run main.py
+   ```
+
+   ```text
+   Bad
+   CompletionUsage(completion_tokens=2, prompt_tokens=24, total_tokens=26, ...)
+   ```
+
+   Your word and your numbers can be different, because they depend on the model. What matters is that you see an answer, `prompt_tokens` and `completion_tokens`. It already works: now you have to turn it into Raquel's program.
 
 ### What this code does
 
@@ -265,15 +286,18 @@ Error: the key isn't valid. Check GEEKS_LLM_API_KEY in your .env file.
 
 1. **Update your repository.** Push your latest changes and check on GitHub that your four Python files, `data/tickets_sample.json`, `.env.example` and your `README.md` are there, and that `.env` is **not**.
 
+   These steps are an example. `git status` shows the files that you changed: write their names instead of `<your-files>`:
+
    ```bash
-   git add .
+   git status
+   git add <your-files>
    git commit -m "Add support ticket triage"
    git push
    ```
 
 2. **Check that it is public.** Open the URL in a private browser window. If you can see your code, your reviewer can too.
 
-3. **Submit it on 4Geeks.com.** On this project's page, click the **paper plane** button in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
+3. **Submit it on 4Geeks.com.** On this project's page, click the **submit button** (paper plane icon) in the bottom-right corner, paste the URL, check the confirmation box, and click **Update assignment**.
 
 ---
 
